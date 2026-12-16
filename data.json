@@ -1,8 +1,8 @@
 {
- "generated_at": "15 Dec 2026, 20:56 UTC",
- "last_run": "2026-12-15",
+ "generated_at": "16 Dec 2026, 09:50 UTC",
+ "last_run": "2026-12-16",
  "first_run": "2026-07-05",
- "n_runs": 131,
+ "n_runs": 132,
  "models": [
   "ec/gpt-5.1",
   "jrc/glm-5.3-flash",
@@ -81,12 +81,12 @@
   "last_value": 3.677,
   "target": "2026-12",
   "target_pretty": "December 2026",
-  "consensus": 3.64,
+  "consensus": 3.66,
   "lo": 3.56,
   "hi": 3.66,
   "n": 6,
   "stale": false,
-  "run": "2026-12-15"
+  "run": "2026-12-16"
  },
  "tiles": [
   {
@@ -99,12 +99,12 @@
    "last_value": 3.677,
    "target": "2026-12",
    "target_pretty": "December 2026",
-   "consensus": 3.64,
+   "consensus": 3.66,
    "lo": 3.56,
    "hi": 3.66,
    "n": 6,
    "stale": false,
-   "run": "2026-12-15"
+   "run": "2026-12-16"
   },
   {
    "var": "ea_hicp_yoy",
@@ -121,7 +121,7 @@
    "hi": 3.69,
    "n": 6,
    "stale": false,
-   "run": "2026-12-15"
+   "run": "2026-12-16"
   },
   {
    "var": "us_unrate",
@@ -138,7 +138,7 @@
    "hi": 4.09,
    "n": 6,
    "stale": false,
-   "run": "2026-12-15"
+   "run": "2026-12-16"
   },
   {
    "var": "ea_unrate",
@@ -155,7 +155,7 @@
    "hi": 6.63,
    "n": 6,
    "stale": false,
-   "run": "2026-12-15"
+   "run": "2026-12-16"
   },
   {
    "var": "us_gdp_qoq",
@@ -172,7 +172,7 @@
    "hi": 0.48,
    "n": 6,
    "stale": false,
-   "run": "2026-12-15"
+   "run": "2026-12-16"
   },
   {
    "var": "ea_gdp_qoq",
@@ -189,7 +189,7 @@
    "hi": 0.33,
    "n": 6,
    "stale": false,
-   "run": "2026-12-15"
+   "run": "2026-12-16"
   },
   {
    "var": "us_ip_yoy",
@@ -203,10 +203,10 @@
    "target_pretty": "November 2026",
    "consensus": 1.58,
    "lo": 1.58,
-   "hi": 1.58,
+   "hi": 1.78,
    "n": 6,
    "stale": false,
-   "run": "2026-12-15"
+   "run": "2026-12-16"
   },
   {
    "var": "ea_ip_yoy",
@@ -219,11 +219,11 @@
    "target": "2026-11",
    "target_pretty": "November 2026",
    "consensus": -0.06,
-   "lo": -0.06,
+   "lo": -0.26,
    "hi": -0.06,
    "n": 6,
    "stale": false,
-   "run": "2026-12-15"
+   "run": "2026-12-16"
   }
  ],
  "variables": {
@@ -1080,23 +1080,23 @@
    },
    "target": "2026-12",
    "target_pretty": "December 2026",
-   "forecast_run": "2026-12-15",
+   "forecast_run": "2026-12-16",
    "forecasts": [
-    {
-     "model": "jrc/glm-5.3-flash",
-     "type": "unconditional",
-     "label": "glm-5.3-flash",
-     "value": 3.662,
-     "web": false,
-     "reasoning": "No external evidence is provided, so the AR(1) baseline of 3.66 stands on the time series alone. Historical November-to-December changes average roughly zero beyond the AR prediction, and the recent path (3.91 to 3.68) offers no consistent signal exceeding the 0.37 residual noise, so no adjustment is warranted."
-    },
     {
      "model": "jrc/glm-5.3-flash",
      "type": "conditional",
      "label": "glm-5.3-flash · cond.",
      "value": 3.562,
      "web": false,
-     "reasoning": "Contemporaneous reports show oil in free fall (Brent near $84, multi-month lows, heavy SPR releases) and producer gasoline prices down 15.6%, which historically feeds into softer headline CPI energy within the same month, arguing for a downside adjustment to the AR forecast of 3.66. The hot core PPI (+0.4% m/m, 5.7% YoY) and sticky pass-through narratives cap the downside, so only a modest negative delta is warranted."
+     "reasoning": "Contemporaneous reports show oil in a steep December decline (Brent near $84, multi-month lows on surplus expectations and SPR releases), implying a softer retail-energy contribution to the December headline CPI than the AR baseline embeds. However, sticky underlying pressures (core PPI +0.4% m/m two months running, tariff and services pass-through noted in the discussions) argue against a larger downward adjustment."
+    },
+    {
+     "model": "jrc/glm-5.3-flash",
+     "type": "unconditional",
+     "label": "glm-5.3-flash",
+     "value": 3.662,
+     "web": false,
+     "reasoning": "No external evidence is provided, so the AR(1) baseline of 3.66 stands on the time series alone. Historical December transitions show no systematic deviation from the model's implied near-flat change (average Nov-to-Dec move is roughly zero), so no adjustment is warranted."
     },
     {
      "model": "jrc/gpt-oss-120b",
@@ -1104,15 +1104,15 @@
      "label": "gpt-oss-120b",
      "value": 3.662,
      "web": false,
-     "reasoning": "No external evidence is provided; the baseline AR forecast is used unchanged."
+     "reasoning": "No external evidence is provided; the baseline AR model already captures the series dynamics, so no adjustment is warranted."
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "conditional",
      "label": "gpt-oss-120b · cond.",
-     "value": 3.612,
+     "value": 3.562,
      "web": false,
-     "reasoning": "Reddit discussions highlight falling oil prices and modest core PPI increases, suggesting a slight easing of overall inflation pressures relative to the baseline forecast."
+     "reasoning": "Recent Reddit discussions highlight falling oil and gasoline prices and a modest decline in wholesale prices, indicating reduced inflationary pressure. This suggests the CPI may be slightly lower than the AR baseline, warranting a modest negative adjustment."
     },
     {
      "model": "jrc/qwen3.8-27b-fp8",
@@ -1120,15 +1120,15 @@
      "label": "qwen3.8-27b-fp8",
      "value": 3.662,
      "web": false,
-     "reasoning": "No external evidence is provided, and the one-step AR baseline already captures the recent persistence in the series. The historical December change relative to November is small and mixed, so no adjustment is warranted."
+     "reasoning": "No external evidence is provided, and the time series alone does not justify a material adjustment to the AR(1) baseline. The December seasonal pattern is weak and inconsistent, so the baseline is retained."
     },
     {
      "model": "jrc/qwen3.8-27b-fp8",
      "type": "conditional",
      "label": "qwen3.8-27b-fp8 · cond.",
-     "value": 3.612,
+     "value": 3.662,
      "web": false,
-     "reasoning": "Falling oil and gasoline prices, plus the November PPI headline decline, point to a lower December headline CPI. The hot core PPI surprise limits the downside, so only a small negative adjustment is warranted."
+     "reasoning": "The hotter-than-expected core PPI and sticky goods offset the disinflationary effect of lower oil and gasoline, so the baseline remains appropriate. No net adjustment is warranted."
     }
    ],
    "hindcasts": [
@@ -3984,9 +3984,11 @@
        "type": "conditional",
        "label": "glm-5.3-flash · cond.",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        3.562,
         3.562
        ]
       },
@@ -3995,9 +3997,11 @@
        "type": "unconditional",
        "label": "glm-5.3-flash",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        3.662,
         3.662
        ]
       },
@@ -4006,10 +4010,12 @@
        "type": "conditional",
        "label": "gpt-oss-120b · cond.",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
-        3.612
+        3.612,
+        3.562
        ]
       },
       {
@@ -4017,9 +4023,11 @@
        "type": "unconditional",
        "label": "gpt-oss-120b",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        3.662,
         3.662
        ]
       },
@@ -4028,10 +4036,12 @@
        "type": "conditional",
        "label": "qwen3.8-27b-fp8 · cond.",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
-        3.612
+        3.612,
+        3.662
        ]
       },
       {
@@ -4039,9 +4049,11 @@
        "type": "unconditional",
        "label": "qwen3.8-27b-fp8",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        3.662,
         3.662
        ]
       }
@@ -4903,7 +4915,7 @@
    },
    "target": "2026-12",
    "target_pretty": "December 2026",
-   "forecast_run": "2026-12-15",
+   "forecast_run": "2026-12-16",
    "forecasts": [
     {
      "model": "jrc/glm-5.3-flash",
@@ -4911,15 +4923,15 @@
      "label": "glm-5.3-flash",
      "value": 3.692,
      "web": false,
-     "reasoning": "No external evidence is provided, so the baseline must be judged on the series alone; the AR(1) already captures the strong persistence, and historical November-to-December changes in euro area HICP average approximately zero, offering no basis for a seasonal adjustment. The recent dip from 4.0 to 3.7 is consistent with the model's near-flat prediction of 3.69, so delta = 0."
+     "reasoning": "No external evidence is provided, and the historical November-to-December changes in euro area HICP inflation average roughly zero, so there is no systematic seasonal drift to exploit beyond the AR baseline. The baseline prediction of 3.69 already reflects the recent momentum (3.70 in 2026-11), so delta = 0 is appropriate."
     },
     {
      "model": "jrc/glm-5.3-flash",
      "type": "conditional",
      "label": "glm-5.3-flash · cond.",
-     "value": 3.642,
+     "value": 3.592,
      "web": false,
-     "reasoning": "The contemporaneous Reddit evidence consistently describes oil prices in free fall in mid-December 2026 (Brent near $84, lowest since early August, surplus expectations and weekly SPR releases), and energy-price declines of this kind historically pass through to softer euro-area headline HICP within a month, warranting a small downward adjustment to the AR baseline of 3.69. The remaining threads (UK pay growth, Christmas menu discounting, Black Friday pricing rules) are UK-specific or too micro to move the euro-area aggregate, so the delta is kept minimal."
+     "reasoning": "The r/oil threads describe Brent falling to multi-month lows (~$84) amid surplus expectations and weekly SPR releases, and past episodes show crude declines pass through to HICP energy (mainly motor fuels, ~9-10% weight) within about a month, arguing for slightly more December deceleration than the persistent AR(1) implies. The remaining threads (UK pay growth, Black Friday discount rules, a historical France post) are non-euro-area or micro-level noise with no reliable signal on the aggregate print."
     },
     {
      "model": "jrc/gpt-oss-120b",
@@ -4927,7 +4939,7 @@
      "label": "gpt-oss-120b",
      "value": 3.692,
      "web": false,
-     "reasoning": "No external evidence is provided that would justify adjusting the baseline forecast. Therefore the baseline prediction is retained unchanged."
+     "reasoning": "No external evidence is provided that would warrant adjusting the baseline forecast. The AR(1) model already captures the recent trend."
     },
     {
      "model": "jrc/gpt-oss-120b",
@@ -4935,7 +4947,7 @@
      "label": "gpt-oss-120b · cond.",
      "value": 3.592,
      "web": false,
-     "reasoning": "Recent Reddit discussions highlight falling oil prices and supply surplus, which typically ease headline inflation pressures. No euro‑area specific upward pressures are evident, suggesting a modest downward adjustment."
+     "reasoning": "Recent Reddit discussions indicate a notable decline in oil prices, which historically eases inflationary pressure in the euro area; a modest downward adjustment of 0.10 pp aligns with this signal."
     },
     {
      "model": "jrc/qwen3.8-27b-fp8",
@@ -4943,7 +4955,7 @@
      "label": "qwen3.8-27b-fp8",
      "value": 3.692,
      "web": false,
-     "reasoning": "No external evidence is provided, and the historical November-to-December change in Euro area HICP is small and unstable. The AR(1) baseline therefore remains the best available estimate."
+     "reasoning": "No external evidence is provided, and the historical December change after November is small and mixed. The one-step AR baseline is therefore retained."
     },
     {
      "model": "jrc/qwen3.8-27b-fp8",
@@ -4951,7 +4963,7 @@
      "label": "qwen3.8-27b-fp8 · cond.",
      "value": 3.642,
      "web": false,
-     "reasoning": "The oil-price chatter points to softer energy prices, which should modestly reduce December HICP relative to the AR baseline. The effect is small because one-month HICP is noisy and pass-through is lagged."
+     "reasoning": "Mid-December oil-price weakness and expected supply surplus suggest slightly lower energy prices in the December HICP, giving a small downward all-items effect. The adjustment is kept modest because pass-through is partial and the baseline already reflects the recent deceleration."
     }
    ],
    "hindcasts": [
@@ -7708,10 +7720,12 @@
        "type": "conditional",
        "label": "glm-5.3-flash · cond.",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
-        3.642
+        3.642,
+        3.592
        ]
       },
       {
@@ -7719,9 +7733,11 @@
        "type": "unconditional",
        "label": "glm-5.3-flash",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        3.692,
         3.692
        ]
       },
@@ -7730,9 +7746,11 @@
        "type": "conditional",
        "label": "gpt-oss-120b · cond.",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        3.592,
         3.592
        ]
       },
@@ -7741,9 +7759,11 @@
        "type": "unconditional",
        "label": "gpt-oss-120b",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        3.692,
         3.692
        ]
       },
@@ -7752,9 +7772,11 @@
        "type": "conditional",
        "label": "qwen3.8-27b-fp8 · cond.",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        3.642,
         3.642
        ]
       },
@@ -7763,9 +7785,11 @@
        "type": "unconditional",
        "label": "qwen3.8-27b-fp8",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        3.692,
         3.692
        ]
       }
@@ -8623,7 +8647,7 @@
    },
    "target": "2026-12",
    "target_pretty": "December 2026",
-   "forecast_run": "2026-12-15",
+   "forecast_run": "2026-12-16",
    "forecasts": [
     {
      "model": "jrc/glm-5.3-flash",
@@ -8631,7 +8655,7 @@
      "label": "glm-5.3-flash",
      "value": 3.993,
      "web": false,
-     "reasoning": "The AR(1) pulls the forecast up toward a long-run mean inflated by pandemic-era observations, whereas the recent 2026 pattern shows steady 0.1pp monthly declines (4.20 to 4.10 to 4.00). With no offsetting evidence, momentum suggests December lands near 4.00, so a delta of -0.10 is warranted."
+     "reasoning": "The AR(1)'s upward mean reversion has over-predicted the last two releases by roughly 0.2pp while the series shows consecutive 0.1pp declines (4.20 to 4.00), indicating recent downward momentum the intercept-driven model misses. A modest negative correction toward 4.00 better reflects the current low-volatility regime."
     },
     {
      "model": "jrc/glm-5.3-flash",
@@ -8639,7 +8663,7 @@
      "label": "glm-5.3-flash · cond.",
      "value": 4.093,
      "web": false,
-     "reasoning": "The Reddit evidence contains no contemporaneous labour-market signals: one thread is speculative AI-displacement discussion whose commenters note current statistics show no upheaval, one concerns wages and inflation, and the unemployment-benefits thread is removed. With nothing relevant to the December release, the AR(1) baseline of 4.09 stands unchanged."
+     "reasoning": "The Reddit evidence contains only speculative or off-topic material (AI-displacement debates, price-setting theory, Finnish/Greek comparisons) with no contemporaneous signal about US labour-market conditions in December 2026; commenters even note current statistics show no disruption. With no relevant information to update on, the AR(1) baseline of 4.09 stands unchanged."
     },
     {
      "model": "jrc/qwen3.8-27b-fp8",
@@ -8647,15 +8671,15 @@
      "label": "qwen3.8-27b-fp8 · cond.",
      "value": 4.093,
      "web": false,
-     "reasoning": "The Reddit threads are speculative and contain no labour-market data, so they provide no reliable one-month signal beyond the AR baseline."
+     "reasoning": "The social-media evidence is speculative or unrelated to near-term US labour-market conditions and provides no clear signal for the December release. Historically, such generic discussion has little one-month predictive power for the US unemployment rate."
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "unconditional",
      "label": "gpt-oss-120b",
-     "value": 4.093,
+     "value": 4.043,
      "web": false,
-     "reasoning": "No external evidence is provided; the baseline AR model already captures the series dynamics, so no adjustment is warranted."
+     "reasoning": "Recent observations show a steady decline from 4.20 to 4.00, suggesting the baseline may be slightly high for the next month."
     },
     {
      "model": "jrc/gpt-oss-120b",
@@ -8663,15 +8687,15 @@
      "label": "gpt-oss-120b · cond.",
      "value": 4.093,
      "web": false,
-     "reasoning": "The Reddit discussions are speculative and do not provide concrete evidence of a near‑term change in the unemployment rate, so no adjustment to the baseline forecast is warranted."
+     "reasoning": "The Reddit discussions are speculative about future AI impacts and do not contain concrete, timely information on the current labour market, so no adjustment to the baseline is warranted."
     },
     {
      "model": "jrc/qwen3.8-27b-fp8",
      "type": "unconditional",
      "label": "qwen3.8-27b-fp8",
-     "value": 3.993,
+     "value": 4.093,
      "web": false,
-     "reasoning": "The 2026 series shows a mild downward drift from 4.4 to 4.0, and December has often been at or slightly below November. The AR baseline of 4.09 is therefore modestly high for a one-month-ahead point forecast."
+     "reasoning": "No external evidence is provided, and the recent series is stable around the baseline. The one-step AR forecast is therefore retained without adjustment."
     }
    ],
    "hindcasts": [
@@ -11408,9 +11432,11 @@
        "type": "conditional",
        "label": "glm-5.3-flash · cond.",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        4.093,
         4.093
        ]
       },
@@ -11419,9 +11445,11 @@
        "type": "unconditional",
        "label": "glm-5.3-flash",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        3.993,
         3.993
        ]
       },
@@ -11430,9 +11458,11 @@
        "type": "conditional",
        "label": "gpt-oss-120b · cond.",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        4.093,
         4.093
        ]
       },
@@ -11441,10 +11471,12 @@
        "type": "unconditional",
        "label": "gpt-oss-120b",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
-        4.093
+        4.093,
+        4.043
        ]
       },
       {
@@ -11452,9 +11484,11 @@
        "type": "conditional",
        "label": "qwen3.8-27b-fp8 · cond.",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        4.093,
         4.093
        ]
       },
@@ -11463,10 +11497,12 @@
        "type": "unconditional",
        "label": "qwen3.8-27b-fp8",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
-        3.993
+        3.993,
+        4.093
        ]
       }
      ],
@@ -12323,7 +12359,7 @@
    },
    "target": "2026-11",
    "target_pretty": "November 2026",
-   "forecast_run": "2026-12-15",
+   "forecast_run": "2026-12-16",
    "forecasts": [
     {
      "model": "jrc/glm-5.3-flash",
@@ -12331,7 +12367,7 @@
      "label": "glm-5.3-flash",
      "value": 6.631,
      "web": false,
-     "reasoning": "The series has shown a mild upward drift in late 2026 (6.50 for three months, then 6.60 in October), and euro area unemployment historically moves in persistent 0.1 steps rather than reversing quickly. A small positive delta of 0.05 nudges the AR baseline of 6.58 toward 6.63, better reflecting that momentum."
+     "reasoning": "The recent series shows a persistent upward drift of roughly +0.1 per quarter (6.40 Feb–Jun, 6.50 Jul–Sep, 6.60 in Oct 2026), which the AR's slightly negative intercept does not capture. A small positive delta shifts the forecast to about 6.63, consistent with the momentum suggesting 2026-11 holds near 6.6 with upside risk."
     },
     {
      "model": "jrc/glm-5.3-flash",
@@ -12339,7 +12375,7 @@
      "label": "glm-5.3-flash · cond.",
      "value": 6.581,
      "web": false,
-     "reasoning": "The only contemporaneous evidence is a UK-specific labour market story, and the UK sits outside the euro area, so historically such news has had no reliable one-month-ahead relationship with the euro area unemployment print. The baseline AR already captures the series' mild upward drift, so no adjustment is warranted."
+     "reasoning": "The only contemporaneous evidence concerns the UK labour market, which lies outside the euro area and has historically shown little reliable one-month-ahead predictive power for the euro area aggregate. The euro area series' own high persistence (recent monthly moves of 0.0-0.1) is already captured by the baseline, so no adjustment is warranted."
     },
     {
      "model": "jrc/qwen3.8-27b-fp8",
@@ -12355,7 +12391,7 @@
      "label": "gpt-oss-120b",
      "value": 6.631,
      "web": false,
-     "reasoning": "Recent observations show a modest upward trend from 6.50 to 6.60, suggesting a slight increase over the baseline."
+     "reasoning": "The recent series shows a modest upward move from 6.50 to 6.60, suggesting a slight increase over the baseline."
     },
     {
      "model": "jrc/gpt-oss-120b",
@@ -14840,9 +14876,11 @@
        "type": "conditional",
        "label": "glm-5.3-flash · cond.",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        6.581,
         6.581
        ]
       },
@@ -14851,9 +14889,11 @@
        "type": "unconditional",
        "label": "glm-5.3-flash",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        6.631,
         6.631
        ]
       },
@@ -14862,9 +14902,11 @@
        "type": "conditional",
        "label": "gpt-oss-120b · cond.",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        6.581,
         6.581
        ]
       },
@@ -14873,9 +14915,11 @@
        "type": "unconditional",
        "label": "gpt-oss-120b",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        6.631,
         6.631
        ]
       },
@@ -14884,9 +14928,11 @@
        "type": "conditional",
        "label": "qwen3.8-27b-fp8 · cond.",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        6.581,
         6.581
        ]
       },
@@ -14895,9 +14941,11 @@
        "type": "unconditional",
        "label": "qwen3.8-27b-fp8",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        6.581,
         6.581
        ]
       }
@@ -15215,7 +15263,7 @@
    },
    "target": "2026-Q4",
    "target_pretty": "Q4 2026",
-   "forecast_run": "2026-12-15",
+   "forecast_run": "2026-12-16",
    "forecasts": [
     {
      "model": "jrc/qwen3.8-27b-fp8",
@@ -15223,7 +15271,7 @@
      "label": "qwen3.8-27b-fp8 · cond.",
      "value": 0.434,
      "web": false,
-     "reasoning": "Post-Q3 PPI disinflation and lower energy prices are mildly supportive for real GDP, but housing weakness and rising recession odds suggest a small downside. I therefore apply a modest negative adjustment to the AR baseline."
+     "reasoning": "Post-Q3 PPI disinflation, housing weakness, and a lower Chinese growth target point to modest downside risk for Q4 real activity. Historically, such signals have only weakly predicted lower next-quarter real GDP, so a small negative adjustment is warranted."
     },
     {
      "model": "jrc/glm-5.3-flash",
@@ -15231,7 +15279,7 @@
      "label": "glm-5.3-flash",
      "value": 0.484,
      "web": false,
-     "reasoning": "No external evidence is provided, so there is no basis for adjusting the baseline AR(1) prediction of 0.48, which is consistent with the series' recent behaviour (mean near 0.5 with mild mean reversion from the 1.05 print in 2026-Q3). The residual uncertainty (sd 1.41) is symmetric, so delta = 0."
+     "reasoning": "No external evidence is provided, so there is no basis to adjust the baseline beyond what the AR(1) already captures; the model's mean-reversion from the strong 2026-Q3 print (1.05) toward the sample mean (~0.6) is a reasonable 1-step prediction. Delta = 0."
     },
     {
      "model": "jrc/glm-5.3-flash",
@@ -15239,7 +15287,7 @@
      "label": "glm-5.3-flash · cond.",
      "value": 0.434,
      "web": false,
-     "reasoning": "The contemporaneous evidence points to mild downside risks: a spreading housing downturn weighing on residential investment and falling PPI (energy-driven) alongside vague recession chatter, which historically precede only modest softening rather than sharp contractions. The signals are anecdotal and price-focused rather than activity data, so a small negative adjustment to the AR baseline of 0.48 is warranted rather than a large one."
+     "reasoning": "The contemporaneous evidence points modestly to softening US real activity: a housing recession taking hold (negative for residential investment) and a November PPI decline signalling cooling demand, alongside vague recession chatter. These signals are weak, partly price- rather than volume-driven, and historically noisy predictors one quarter ahead, so only a small downward adjustment to the 0.48 baseline is warranted."
     },
     {
      "model": "jrc/qwen3.8-27b-fp8",
@@ -15247,7 +15295,7 @@
      "label": "qwen3.8-27b-fp8",
      "value": 0.484,
      "web": false,
-     "reasoning": "No external evidence is provided, and the time series alone does not justify departing from the direct AR baseline. The baseline already conditions on the latest 2026-Q3 observation."
+     "reasoning": "No external evidence is provided, and the AR(1) baseline already uses the full time series. I therefore leave the baseline unchanged."
     },
     {
      "model": "jrc/gpt-oss-120b",
@@ -15255,7 +15303,7 @@
      "label": "gpt-oss-120b",
      "value": 0.484,
      "web": false,
-     "reasoning": "No external evidence is provided; the baseline AR model remains the best estimate for 2026-Q4."
+     "reasoning": "No external evidence is provided; the baseline AR model is the only information available, so no adjustment is warranted."
     },
     {
      "model": "jrc/gpt-oss-120b",
@@ -15263,7 +15311,7 @@
      "label": "gpt-oss-120b · cond.",
      "value": 0.384,
      "web": false,
-     "reasoning": "Recent social media discussion highlights a cooling producer price index, a housing recession and lower energy prices, suggesting weaker economic activity than the baseline predicts."
+     "reasoning": "Recent PPI decline and reports of a housing recession indicate a slowdown in economic activity, suggesting GDP growth will be lower than the baseline forecast."
     }
    ],
    "hindcasts": [
@@ -17062,13 +17110,15 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
         0.434,
         0.434,
         0.434,
         0.384,
+        0.434,
         0.434
        ]
       },
@@ -17098,9 +17148,11 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        0.484,
         0.484,
         0.484,
         0.484,
@@ -17137,7 +17189,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
         0.845,
@@ -17160,6 +17213,7 @@
         0.445,
         0.445,
         0.445,
+        0.384,
         0.384,
         0.384,
         0.384,
@@ -17251,7 +17305,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
         0.545,
@@ -17274,6 +17329,7 @@
         0.545,
         0.545,
         0.545,
+        0.484,
         0.484,
         0.484,
         0.484,
@@ -17395,13 +17451,15 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
         0.484,
         0.434,
         0.434,
         0.484,
+        0.434,
         0.434
        ]
       },
@@ -17431,9 +17489,11 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        0.484,
         0.484,
         0.484,
         0.484,
@@ -17751,23 +17811,23 @@
    },
    "target": "2026-Q4",
    "target_pretty": "Q4 2026",
-   "forecast_run": "2026-12-15",
+   "forecast_run": "2026-12-16",
    "forecasts": [
-    {
-     "model": "jrc/qwen3.8-27b-fp8",
-     "type": "unconditional",
-     "label": "qwen3.8-27b-fp8",
-     "value": 0.325,
-     "web": false,
-     "reasoning": "No external evidence is provided, so there is no basis to adjust the AR baseline. The recent series is stable and the baseline is consistent with the last observed 0.39."
-    },
     {
      "model": "jrc/qwen3.8-27b-fp8",
      "type": "conditional",
      "label": "qwen3.8-27b-fp8 · cond.",
      "value": 0.325,
      "web": false,
-     "reasoning": "The only post is a UK wage-and-price thread, not a euro-area GDP indicator. Training data do not show a reliable one-quarter-ahead link from such news to euro-area real GDP growth."
+     "reasoning": "The only evidence is a UK pay-growth post and is not directly informative for euro-area real GDP growth. No reliable training-data relationship supports revising the baseline."
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "unconditional",
+     "label": "qwen3.8-27b-fp8",
+     "value": 0.325,
+     "web": false,
+     "reasoning": "No external evidence is provided, and the recent series shows no clear signal that the AR(1) baseline is biased. The 0.33 baseline is therefore retained."
     },
     {
      "model": "jrc/glm-5.3-flash",
@@ -17775,7 +17835,7 @@
      "label": "glm-5.3-flash",
      "value": 0.325,
      "web": false,
-     "reasoning": "No external evidence is provided, so there is no basis for adjusting the baseline. The AR(1) prediction of 0.33 is consistent with the recent quarterly momentum (0.66, 0.39) and the post-2013 sample mean of roughly 0.3, leaving delta at 0."
+     "reasoning": "No external evidence is provided, so there is no basis for adjusting the baseline. The AR(1) prediction of 0.33 is consistent with the recent post-2025 quarterly pattern, which averages roughly 0.3% q-o-q."
     },
     {
      "model": "jrc/glm-5.3-flash",
@@ -17783,15 +17843,7 @@
      "label": "glm-5.3-flash · cond.",
      "value": 0.325,
      "web": false,
-     "reasoning": "The sole evidence is a UK-specific headline about real pay growth turning negative, which is only weakly and indirectly related to euro area GDP one quarter ahead and is far too thin (one thread, no comments) to displace the AR signal. Given the baseline already reflects the 2026-Q3 momentum of 0.39 and the historical news-to-realisation link here is noisy, no adjustment is warranted."
-    },
-    {
-     "model": "jrc/gpt-oss-120b",
-     "type": "unconditional",
-     "label": "gpt-oss-120b",
-     "value": 0.325,
-     "web": false,
-     "reasoning": "No external evidence suggests a systematic bias; the recent pattern aligns with the AR baseline, so no adjustment is warranted."
+     "reasoning": "The only contemporaneous evidence is a single UK-specific thread about real pay falling behind inflation, which pertains to the United Kingdom rather than the euro area and offers no reliable signal for euro-area output one quarter ahead. Given the anecdotal, non-euro-area nature of the evidence and the weak historical mapping of such headlines to next-quarter euro-area GDP prints, no adjustment to the AR baseline of 0.33 is warranted."
     },
     {
      "model": "jrc/gpt-oss-120b",
@@ -17799,7 +17851,15 @@
      "label": "gpt-oss-120b · cond.",
      "value": 0.325,
      "web": false,
-     "reasoning": "The only contemporaneous evidence concerns UK pay growth and does not provide information relevant to Euro area real GDP, so no adjustment to the baseline forecast is warranted."
+     "reasoning": "The Reddit evidence concerns UK pay growth and does not provide information on Euro‑area real GDP, so no adjustment is warranted."
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "unconditional",
+     "label": "gpt-oss-120b",
+     "value": 0.325,
+     "web": false,
+     "reasoning": "The AR(1) baseline aligns with the most recent observations and no external evidence suggests a systematic bias, so no adjustment is warranted."
     }
    ],
    "hindcasts": [
@@ -19415,12 +19475,14 @@
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
         0.269,
         0.269,
         0.269,
+        0.325,
         0.325
        ]
       },
@@ -19448,13 +19510,15 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
         0.319,
         0.319,
         0.319,
         0.319,
+        0.325,
         0.325
        ]
       },
@@ -19487,7 +19551,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
         0.318,
@@ -19514,6 +19579,7 @@
         0.269,
         0.269,
         0.219,
+        0.325,
         0.325
        ]
       },
@@ -19601,7 +19667,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
         0.318,
@@ -19628,6 +19695,7 @@
         0.319,
         0.319,
         0.169,
+        0.325,
         0.325
        ]
       },
@@ -19745,13 +19813,15 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
         0.269,
         0.369,
         0.319,
         0.319,
+        0.325,
         0.325
        ]
       },
@@ -19781,13 +19851,15 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
         0.319,
         0.319,
         0.319,
         0.319,
+        0.325,
         0.325
        ]
       }
@@ -20645,7 +20717,7 @@
    },
    "target": "2026-11",
    "target_pretty": "November 2026",
-   "forecast_run": "2026-12-15",
+   "forecast_run": "2026-12-16",
    "forecasts": [
     {
      "model": "jrc/qwen3.8-27b-fp8",
@@ -20653,7 +20725,7 @@
      "label": "qwen3.8-27b-fp8",
      "value": 1.584,
      "web": false,
-     "reasoning": "No external evidence is provided, so the AR(1) baseline is retained. The recent series is stable around 1.5–1.7, supporting the baseline forecast."
+     "reasoning": "No external evidence is provided, and the baseline AR(1) already captures the recent persistence in the series. No adjustment is therefore warranted."
     },
     {
      "model": "jrc/qwen3.8-27b-fp8",
@@ -20661,15 +20733,7 @@
      "label": "qwen3.8-27b-fp8 · cond.",
      "value": 1.584,
      "web": false,
-     "reasoning": "The Reddit threads are anecdotal and mixed, with no clear broad signal for manufacturing, mining, or utilities. I therefore keep the AR baseline unchanged."
-    },
-    {
-     "model": "jrc/glm-5.3-flash",
-     "type": "unconditional",
-     "label": "glm-5.3-flash",
-     "value": 1.584,
-     "web": false,
-     "reasoning": "No external evidence is provided, so there is no basis to adjust the AR(1) baseline of 1.58. Recent momentum (1.67, 1.66 in Sep-Oct) is already captured by the model's persistence term, leaving no systematic November bias to exploit."
+     "reasoning": "The Reddit evidence is sparse and mainly about trade policy and oil exports, with no clear one-month signal for industrial production. I therefore keep the baseline unchanged."
     },
     {
      "model": "jrc/glm-5.3-flash",
@@ -20677,23 +20741,31 @@
      "label": "glm-5.3-flash · cond.",
      "value": 1.584,
      "web": false,
-     "reasoning": "The evidence is anecdotal and offsetting: tariff-driven new orders for domestic manufacturers point marginally upside, while an oil glut weighing on drilling points marginally downside, and in training data such contemporaneous news items have shown little reliable one-month-ahead correlation with realised IP prints. With no net directional signal, the AR baseline of 1.58 already reflects the series' momentum, so no adjustment is warranted."
+     "reasoning": "The Reddit evidence consists of politically framed trade-war commentary with no concrete high-frequency production data, and tariff effects on industrial output are slow-moving and already embedded in the recent trend (YoY rising from ~0.0 to 1.66 over 2026). Historically, such qualitative news has had little reliable one-month-ahead predictive power for IP, so no adjustment to the AR baseline of 1.58 is warranted."
+    },
+    {
+     "model": "jrc/glm-5.3-flash",
+     "type": "unconditional",
+     "label": "glm-5.3-flash",
+     "value": 1.584,
+     "web": false,
+     "reasoning": "No external evidence is provided, so there is no basis for adjusting the AR(1) baseline of 1.58. The recent momentum in the series (1.67, 1.66) is already captured by the estimated persistence of 0.8681."
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "unconditional",
      "label": "gpt-oss-120b",
-     "value": 1.584,
+     "value": 1.684,
      "web": false,
-     "reasoning": "No external evidence is provided; the baseline AR model already captures the recent trend, so no adjustment is needed."
+     "reasoning": "Recent observations show a modest upward trend after a dip, suggesting a slight increase over the baseline forecast."
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "conditional",
      "label": "gpt-oss-120b · cond.",
-     "value": 1.584,
+     "value": 1.784,
      "web": false,
-     "reasoning": "The Reddit discussions focus on oil exports and trade‑war narratives without a demonstrable link to short‑term industrial production, so no adjustment is justified."
+     "reasoning": "The recent Reddit discussion highlights modestly positive trade developments (new orders for hardwood flooring and potential oil exports), suggesting a slight upward pressure on industrial production, but the evidence is limited."
     }
    ],
    "hindcasts": [
@@ -23017,12 +23089,14 @@
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
         1.584,
         1.584,
         1.684,
+        1.584,
         1.584
        ]
       },
@@ -23049,9 +23123,11 @@
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        1.584,
         1.584,
         1.584,
         1.584,
@@ -23073,7 +23149,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
         2.012,
@@ -23086,7 +23163,8 @@
         1.684,
         1.584,
         1.184,
-        1.584
+        1.584,
+        1.784
        ]
       },
       {
@@ -23131,7 +23209,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
         2.012,
@@ -23144,7 +23223,8 @@
         1.584,
         1.684,
         1.684,
-        1.584
+        1.584,
+        1.684
        ]
       },
       {
@@ -23156,11 +23236,13 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
         1.584,
         1.484,
+        1.584,
         1.584,
         1.584,
         1.584
@@ -23192,9 +23274,11 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        1.584,
         1.584,
         1.584,
         1.584,
@@ -24056,23 +24140,23 @@
    },
    "target": "2026-11",
    "target_pretty": "November 2026",
-   "forecast_run": "2026-12-15",
+   "forecast_run": "2026-12-16",
    "forecasts": [
-    {
-     "model": "jrc/qwen3.8-27b-fp8",
-     "type": "unconditional",
-     "label": "qwen3.8-27b-fp8",
-     "value": -0.055,
-     "web": false,
-     "reasoning": "No external evidence is provided, and the recent series is consistent with the AR baseline. Therefore no adjustment is warranted."
-    },
     {
      "model": "jrc/qwen3.8-27b-fp8",
      "type": "conditional",
      "label": "qwen3.8-27b-fp8 · cond.",
      "value": -0.055,
      "web": false,
-     "reasoning": "The single thread concerns US oil exports and global oil supply, with no direct signal for euro-area industrial production. The baseline already captures the recent mild improvement, so no adjustment is warranted."
+     "reasoning": "The single US oil-export thread is too remote and weakly linked to euro-area industrial production to justify a revision. No relevant contemporaneous signal is present, so the baseline is retained."
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "unconditional",
+     "label": "qwen3.8-27b-fp8",
+     "value": -0.055,
+     "web": false,
+     "reasoning": "No external evidence is provided, and the recent series shows a modest recovery from the 2026 trough, so the AR(1) baseline is adequate."
     },
     {
      "model": "jrc/glm-5.3-flash",
@@ -24080,15 +24164,15 @@
      "label": "glm-5.3-flash",
      "value": -0.055,
      "web": false,
-     "reasoning": "No external evidence is provided, so there is no basis to adjust the AR(1) baseline of -0.06 for 2026-11. The recent series (values between -0.31 and -0.91 over 2026-06 to 2026-10) is broadly consistent with the baseline prediction, so delta = 0."
+     "reasoning": "No external evidence is provided, so there is no basis to adjust the AR(1) baseline of -0.06. The recent stabilisation of the series around -0.3 to -0.9 is already captured by the estimated persistence."
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "unconditional",
      "label": "gpt-oss-120b",
-     "value": -0.055,
+     "value": -0.255,
      "web": false,
-     "reasoning": "No external evidence is provided; the baseline AR model already reflects the series dynamics, so no adjustment is warranted."
+     "reasoning": "Recent months show consistently negative values, indicating the baseline may be overly optimistic."
     },
     {
      "model": "jrc/gpt-oss-120b",
@@ -24096,7 +24180,7 @@
      "label": "gpt-oss-120b · cond.",
      "value": -0.055,
      "web": false,
-     "reasoning": "The Reddit post concerns US oil exports and does not provide information related to Euro area industrial production, so no adjustment to the baseline forecast is warranted."
+     "reasoning": "The Reddit post concerns US oil export policy and does not provide information related to Euro‑area industrial production, so it does not affect the baseline forecast."
     },
     {
      "model": "jrc/glm-5.3-flash",
@@ -24104,7 +24188,7 @@
      "label": "glm-5.3-flash · cond.",
      "value": -0.055,
      "web": false,
-     "reasoning": "The sole evidence is a single Reddit thread with no comments about US oil exports to China and a global oil glut, which has no established, reliable one-month-ahead relationship with euro-area industrial production. With no euro-area-specific signal in the text, the AR(1) baseline of -0.06 stands and the delta is zero."
+     "reasoning": "The evidence consists of a single Reddit thread with no comments about US oil exports to China, which has no established or reliable relationship with euro-area industrial production one month ahead. With no relevant contemporaneous signal, the AR baseline of -0.06 stands and the delta is zero."
     }
    ],
    "hindcasts": [
@@ -26194,9 +26278,11 @@
        "type": "conditional",
        "label": "glm-5.3-flash · cond.",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        -0.055,
         -0.055
        ]
       },
@@ -26205,9 +26291,11 @@
        "type": "unconditional",
        "label": "glm-5.3-flash",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        -0.055,
         -0.055
        ]
       },
@@ -26216,9 +26304,11 @@
        "type": "conditional",
        "label": "gpt-oss-120b · cond.",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        -0.055,
         -0.055
        ]
       },
@@ -26227,10 +26317,12 @@
        "type": "unconditional",
        "label": "gpt-oss-120b",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
-        -0.055
+        -0.055,
+        -0.255
        ]
       },
       {
@@ -26238,9 +26330,11 @@
        "type": "conditional",
        "label": "qwen3.8-27b-fp8 · cond.",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        -0.055,
         -0.055
        ]
       },
@@ -26249,9 +26343,11 @@
        "type": "unconditional",
        "label": "qwen3.8-27b-fp8",
        "x": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
        ],
        "y": [
+        -0.055,
         -0.055
        ]
       }
@@ -29419,11 +29515,11 @@
   }
  },
  "reddit": null,
- "n_forecasts": 6090,
+ "n_forecasts": 6138,
  "n_stale": 0,
  "nowcast": {
   "dir": "data/nowcast",
-  "built_at": "2026-12-15 20:55 UTC",
+  "built_at": "2026-12-16 09:48 UTC",
   "files": [
    {
     "area": "EU",
@@ -29473,7 +29569,7 @@
     "missing": {
      "STOXX": "ModuleNotFoundError: No module named 'yfinance'"
     },
-    "bytes": 43708
+    "bytes": 43709
    },
    {
     "area": "DE",
@@ -29498,7 +29594,7 @@
     "missing": {
      "STOXX": "ModuleNotFoundError: No module named 'yfinance'"
     },
-    "bytes": 45284
+    "bytes": 45285
    },
    {
     "area": "IT",
@@ -29598,17 +29694,17 @@
     "missing": {
      "SP500": "ModuleNotFoundError: No module named 'yfinance'"
     },
-    "bytes": 55285
+    "bytes": 55284
    }
   ],
   "zip": {
    "file": "nowcast_datasets.zip",
-   "bytes": 312775
+   "bytes": 312781
   }
  },
  "fomc": {
-  "run_date": "2026-12-15",
-  "run_ts": "20261215_19_11_29",
+  "run_date": "2026-12-16",
+  "run_ts": "20261216_08_00_03",
   "prompt_version": "2026-09-16a",
   "meeting_date": "2027-01-27",
   "conv_days": 7,
@@ -29625,9 +29721,9 @@
    "mid": 4.125,
    "as_of": "2026-12-15",
    "effective": 4.14,
-   "effective_date": "2026-12-11",
+   "effective_date": "2026-12-14",
    "source": "FRED DFEDTARL/DFEDTARU",
-   "age_days": 0
+   "age_days": 1
   },
   "last_change": {
    "date": "2026-12-10",
@@ -30004,9 +30100,9 @@
   "conv": {
    "days": 7,
    "threads": 20,
-   "comments": 45,
-   "chars": 19075,
-   "sha1": "ae905fdf85d1",
+   "comments": 68,
+   "chars": 24000,
+   "sha1": "4f8e2af6db33",
    "subreddits": "askeconomics,askreddit,economics,economy,inflation,investing,oil,povertyfinance,stocks,wallstreetbets"
   },
   "forecasts": [
@@ -30014,15 +30110,15 @@
     "provider": "jrc",
     "model": "gpt-oss-120b",
     "forecast_type": "unconditional",
-    "decision_bps": 0,
-    "decision_bps_snap": 0,
-    "implied_lower": 4.0,
-    "implied_upper": 4.25,
-    "implied_mid": 4.125,
+    "decision_bps": 25,
+    "decision_bps_snap": 25,
+    "implied_lower": 4.25,
+    "implied_upper": 4.5,
+    "implied_mid": 4.375,
     "series_only_bps": null,
     "social_adjustment_bps": null,
-    "confidence": 0.45,
-    "reasoning": "Inflation is still elevated at 3.68 % YoY, well above the Fed’s 2 % goal, while the unemployment rate is low at 4.0 % and real GDP growth is modest but positive (1.05 % q/q). The policy stance has moved from a peak of 5.25‑5.50 % in mid‑2023 to 4.00‑4.25 % by Dec 2026, with three cuts in late‑2025 followed by two 25‑bp hikes in Sep and Dec 2026. The recent hikes suggest the Committee is willing to tighten further if inflation remains sticky, yet the modest size of the moves and the proximity of the rate to the lower bound of the recent tightening cycle make a pause plausible. Given the balance of a still‑high inflation reading and a near‑full‑employment labour market, the most likely outcome is a hold, with a roughly 45 % chance, a 40 % chance of another 25‑bp increase and a 15 % chance of a 25‑bp cut.",
+    "confidence": 0.55,
+    "reasoning": "The policy rate sits at the lower edge of the 4.00‑4.25 range (mid‑point 4.125%) while inflation is still above the 2 % target at 3.68 % and unemployment is near 4 %, indicating a relatively tight labour market. After a prolonged easing cycle that brought rates down to 3.5‑3.75, the Committee has already tightened twice in the last three months (+0.25 pp each on 2026‑09‑17 and 2026‑12‑10). Given the still‑elevated inflation and solid real GDP growth (1.05 % q/q in Q3 2026) the Committee is likely to continue the incremental tightening path, adding another 25 basis‑point step. This would raise the upper bound from 4.25 % to 4.50 %.",
     "conv_threads": 0,
     "conv_comments": 0,
     "model_id": "jrc/gpt-oss-120b"
@@ -30031,17 +30127,17 @@
     "provider": "jrc",
     "model": "gpt-oss-120b",
     "forecast_type": "conditional",
-    "decision_bps": 25,
-    "decision_bps_snap": 25,
-    "implied_lower": 4.25,
-    "implied_upper": 4.5,
-    "implied_mid": 4.375,
+    "decision_bps": -25,
+    "decision_bps_snap": -25,
+    "implied_lower": 3.75,
+    "implied_upper": 4.0,
+    "implied_mid": 3.875,
     "series_only_bps": 0,
-    "social_adjustment_bps": 25,
-    "confidence": 0.6,
-    "reasoning": "Based on the official series, the policy rate has been easing for two years and the most recent move was a +0.25 percentage‑point hike on 10 December 2026, suggesting the Fed may pause at the 4.00‑4.25% range. However, the social‑media feed shows persistent concern about inflation staying above target (core PPI up 0.4%, overall PPI 5.7%) and comments that \"rates are too low\" and the Fed will \"tighten till something breaks\". These signals indicate market participants expect the Fed to resume tightening despite the recent easing, leading to an upward revision of the forecast to a further +0.25 percentage‑point increase, raising the upper bound to 4.50%.",
+    "social_adjustment_bps": -25,
+    "confidence": 0.55,
+    "reasoning": "The official series show a policy rate of 4.00‑4.25% with inflation at 3.68% and unemployment at 4.0%, suggesting a pause would be reasonable after two recent 25‑bp hikes; hence the series‑only forecast is a 0‑bp change. However, recent Reddit discussions highlight cooling oil prices, a drop in producer‑price inflation and a sentiment that “rates are dropping at the fastest pace in decades,” with several users expecting the Fed to cut soon. This market‑perceived easing pressure pushes the forecast toward a modest 25‑bp cut, moving the upper bound from 4.25% to 4.00%. The confidence reflects the mixed signals between the data trend and the social‑media narrative.",
     "conv_threads": 20,
-    "conv_comments": 45,
+    "conv_comments": 68,
     "model_id": "jrc/gpt-oss-120b"
    },
    {
@@ -30055,8 +30151,8 @@
     "implied_mid": 4.125,
     "series_only_bps": null,
     "social_adjustment_bps": null,
-    "confidence": 0.58,
-    "reasoning": "The forecast is a hold. The target range is 4.00 to 4.25 after a 25bp hike on 2026-12-10, following a 25bp hike on 2026-09-17 and a long pause at 3.50 to 3.75 from December 2025 to August 2026. Inflation is still above target but easing: CPI was 3.68 in November 2026, down from 3.91 in October and 4.25 in May, although still 1.68 percentage points above 2. The labour market is not weak: unemployment was 4.00 in November 2026, down from 4.50 in November 2025 and stable around 4.0 to 4.4 during 2026. Activity is adequate: real GDP grew 1.05 per cent quarter-on-quarter in Q3 2026 and industrial production rose 1.66 per cent year-on-year in October 2026. The recent two 25bp hikes have already raised the midpoint from 3.625 to 4.125, and the November CPI print available before the January meeting suggests the inflation impulse is moderating. Comparable episodes after a pair of 25bp hikes, such as February and March 2023, resolved with a hold at the next meeting, and after the December 2022 50bp hike the FOMC also paused after the February and March 2023 25bp moves. A further 25bp hike would be more likely if inflation had stayed near 3.9 or accelerated, while a cut would require clear labour-market deterioration, which the 4.00 unemployment rate and 1.05 per cent quarterly GDP growth do not show. Therefore the most probable decision is 0bp, leaving the upper bound at 4.25.",
+    "confidence": 0.6,
+    "reasoning": "The 2027-01-27 meeting is best forecast as a hold, leaving the target range at 4.00%-4.25% and the upper bound at 4.25%. The FOMC has already hiked 25bp in September 2026 and again in December 2026, moving the range from 3.50%-3.75% to 4.00%-4.25%, and the latest available CPI reading of 3.68% in November 2026, while still above the 2% objective, is down from the May 2026 peak of 4.25% and from October 2026's 3.91%, suggesting that the recent tightening is having some effect. Unemployment at 4.00% in November 2026, Q3 2026 real GDP growth of 1.05% quarter-on-quarter, roughly 4.2% annualised, and industrial production growth of 1.66% year-on-year point to a still-solid but not clearly overheating economy, which argues against a cut but does not by itself require another immediate hike. Comparable episodes after a December policy move—January 2023 after the December 2022 hike, January 2025 after the December 2024 cut, and January 2026 after the December 2025 cut—were holds, and the FOMC typically pauses after a 25bp move to assess the incoming December inflation print. A further 25bp hike would be possible if the December 2026 CPI reaccelerates, but the available trend favours a pause; a cut is inconsistent with inflation still near 3.7% and a 4.0% unemployment rate.",
     "conv_threads": 0,
     "conv_comments": 0,
     "model_id": "jrc/qwen3.8-27b-fp8"
@@ -30072,25 +30168,25 @@
     "implied_mid": 4.375,
     "series_only_bps": 0,
     "social_adjustment_bps": 25,
-    "confidence": 0.58,
-    "reasoning": "From the official series alone I would have forecast a 0 bps hold: CPI had eased to 3.68% from 3.91%, unemployment was stable at 4.0%, real GDP growth was 1.05% quarter-on-quarter, industrial production was 1.66% year-on-year, and the FOMC had already hiked 25 bps on 2026-12-10, so the official data suggested a pause to assess the September and December hikes. The social-media material moves the forecast to +25 bps because it reports November core PPI up 0.4% against 0.2% expected, headline PPI at 5.7% year-on-year, the 10-year Treasury yield rising to 4.867%, and repeated comments that the Fed has just hiked and is hinting at another bump, while oil and gas prices are falling but core goods and services pressures are described as sticky. With inflation still well above 2%, the labour market not weakening, and market and household expectations tilted toward further tightening, the most likely decision is a 25 bps hike to 4.25–4.50, giving an upper bound of 4.50.",
+    "confidence": 0.45,
+    "reasoning": "From the official series alone I would have forecast a 0 bps hold: CPI has slowed from 3.91 in October to 3.68 in November, unemployment is 4.0, real GDP grew 1.05 per cent quarter-on-quarter in 2026-Q3 and industrial production is up 1.66 per cent year-on-year, and the FOMC has already hiked in September and December 2026, so the modal response after a 25 bps move is to pause and assess. The social material moves the forecast to a 25 bps hike because the November PPI release shows final demand prices down 0.1 per cent only on an 8.6 per cent fall in gasoline, while core ex food and energy rose 0.4 per cent month-on-year to 4.9 per cent year-on-year, well above the 0.2 per cent expected, and multiple comments describe the Fed as “tightening till something breaks” and “hinting another interest rate bump next year”. That combination of still-elevated headline CPI, strong activity, and a hot core PPI surprise suggests the FOMC will continue the 2026 tightening cycle rather than pause, taking the upper bound from 4.25 to 4.50.",
     "conv_threads": 20,
-    "conv_comments": 45,
+    "conv_comments": 68,
     "model_id": "jrc/qwen3.8-27b-fp8"
    },
    {
     "provider": "jrc",
     "model": "glm-5.3-flash",
     "forecast_type": "unconditional",
-    "decision_bps": 0,
-    "decision_bps_snap": 0,
-    "implied_lower": 4.0,
-    "implied_upper": 4.25,
-    "implied_mid": 4.125,
+    "decision_bps": 25,
+    "decision_bps_snap": 25,
+    "implied_lower": 4.25,
+    "implied_upper": 4.5,
+    "implied_mid": 4.375,
     "series_only_bps": null,
     "social_adjustment_bps": null,
-    "confidence": 0.47,
-    "reasoning": "The Committee arrives at the January 2027 meeting having just completed two 25bp hikes (2026-09-17 and 2026-12-10), lifting the range to 4.00-4.25% (midpoint 4.125%) in response to a clear inflation re-acceleration: CPI rose from 2.39% in January 2026 to a 4.25% peak in May, eased to 3.36-3.40% over July-August, then ran hot again at 3.74% (Sep), 3.91% (Oct) and 3.68% (Nov). The activity side gives no reason to ease: unemployment is stable-to-softer at 4.00% (down from the 4.4-4.5% late-2025 peak), Q3 2026 GDP grew 1.05% q/q (roughly 4% annualised, the strongest quarter since 2024-Q3), and industrial production is firm at +1.66% y/y. With CPI at 3.68% the real policy rate is still barely positive (midpoint 4.125% minus ~3.7% inflation), so the tightening bias is genuine and a March hike is a live risk. However, the Committee's own demonstrated cadence in this vintage argues for a pause in January: it skipped the October meeting between the September and December hikes, replicating the alternating hike-skip rhythm of 2023 (Feb/Mar hikes, then May-hike/June-skip/July-hike), and in both of the last two years a December move was followed by a January hold (2025-01 and 2026-01) while the Committee assessed whether the sequence was complete. The November CPI dip from 3.91% to 3.68% - a print the Committee likely had not seen when it decided on 10 December, since November CPI is normally released around 11 December - provides a natural pretext to hold and wait for December CPI (due mid-January) before committing a third 25bp step, which would more naturally land at the March meeting under the quarterly pacing observed since September. I therefore forecast no change, keeping the upper bound at 4.25%. My subjective probabilities are roughly: hold 0.47, +25bp 0.42, +50bp 0.05, -25bp 0.03 (a cut is nearly ruled out by 3.7% inflation and a 4.0% unemployment rate); the hold is modal but only narrowly, so confidence is modest.",
+    "confidence": 0.52,
+    "reasoning": "The Committee has re-entered a tightening cycle: after holding 3.50-3.75% for eight months, it hiked +25bp on 2026-09-17 and again on 2026-12-10, taking the range to 4.00-4.25% (midpoint 4.125%, effective rate 4.14%). The driver is the 2026 inflation re-acceleration: CPI fell from 4.25% in May to 3.36-3.40% mid-year but rebounded to 3.74% in September and 3.91% in October, easing only slightly to 3.68% in November - still roughly 170bp above target. With the midpoint at 4.125%, the ex-post real policy rate is only about +0.4%, which is accommodative given the rest of the data: unemployment has drifted down from 4.4% (2025-09) to 4.0% (2026-11), at or below most neutral-rate estimates; real GDP grew 1.05% q/q in 2026-Q3 (roughly 4% annualised, the strongest quarter since 2024); and industrial production growth has firmed to 1.66% YoY. This combination of above-target inflation, a firm labour market and solid activity mirrors the 2022-23 episode, in which once a hiking cycle began the Committee moved +25bp at nearly every meeting (2023-02 through 2023-07) rather than alternating hike-hold; the only pause in the current cycle (the late-October 2026 meeting) came when CPI had just dipped to 3.40%, whereas the December hike followed renewed upside prints. The November CPI figure (3.68%, down from 3.91%) and the fact that the Committee just moved in December leave room for a hold, which is the main risk to this call, but with inflation momentum still positive and the real rate barely positive, the modal outcome is a continuation of +25bp, taking the range to 4.25-4.50%. A cut is highly unlikely given inflation is rising relative to target and unemployment is not deteriorating.",
     "conv_threads": 0,
     "conv_comments": 0,
     "model_id": "jrc/glm-5.3-flash"
@@ -30106,10 +30202,10 @@
     "implied_mid": 4.375,
     "series_only_bps": 25,
     "social_adjustment_bps": 0,
-    "confidence": 0.6,
-    "reasoning": "The official series alone point to a continuation of the hiking cycle that resumed in September 2026: the Committee has moved +25bp at each of the last two meetings (2026-09-17 and 2026-12-10), taking the range to 4.00-4.25%, and the macro backdrop justifies further tightening - CPI inflation is 3.68% YoY (November), roughly 170bp above target and re-accelerated through the autumn (3.74 in September, 3.91 in October) after the spring spike to 4.25; unemployment at 4.00% is drifting down, not rising, and sits at or below most neutral estimates; and real GDP grew 1.05% q/q in 2026-Q3 (over 4% annualised), well above trend, with industrial production firming to 1.66% YoY. With the range midpoint at 4.125%, the ex-ante real policy rate is only about 0.4-0.5% - barely restrictive against 3.7% inflation - so the Fed has both room and motive to keep tightening. The closest comparable episode is the 2023 phase of the prior cycle, where once the Committee resumed +25 steps in February 2023 it delivered five consecutive +25 hikes (Feb-Jul 2023); the 2026 sequence (Sep +25, Dec +25) mirrors its start, making a third consecutive +25 the modal outcome rather than a pause or an outsized +50 move, which historically occurs only at turning points. The contemporaneous social-media material reinforces rather than changes this call: the November PPI release discussed across r/stocks, r/economics, r/investing and r/inflation shows headline producer prices falling 0.1% (energy-driven, with gasoline down 15.6%) but core PPI up 0.4% m/m against a 0.2% consensus and 5.7% YoY, which pushed the 10-year Treasury yield up to about 4.87%; commenters explicitly note the Fed 'just hiked' and is 'hinting another interest rate bump next year', and the prevailing narrative attributes persistent underlying inflation to AI data-centre investment, tariffs and energy costs ('the Fed is going to tighten till something breaks'). The main counterweight is the sharp fall in oil (Brent near $84, expected supply surplus, weekly SPR releases, chatter about the strategic reserve hitting its limit around 7 January), which argues for softer headline CPI in December-January; but participants themselves flag that gasoline-driven headline softness masks sticky core pressures, so it lowers the probability of a +50 move without overturning the hike. I therefore forecast +25bp, lifting the upper bound to 4.50%, with confidence 0.6 reflecting the six-week information gap (December CPI and January labour data still to come) and the modest chance the Committee pauses to assess the oil-driven headline disinflation.",
+    "confidence": 0.55,
+    "reasoning": "The target range stands at 4.00-4.25% after two consecutive 25bp hikes (2026-09-17 and 2026-12-10) that reversed the 2025 easing cycle (three 25bp cuts to 3.50-3.75%), and the macro backdrop argues the tightening is not finished: CPI inflation of 3.68% in November is far above target and re-accelerated through H2 2026 (3.74% in September, 3.91% in October) after the May peak of 4.25%, while unemployment fell to 4.0%, GDP grew 1.05% q/q in Q3 and industrial production improved to 1.66% y/y - so the price mandate is being violated with no activity weakness to restrain the Committee. In the comparable tightening phase on record (2022-23) the Fed moved in consecutive 25bp steps once inflation proved sticky, and the current September-December pairing suggests a measured but persistent hiking path. The contemporaneous conversations reinforce this: November core PPI printed +0.4% m/m (4.9% y/y, headline 5.7%) with commenters flagging '0.4% core two months in a row' and AI-data-centre demand as the underlying driver, one participant states the Fed 'literally just rose interest rates, and [is] hinting another interest rate bump next year', and the prevailing sentiment is that the Fed will 'tighten till something breaks'. The disinflationary signals in the same threads - Brent near $84 and falling on an expected supply surplus, gasoline -8.6% m/m, the silver crash from roughly $121 to $43, and Chinese deflation - would normally argue for a pause, and they are the reason my confidence is only moderate; however, the Committee's willingness to hike on 2026-12-10 even as oil slid shows it is looking through energy volatility at underlying core pressure, so the conversations confirm rather than overturn the series-only call of +25bp, leaving the upper bound at 4.50%. The main alternative is a hold at 4.25%, since the 2026 cadence (hike, skip, hike) could repeat if December CPI, helped by collapsing energy prices, prints below roughly 3.4% before the meeting.",
     "conv_threads": 20,
-    "conv_comments": 45,
+    "conv_comments": 68,
     "model_id": "jrc/glm-5.3-flash"
    }
   ],
