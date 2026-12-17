@@ -1,11 +1,12 @@
 {
- "generated_at": "16 Dec 2026, 09:50 UTC",
- "last_run": "2026-12-16",
+ "generated_at": "17 Dec 2026, 09:21 UTC",
+ "last_run": "2026-12-17",
  "first_run": "2026-07-05",
- "n_runs": 132,
+ "n_runs": 133,
  "models": [
   "ec/gpt-5.1",
   "jrc/glm-5.3-flash",
+  "jrc/gpt-6.1-sol",
   "jrc/gpt-oss-120b",
   "jrc/llama-3.3-70b-instruct",
   "jrc/qwen3.8-27b-fp8"
@@ -13,6 +14,7 @@
  "model_short": {
   "ec/gpt-5.1": "gpt-5.1",
   "jrc/glm-5.3-flash": "glm-5.3-flash",
+  "jrc/gpt-6.1-sol": "gpt-6.1-sol",
   "jrc/gpt-oss-120b": "gpt-oss-120b",
   "jrc/llama-3.3-70b-instruct": "llama-3.3-70b-instruct",
   "jrc/qwen3.8-27b-fp8": "qwen3.8-27b-fp8"
@@ -42,6 +44,14 @@
    "glyph": "★",
    "dash": "dot"
   },
+  "conditional_rag_61": {
+   "suffix": " · rag 6.1",
+   "short": "cond. rag 6.1",
+   "long": "conditional · threads selected by gpt-6.1-sol",
+   "sym": "hexagram",
+   "glyph": "✶",
+   "dash": "dot"
+  },
   "unconditional_multi": {
    "suffix": " · multi",
    "short": "uncond. multi",
@@ -69,7 +79,8 @@
  },
  "ftype_order": [
   "unconditional",
-  "conditional"
+  "conditional",
+  "conditional_rag_61"
  ],
  "hero": {
   "var": "us_cpi_yoy",
@@ -81,12 +92,12 @@
   "last_value": 3.677,
   "target": "2026-12",
   "target_pretty": "December 2026",
-  "consensus": 3.66,
+  "consensus": 3.61,
   "lo": 3.56,
   "hi": 3.66,
-  "n": 6,
+  "n": 12,
   "stale": false,
-  "run": "2026-12-16"
+  "run": "2026-12-17"
  },
  "tiles": [
   {
@@ -99,12 +110,12 @@
    "last_value": 3.677,
    "target": "2026-12",
    "target_pretty": "December 2026",
-   "consensus": 3.66,
+   "consensus": 3.61,
    "lo": 3.56,
    "hi": 3.66,
-   "n": 6,
+   "n": 12,
    "stale": false,
-   "run": "2026-12-16"
+   "run": "2026-12-17"
   },
   {
    "var": "ea_hicp_yoy",
@@ -116,12 +127,12 @@
    "last_value": 3.7,
    "target": "2026-12",
    "target_pretty": "December 2026",
-   "consensus": 3.67,
+   "consensus": 3.69,
    "lo": 3.59,
-   "hi": 3.69,
-   "n": 6,
+   "hi": 3.74,
+   "n": 12,
    "stale": false,
-   "run": "2026-12-16"
+   "run": "2026-12-17"
   },
   {
    "var": "us_unrate",
@@ -134,11 +145,11 @@
    "target": "2026-12",
    "target_pretty": "December 2026",
    "consensus": 4.09,
-   "lo": 3.99,
-   "hi": 4.09,
-   "n": 6,
+   "lo": 4.04,
+   "hi": 4.19,
+   "n": 12,
    "stale": false,
-   "run": "2026-12-16"
+   "run": "2026-12-17"
   },
   {
    "var": "ea_unrate",
@@ -150,12 +161,12 @@
    "last_value": 6.6,
    "target": "2026-11",
    "target_pretty": "November 2026",
-   "consensus": 6.58,
+   "consensus": 6.61,
    "lo": 6.58,
    "hi": 6.63,
-   "n": 6,
+   "n": 12,
    "stale": false,
-   "run": "2026-12-16"
+   "run": "2026-12-17"
   },
   {
    "var": "us_gdp_qoq",
@@ -167,12 +178,12 @@
    "last_value": 1.0537,
    "target": "2026-Q4",
    "target_pretty": "Q4 2026",
-   "consensus": 0.46,
-   "lo": 0.38,
-   "hi": 0.48,
-   "n": 6,
+   "consensus": 0.43,
+   "lo": 0.33,
+   "hi": 0.63,
+   "n": 12,
    "stale": false,
-   "run": "2026-12-16"
+   "run": "2026-12-17"
   },
   {
    "var": "ea_gdp_qoq",
@@ -184,29 +195,29 @@
    "last_value": 0.3897,
    "target": "2026-Q4",
    "target_pretty": "Q4 2026",
-   "consensus": 0.33,
-   "lo": 0.33,
+   "consensus": 0.3,
+   "lo": 0.12,
    "hi": 0.33,
-   "n": 6,
+   "n": 12,
    "stale": false,
-   "run": "2026-12-16"
+   "run": "2026-12-17"
   },
   {
    "var": "us_ip_yoy",
    "short": "US industrial production",
    "name": "US industrial production (YoY %, seasonally adjusted)",
    "unit": "% YoY",
-   "last_period": "2026-10",
-   "last_period_pretty": "October 2026",
-   "last_value": 1.6594,
-   "target": "2026-11",
-   "target_pretty": "November 2026",
-   "consensus": 1.58,
-   "lo": 1.58,
-   "hi": 1.78,
-   "n": 6,
+   "last_period": "2026-11",
+   "last_period_pretty": "November 2026",
+   "last_value": 1.841,
+   "target": "2026-12",
+   "target_pretty": "December 2026",
+   "consensus": 1.74,
+   "lo": 1.54,
+   "hi": 1.74,
+   "n": 12,
    "stale": false,
-   "run": "2026-12-16"
+   "run": "2026-12-17"
   },
   {
    "var": "ea_ip_yoy",
@@ -220,10 +231,10 @@
    "target_pretty": "November 2026",
    "consensus": -0.06,
    "lo": -0.26,
-   "hi": -0.06,
-   "n": 6,
+   "hi": 0.04,
+   "n": 12,
    "stale": false,
-   "run": "2026-12-16"
+   "run": "2026-12-17"
   }
  ],
  "variables": {
@@ -1080,15 +1091,31 @@
    },
    "target": "2026-12",
    "target_pretty": "December 2026",
-   "forecast_run": "2026-12-16",
+   "forecast_run": "2026-12-17",
    "forecasts": [
+    {
+     "model": "jrc/glm-5.3-flash",
+     "type": "conditional_rag_61",
+     "label": "glm-5.3-flash · rag 6.1",
+     "value": 3.612,
+     "web": false,
+     "reasoning": "Contemporaneous signals point to softening headline momentum: gasoline has fallen for roughly six weeks, November energy dropped sharply on the month, and PPI final demand declined MoM, which in past episodes typically precedes softer next-month headline CPI. These disinflationary cues marginally outweigh sticky core PPI (0.4% MoM two months running) and holiday airfare pressures, so I shade the AR baseline of 3.66 down slightly."
+    },
     {
      "model": "jrc/glm-5.3-flash",
      "type": "conditional",
      "label": "glm-5.3-flash · cond.",
      "value": 3.562,
      "web": false,
-     "reasoning": "Contemporaneous reports show oil in a steep December decline (Brent near $84, multi-month lows on surplus expectations and SPR releases), implying a softer retail-energy contribution to the December headline CPI than the AR baseline embeds. However, sticky underlying pressures (core PPI +0.4% m/m two months running, tariff and services pass-through noted in the discussions) argue against a larger downward adjustment."
+     "reasoning": "The evidence points to a sharp, ongoing fall in oil and retail gasoline prices (Brent near multi-month lows, PPI gasoline -15.6% m/m, headline PPI negative), which historically passes through to headline CPI within weeks and reinforces the existing downward momentum from 3.91 to 3.68. Hot core PPI (+0.4% m/m) and tariff/AI-spend stickiness argue against a larger cut, so a modest negative delta on the 3.66 baseline is warranted."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "unconditional",
+     "label": "gpt-6.1-sol",
+     "value": 3.662,
+     "web": false,
+     "reasoning": "No news evidence is provided, so news-to-release relationships do not support an adjustment. Recent movements in the supplied series are mixed and do not justify overriding the persistent one-step AR baseline."
     },
     {
      "model": "jrc/glm-5.3-flash",
@@ -1096,7 +1123,39 @@
      "label": "glm-5.3-flash",
      "value": 3.662,
      "web": false,
-     "reasoning": "No external evidence is provided, so the AR(1) baseline of 3.66 stands on the time series alone. Historical December transitions show no systematic deviation from the model's implied near-flat change (average Nov-to-Dec move is roughly zero), so no adjustment is warranted."
+     "reasoning": "No external evidence is provided, and the AR(1) baseline already captures the high persistence of the recent readings (3.74, 3.91, 3.68). Historical November-to-December changes average roughly zero, so there is no basis for adjusting the 3.66 prediction."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "conditional_rag_61",
+     "label": "gpt-6.1-sol · rag 6.1",
+     "value": 3.612,
+     "web": false,
+     "reasoning": "Historically, gasoline-price changes are more informative for next-month headline CPI than broad inflation sentiment, and the reported continued decline suggests modest downside to the baseline. Elevated airfares and persistent core producer-price pressures offset that signal, while the selected, unverified Reddit evidence warrants only a small adjustment."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "conditional",
+     "label": "gpt-6.1-sol · cond.",
+     "value": 3.612,
+     "web": false,
+     "reasoning": "The supplied reports of falling oil prices suggest modest near-term downside for headline CPI, but reported core PPI strength and the anecdotal, duplicated coverage limit the adjustment. I cannot empirically verify the requested news-to-next-month CPI relationship from training data alone."
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "conditional_rag_61",
+     "label": "gpt-oss-120b · rag 6.1",
+     "value": 3.612,
+     "web": false,
+     "reasoning": "Recent Reddit discussions highlight falling gasoline and PPI numbers, suggesting modest downward pressure on CPI, while core inflation remains sticky, warranting a small negative adjustment."
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "conditional",
+     "label": "gpt-oss-120b · cond.",
+     "value": 3.612,
+     "web": false,
+     "reasoning": "Recent Reddit discussion indicates falling oil prices, which typically ease inflation pressures, but no direct US CPI signals, warranting a modest downward adjustment."
     },
     {
      "model": "jrc/gpt-oss-120b",
@@ -1104,23 +1163,15 @@
      "label": "gpt-oss-120b",
      "value": 3.662,
      "web": false,
-     "reasoning": "No external evidence is provided; the baseline AR model already captures the series dynamics, so no adjustment is warranted."
-    },
-    {
-     "model": "jrc/gpt-oss-120b",
-     "type": "conditional",
-     "label": "gpt-oss-120b · cond.",
-     "value": 3.562,
-     "web": false,
-     "reasoning": "Recent Reddit discussions highlight falling oil and gasoline prices and a modest decline in wholesale prices, indicating reduced inflationary pressure. This suggests the CPI may be slightly lower than the AR baseline, warranting a modest negative adjustment."
+     "reasoning": "No external evidence is provided that would suggest adjusting the baseline forecast. Therefore the baseline prediction is retained unchanged."
     },
     {
      "model": "jrc/qwen3.8-27b-fp8",
-     "type": "unconditional",
-     "label": "qwen3.8-27b-fp8",
-     "value": 3.662,
+     "type": "conditional_rag_61",
+     "label": "qwen3.8-27b-fp8 · rag 6.1",
+     "value": 3.612,
      "web": false,
-     "reasoning": "No external evidence is provided, and the time series alone does not justify a material adjustment to the AR(1) baseline. The December seasonal pattern is weak and inconsistent, so the baseline is retained."
+     "reasoning": "The post-observation PPI and gasoline evidence points to a modest headline downside from the energy unwind, while higher airfares and core PPI limit the offset. I therefore apply a small negative delta of 0.05."
     },
     {
      "model": "jrc/qwen3.8-27b-fp8",
@@ -1128,7 +1179,15 @@
      "label": "qwen3.8-27b-fp8 · cond.",
      "value": 3.662,
      "web": false,
-     "reasoning": "The hotter-than-expected core PPI and sticky goods offset the disinflationary effect of lower oil and gasoline, so the baseline remains appropriate. No net adjustment is warranted."
+     "reasoning": "The evidence is mixed: falling oil points to lower December gasoline, while the stronger-than-expected core PPI suggests sticky underlying inflation. The net effect on headline all-items CPI is therefore small."
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "unconditional",
+     "label": "qwen3.8-27b-fp8",
+     "value": 3.662,
+     "web": false,
+     "reasoning": "No external evidence is provided, and the one-step AR baseline already reflects the recent level and seasonal persistence. Therefore no adjustment is warranted."
     }
    ],
    "hindcasts": [
@@ -3985,11 +4044,24 @@
        "label": "glm-5.3-flash · cond.",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         3.562,
+        3.562,
         3.562
+       ]
+      },
+      {
+       "model": "jrc/glm-5.3-flash",
+       "type": "conditional_rag_61",
+       "label": "glm-5.3-flash · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        3.612
        ]
       },
       {
@@ -3998,10 +4070,45 @@
        "label": "glm-5.3-flash",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         3.662,
+        3.662,
+        3.662
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "conditional",
+       "label": "gpt-6.1-sol · cond.",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        3.612
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "conditional_rag_61",
+       "label": "gpt-6.1-sol · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        3.612
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "unconditional",
+       "label": "gpt-6.1-sol",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
         3.662
        ]
       },
@@ -4011,11 +4118,24 @@
        "label": "gpt-oss-120b · cond.",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         3.612,
-        3.562
+        3.562,
+        3.612
+       ]
+      },
+      {
+       "model": "jrc/gpt-oss-120b",
+       "type": "conditional_rag_61",
+       "label": "gpt-oss-120b · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        3.612
        ]
       },
       {
@@ -4024,9 +4144,11 @@
        "label": "gpt-oss-120b",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
+        3.662,
         3.662,
         3.662
        ]
@@ -4037,11 +4159,24 @@
        "label": "qwen3.8-27b-fp8 · cond.",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         3.612,
+        3.662,
         3.662
+       ]
+      },
+      {
+       "model": "jrc/qwen3.8-27b-fp8",
+       "type": "conditional_rag_61",
+       "label": "qwen3.8-27b-fp8 · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        3.612
        ]
       },
       {
@@ -4050,9 +4185,11 @@
        "label": "qwen3.8-27b-fp8",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
+        3.662,
         3.662,
         3.662
        ]
@@ -4915,15 +5052,15 @@
    },
    "target": "2026-12",
    "target_pretty": "December 2026",
-   "forecast_run": "2026-12-16",
+   "forecast_run": "2026-12-17",
    "forecasts": [
     {
      "model": "jrc/glm-5.3-flash",
-     "type": "unconditional",
-     "label": "glm-5.3-flash",
-     "value": 3.692,
+     "type": "conditional_rag_61",
+     "label": "glm-5.3-flash · rag 6.1",
+     "value": 3.742,
      "web": false,
-     "reasoning": "No external evidence is provided, and the historical November-to-December changes in euro area HICP inflation average roughly zero, so there is no systematic seasonal drift to exploit beyond the AR baseline. The baseline prediction of 3.69 already reflects the recent momentum (3.70 in 2026-11), so delta = 0 is appropriate."
+     "reasoning": "The only contemporaneous signals relevant to HICP are inflationary: a headline reporting an Iran war fuelling inflation and a post on sharply higher diesel costs point to continued energy-price pressure, arguing against a further November-style easing below the AR prediction of 3.69. The remaining threads (health insurance, discount-display rules, French growth gloom) add little directional information, so only a small upward nudge is warranted."
     },
     {
      "model": "jrc/glm-5.3-flash",
@@ -4931,15 +5068,47 @@
      "label": "glm-5.3-flash · cond.",
      "value": 3.592,
      "web": false,
-     "reasoning": "The r/oil threads describe Brent falling to multi-month lows (~$84) amid surplus expectations and weekly SPR releases, and past episodes show crude declines pass through to HICP energy (mainly motor fuels, ~9-10% weight) within about a month, arguing for slightly more December deceleration than the persistent AR(1) implies. The remaining threads (UK pay growth, Black Friday discount rules, a historical France post) are non-euro-area or micro-level noise with no reliable signal on the aggregate print."
+     "reasoning": "The contemporaneous evidence points to easing price pressure: r/oil threads describe Brent in free fall near multi-month lows (~$84) on surplus expectations and weekly SPR releases, implying a softer energy contribution to December HICP, while UK/Black Friday discounting signals weak demand. The 'Iran war fuels inflation' headline is a partial offset, so only a modest negative adjustment to the 3.69 AR baseline is warranted."
+    },
+    {
+     "model": "jrc/glm-5.3-flash",
+     "type": "unconditional",
+     "label": "glm-5.3-flash",
+     "value": 3.692,
+     "web": false,
+     "reasoning": "No external evidence is provided, and the historical November-to-December change in euro area HICP inflation averages roughly zero (about -0.03 pp), so there is no systematic seasonal drift to exploit. The AR(1) baseline of 3.69% is therefore left unchanged."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "conditional_rag_61",
+     "label": "gpt-6.1-sol · rag 6.1",
+     "value": 3.692,
+     "web": false,
+     "reasoning": "The fuel-cost and war-related headlines suggest upside risk, but they lack usable detail showing additional December price pressure beyond the baseline; the other anecdotes are narrow or backward-looking. I cannot verify a historical news-to-next-month HICP relationship from training data, so I retain the 3.69% baseline."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "conditional",
+     "label": "gpt-6.1-sol · cond.",
+     "value": 3.642,
+     "web": false,
+     "reasoning": "The supplied, unverified reports of falling crude prices suggest modest near-term downward pressure, warranting only a small adjustment. Other posts offer little reliable euro-area evidence, and I cannot directly check training records to establish a historical news-to-next-month-HICP relationship."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "unconditional",
+     "label": "gpt-6.1-sol",
+     "value": 3.692,
+     "web": false,
+     "reasoning": "The latest decline follows several increases, leaving no clear time-series signal strong enough to improve on the persistent AR baseline. No news evidence is provided to support an adjustment based on news-to-release relationships."
     },
     {
      "model": "jrc/gpt-oss-120b",
-     "type": "unconditional",
-     "label": "gpt-oss-120b",
+     "type": "conditional_rag_61",
+     "label": "gpt-oss-120b · rag 6.1",
      "value": 3.692,
      "web": false,
-     "reasoning": "No external evidence is provided that would warrant adjusting the baseline forecast. The AR(1) model already captures the recent trend."
+     "reasoning": "The recent Reddit discussions do not provide any macroeconomic information relevant to euro‑area inflation, so the baseline forecast remains unchanged."
     },
     {
      "model": "jrc/gpt-oss-120b",
@@ -4947,15 +5116,23 @@
      "label": "gpt-oss-120b · cond.",
      "value": 3.592,
      "web": false,
-     "reasoning": "Recent Reddit discussions indicate a notable decline in oil prices, which historically eases inflationary pressure in the euro area; a modest downward adjustment of 0.10 pp aligns with this signal."
+     "reasoning": "Recent Reddit discussions highlight a sharp decline in oil prices, suggesting reduced energy‑related cost pressures on the euro area. This likely modestly lowers the one‑month‑ahead inflation forecast relative to the baseline."
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "unconditional",
+     "label": "gpt-oss-120b",
+     "value": 3.692,
+     "web": false,
+     "reasoning": "The baseline AR forecast aligns closely with the recent decreasing trend (4.00 → 3.70), and no external evidence suggests a systematic bias."
     },
     {
      "model": "jrc/qwen3.8-27b-fp8",
-     "type": "unconditional",
-     "label": "qwen3.8-27b-fp8",
-     "value": 3.692,
+     "type": "conditional_rag_61",
+     "label": "qwen3.8-27b-fp8 · rag 6.1",
+     "value": 3.742,
      "web": false,
-     "reasoning": "No external evidence is provided, and the historical December change after November is small and mixed. The one-step AR baseline is therefore retained."
+     "reasoning": "Post-observation comments mention higher fuel costs and an Iran-war-driven inflation shock, which in past episodes has pushed the next monthly HICP release modestly higher. I therefore add a small positive delta to the AR baseline."
     },
     {
      "model": "jrc/qwen3.8-27b-fp8",
@@ -4963,7 +5140,15 @@
      "label": "qwen3.8-27b-fp8 · cond.",
      "value": 3.642,
      "web": false,
-     "reasoning": "Mid-December oil-price weakness and expected supply surplus suggest slightly lower energy prices in the December HICP, giving a small downward all-items effect. The adjustment is kept modest because pass-through is partial and the baseline already reflects the recent deceleration."
+     "reasoning": "In past episodes, oil-price declines have modestly lowered energy and headline HICP with a short lag. The reported Brent drop and supply surplus therefore justify a small negative delta."
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "unconditional",
+     "label": "qwen3.8-27b-fp8",
+     "value": 3.692,
+     "web": false,
+     "reasoning": "No external evidence is provided, and the recent path plus the historical December–November pattern do not justify a material adjustment to the AR(1) baseline."
     }
    ],
    "hindcasts": [
@@ -7721,11 +7906,24 @@
        "label": "glm-5.3-flash · cond.",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         3.642,
+        3.592,
         3.592
+       ]
+      },
+      {
+       "model": "jrc/glm-5.3-flash",
+       "type": "conditional_rag_61",
+       "label": "glm-5.3-flash · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        3.742
        ]
       },
       {
@@ -7734,10 +7932,45 @@
        "label": "glm-5.3-flash",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         3.692,
+        3.692,
+        3.692
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "conditional",
+       "label": "gpt-6.1-sol · cond.",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        3.642
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "conditional_rag_61",
+       "label": "gpt-6.1-sol · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        3.692
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "unconditional",
+       "label": "gpt-6.1-sol",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
         3.692
        ]
       },
@@ -7747,11 +7980,24 @@
        "label": "gpt-oss-120b · cond.",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         3.592,
+        3.592,
         3.592
+       ]
+      },
+      {
+       "model": "jrc/gpt-oss-120b",
+       "type": "conditional_rag_61",
+       "label": "gpt-oss-120b · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        3.692
        ]
       },
       {
@@ -7760,9 +8006,11 @@
        "label": "gpt-oss-120b",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
+        3.692,
         3.692,
         3.692
        ]
@@ -7773,11 +8021,24 @@
        "label": "qwen3.8-27b-fp8 · cond.",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         3.642,
+        3.642,
         3.642
+       ]
+      },
+      {
+       "model": "jrc/qwen3.8-27b-fp8",
+       "type": "conditional_rag_61",
+       "label": "qwen3.8-27b-fp8 · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        3.742
        ]
       },
       {
@@ -7786,9 +8047,11 @@
        "label": "qwen3.8-27b-fp8",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
+        3.692,
         3.692,
         3.692
        ]
@@ -8647,39 +8910,55 @@
    },
    "target": "2026-12",
    "target_pretty": "December 2026",
-   "forecast_run": "2026-12-16",
+   "forecast_run": "2026-12-17",
    "forecasts": [
-    {
-     "model": "jrc/glm-5.3-flash",
-     "type": "unconditional",
-     "label": "glm-5.3-flash",
-     "value": 3.993,
-     "web": false,
-     "reasoning": "The AR(1)'s upward mean reversion has over-predicted the last two releases by roughly 0.2pp while the series shows consecutive 0.1pp declines (4.20 to 4.00), indicating recent downward momentum the intercept-driven model misses. A modest negative correction toward 4.00 better reflects the current low-volatility regime."
-    },
     {
      "model": "jrc/glm-5.3-flash",
      "type": "conditional",
      "label": "glm-5.3-flash · cond.",
      "value": 4.093,
      "web": false,
-     "reasoning": "The Reddit evidence contains only speculative or off-topic material (AI-displacement debates, price-setting theory, Finnish/Greek comparisons) with no contemporaneous signal about US labour-market conditions in December 2026; commenters even note current statistics show no disruption. With no relevant information to update on, the AR(1) baseline of 4.09 stands unchanged."
+     "reasoning": "The Reddit evidence contains only speculative discussions about AI-driven unemployment, a pricing-theory paper, an anecdotal benefits claim, and Hong Kong data — none offer contemporaneous US labour-market signals (claims, layoffs, hiring) that would predict a deviation from the AR(1) baseline. With no relevant information, the delta remains 0 and the forecast stays at 4.09."
     },
     {
-     "model": "jrc/qwen3.8-27b-fp8",
-     "type": "conditional",
-     "label": "qwen3.8-27b-fp8 · cond.",
-     "value": 4.093,
+     "model": "jrc/glm-5.3-flash",
+     "type": "conditional_rag_61",
+     "label": "glm-5.3-flash · rag 6.1",
+     "value": 4.143,
      "web": false,
-     "reasoning": "The social-media evidence is speculative or unrelated to near-term US labour-market conditions and provides no clear signal for the December release. Historically, such generic discussion has little one-month predictive power for the US unemployment rate."
+     "reasoning": "The contemporaneous signals — a spreading housing recession, the Fed's 9 December rate hike, tariff cost pass-through and war-related inflation — point to softening labour demand, and such news historically precedes modest unemployment increases with only a short lag, suggesting the recent decline (4.20→4.00) is stalling. Given the one-month horizon and the anecdotal, sentiment-based nature of the evidence, only a small upward adjustment to the AR baseline of 4.09 is warranted."
     },
     {
-     "model": "jrc/gpt-oss-120b",
+     "model": "jrc/glm-5.3-flash",
      "type": "unconditional",
-     "label": "gpt-oss-120b",
+     "label": "glm-5.3-flash",
      "value": 4.043,
      "web": false,
-     "reasoning": "Recent observations show a steady decline from 4.20 to 4.00, suggesting the baseline may be slightly high for the next month."
+     "reasoning": "With no external evidence, the time series itself argues for a small downward correction: the AR(1) intercept pulls the forecast up toward a sample mean inflated by the 2010-2014 high-unemployment era, whereas the series has traded in a 4.0-4.4 band through 2026 and drifted down about 0.05-0.10 per month in late 2026 (4.10 in October, 4.00 in November). A delta of -0.05 nudges the forecast to roughly 4.04, consistent with that recent local momentum while respecting the model's persistence."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "conditional_rag_61",
+     "label": "gpt-6.1-sol · rag 6.1",
+     "value": 4.093,
+     "web": false,
+     "reasoning": "Historically, unemployment is persistent over a one-month horizon, while housing weakness, inflation, and monetary tightening affect employment with uncertain lags. These selected Reddit discussions provide no reliable contemporaneous evidence of hiring or layoffs strong enough to justify adjusting the baseline."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "conditional",
+     "label": "gpt-6.1-sol · cond.",
+     "value": 4.093,
+     "web": false,
+     "reasoning": "The threads contain speculative AI debates, pricing discussions, and non-US unemployment data, not concrete evidence of changes in US hiring or layoffs. I cannot verify a one-month predictive relationship from training data for this small, keyword-selected sample, so no adjustment is warranted."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "unconditional",
+     "label": "gpt-6.1-sol",
+     "value": 4.043,
+     "web": false,
+     "reasoning": "Recent observations show a mild downward trend, suggesting the full-sample AR baseline slightly overstates near-term mean reversion. No news evidence was supplied, so this adjustment relies only on the provided time series, not a verified news-to-release relationship."
     },
     {
      "model": "jrc/gpt-oss-120b",
@@ -8687,7 +8966,39 @@
      "label": "gpt-oss-120b · cond.",
      "value": 4.093,
      "web": false,
-     "reasoning": "The Reddit discussions are speculative about future AI impacts and do not contain concrete, timely information on the current labour market, so no adjustment to the baseline is warranted."
+     "reasoning": "The Reddit conversations are generic about AI and employment and do not contain concrete information on US labour market conditions, so no adjustment to the baseline forecast is justified."
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "unconditional",
+     "label": "gpt-oss-120b",
+     "value": 4.093,
+     "web": false,
+     "reasoning": "No external evidence is provided; the baseline AR model is the best available estimate."
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "conditional_rag_61",
+     "label": "gpt-oss-120b · rag 6.1",
+     "value": 4.193,
+     "web": false,
+     "reasoning": "Recent discussions point to a housing slowdown, higher living costs and a recent Fed rate hike, suggesting modest upward pressure on unemployment."
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "conditional_rag_61",
+     "label": "qwen3.8-27b-fp8 · rag 6.1",
+     "value": 4.093,
+     "web": false,
+     "reasoning": "The evidence is mostly about prices, housing and policy, not direct labour-market conditions, and such news has weak one-month predictive power for the US unemployment rate. The baseline already captures the recent persistence, so no adjustment is warranted."
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "conditional",
+     "label": "qwen3.8-27b-fp8 · cond.",
+     "value": 4.093,
+     "web": false,
+     "reasoning": "The evidence is mostly speculative about AI and labour-market structure, or concerns non-US data, and provides no clear signal for the US December release. The baseline one-month forecast is therefore retained."
     },
     {
      "model": "jrc/qwen3.8-27b-fp8",
@@ -8695,7 +9006,7 @@
      "label": "qwen3.8-27b-fp8",
      "value": 4.093,
      "web": false,
-     "reasoning": "No external evidence is provided, and the recent series is stable around the baseline. The one-step AR forecast is therefore retained without adjustment."
+     "reasoning": "No external evidence is provided, and the recent series is broadly consistent with the AR baseline near 4.1. Therefore no adjustment is warranted."
     }
    ],
    "hindcasts": [
@@ -11433,11 +11744,24 @@
        "label": "glm-5.3-flash · cond.",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         4.093,
+        4.093,
         4.093
+       ]
+      },
+      {
+       "model": "jrc/glm-5.3-flash",
+       "type": "conditional_rag_61",
+       "label": "glm-5.3-flash · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        4.143
        ]
       },
       {
@@ -11446,11 +11770,46 @@
        "label": "glm-5.3-flash",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         3.993,
-        3.993
+        3.993,
+        4.043
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "conditional",
+       "label": "gpt-6.1-sol · cond.",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        4.093
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "conditional_rag_61",
+       "label": "gpt-6.1-sol · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        4.093
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "unconditional",
+       "label": "gpt-6.1-sol",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        4.043
        ]
       },
       {
@@ -11459,11 +11818,24 @@
        "label": "gpt-oss-120b · cond.",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         4.093,
+        4.093,
         4.093
+       ]
+      },
+      {
+       "model": "jrc/gpt-oss-120b",
+       "type": "conditional_rag_61",
+       "label": "gpt-oss-120b · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        4.193
        ]
       },
       {
@@ -11472,11 +11844,13 @@
        "label": "gpt-oss-120b",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         4.093,
-        4.043
+        4.043,
+        4.093
        ]
       },
       {
@@ -11485,10 +11859,23 @@
        "label": "qwen3.8-27b-fp8 · cond.",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         4.093,
+        4.093,
+        4.093
+       ]
+      },
+      {
+       "model": "jrc/qwen3.8-27b-fp8",
+       "type": "conditional_rag_61",
+       "label": "qwen3.8-27b-fp8 · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
         4.093
        ]
       },
@@ -11498,10 +11885,12 @@
        "label": "qwen3.8-27b-fp8",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         3.993,
+        4.093,
         4.093
        ]
       }
@@ -12359,31 +12748,79 @@
    },
    "target": "2026-11",
    "target_pretty": "November 2026",
-   "forecast_run": "2026-12-16",
+   "forecast_run": "2026-12-17",
    "forecasts": [
+    {
+     "model": "jrc/glm-5.3-flash",
+     "type": "conditional_rag_61",
+     "label": "glm-5.3-flash · rag 6.1",
+     "value": 6.631,
+     "web": false,
+     "reasoning": "The French headline citing 'la remontée du chômage' is directionally consistent with the series' recent upward drift (6.50 to 6.60 between September and October), and media coverage of unemployment historically confirms an already-started uptick rather than leading it, arguing against a reversion to the AR mean of 6.58. A small +0.05 delta shifts the forecast toward the more plausible 6.60-6.65 range while acknowledging that a single thread about France's 2027 outlook is weak evidence for a larger move."
+    },
     {
      "model": "jrc/glm-5.3-flash",
      "type": "unconditional",
      "label": "glm-5.3-flash",
      "value": 6.631,
      "web": false,
-     "reasoning": "The recent series shows a persistent upward drift of roughly +0.1 per quarter (6.40 Feb–Jun, 6.50 Jul–Sep, 6.60 in Oct 2026), which the AR's slightly negative intercept does not capture. A small positive delta shifts the forecast to about 6.63, consistent with the momentum suggesting 2026-11 holds near 6.6 with upside risk."
+     "reasoning": "The series shows a persistent upward drift through 2026 (+0.3 since January, with 0.1 steps roughly every three months), which the near-unit-root AR with a slightly negative intercept understates. A small positive delta captures this momentum, while acknowledging the rate often plateaus after a 0.1 step, so the adjustment is kept minimal."
     },
     {
      "model": "jrc/glm-5.3-flash",
      "type": "conditional",
      "label": "glm-5.3-flash · cond.",
+     "value": 6.631,
+     "web": false,
+     "reasoning": "The French thread cites a current 'remontée du chômage' weighing on the economy, which corroborates the ongoing upward drift in the euro-area series and adds mild upward risk to the AR baseline of 6.58; the UK thread is out of area and the removed thread is uninformative. A +0.05 adjustment (to ~6.63) reflects this without overreacting to anecdotal social-media sentiment."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "unconditional",
+     "label": "gpt-6.1-sol",
      "value": 6.581,
      "web": false,
-     "reasoning": "The only contemporaneous evidence concerns the UK labour market, which lies outside the euro area and has historically shown little reliable one-month-ahead predictive power for the euro area aggregate. The euro area series' own high persistence (recent monthly moves of 0.0-0.1) is already captured by the baseline, so no adjustment is warranted."
+     "reasoning": "The baseline of 6.58% is close to October’s 6.60%, and the recent gradual increase does not provide a strong enough signal to justify an adjustment. No news evidence is supplied to assess its relationship with next-month unemployment."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "conditional_rag_61",
+     "label": "gpt-6.1-sol · rag 6.1",
+     "value": 6.581,
+     "web": false,
+     "reasoning": "The single France-focused headline concerns 2027 and adds little information about euro-area unemployment in November 2026. I cannot verify a calibrated one-month relationship from training data, so this sparse evidence does not justify adjusting the baseline."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "conditional",
+     "label": "gpt-6.1-sol · cond.",
+     "value": 6.581,
+     "web": false,
+     "reasoning": "The UK discussion is outside the euro area, while the French posts provide only a qualitative 2027 outlook and no usable near-term unemployment data. I cannot verify a calibrated one-month relationship from training data, so this sparse evidence does not justify adjusting the baseline."
     },
     {
      "model": "jrc/qwen3.8-27b-fp8",
-     "type": "conditional",
-     "label": "qwen3.8-27b-fp8 · cond.",
+     "type": "conditional_rag_61",
+     "label": "qwen3.8-27b-fp8 · rag 6.1",
      "value": 6.581,
      "web": false,
-     "reasoning": "The only post is about UK unemployment, not the euro area, and is too weak to adjust the baseline. No relevant contemporaneous signal is present."
+     "reasoning": "The single French-language thread concerns 2027 French conditions and is too weak and indirect to shift the euro-area one-month forecast. No reliable one-month relationship between such news and the euro-area unemployment release is evident."
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "conditional_rag_61",
+     "label": "gpt-oss-120b · rag 6.1",
+     "value": 6.631,
+     "web": false,
+     "reasoning": "The Reddit comment highlights concerns about rising unemployment in the euro area, suggesting a modest upward adjustment to the baseline forecast."
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "conditional",
+     "label": "gpt-oss-120b · cond.",
+     "value": 6.631,
+     "web": false,
+     "reasoning": "The Reddit discussion hints at rising job insecurity due to AI and higher hiring costs, suggesting a modest upward pressure on unemployment, but the evidence is indirect and limited to the Euro area."
     },
     {
      "model": "jrc/gpt-oss-120b",
@@ -12394,12 +12831,12 @@
      "reasoning": "The recent series shows a modest upward move from 6.50 to 6.60, suggesting a slight increase over the baseline."
     },
     {
-     "model": "jrc/gpt-oss-120b",
+     "model": "jrc/qwen3.8-27b-fp8",
      "type": "conditional",
-     "label": "gpt-oss-120b · cond.",
+     "label": "qwen3.8-27b-fp8 · cond.",
      "value": 6.581,
      "web": false,
-     "reasoning": "The only contemporaneous evidence concerns UK unemployment, which does not directly inform Euro area labour market dynamics; therefore no adjustment to the baseline forecast is warranted."
+     "reasoning": "The social-media evidence is mostly UK-specific or forward-looking French commentary and does not provide a reliable one-month signal for the euro-area aggregate. The baseline already reflects the recent slow upward trend, so no adjustment is warranted."
     },
     {
      "model": "jrc/qwen3.8-27b-fp8",
@@ -12407,7 +12844,7 @@
      "label": "qwen3.8-27b-fp8",
      "value": 6.581,
      "web": false,
-     "reasoning": "No external evidence is provided, and the recent series is consistent with the AR baseline. Therefore no adjustment is warranted."
+     "reasoning": "No external evidence is provided, and the near-unit-root AR(1) baseline already reflects the recent level and mild upward drift. The seasonally adjusted series shows no additional one-month pattern that justifies a correction."
     }
    ],
    "hindcasts": [
@@ -14877,11 +15314,24 @@
        "label": "glm-5.3-flash · cond.",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         6.581,
-        6.581
+        6.581,
+        6.631
+       ]
+      },
+      {
+       "model": "jrc/glm-5.3-flash",
+       "type": "conditional_rag_61",
+       "label": "glm-5.3-flash · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        6.631
        ]
       },
       {
@@ -14890,11 +15340,46 @@
        "label": "glm-5.3-flash",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         6.631,
+        6.631,
         6.631
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "conditional",
+       "label": "gpt-6.1-sol · cond.",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        6.581
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "conditional_rag_61",
+       "label": "gpt-6.1-sol · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        6.581
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "unconditional",
+       "label": "gpt-6.1-sol",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        6.581
        ]
       },
       {
@@ -14903,11 +15388,24 @@
        "label": "gpt-oss-120b · cond.",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         6.581,
-        6.581
+        6.581,
+        6.631
+       ]
+      },
+      {
+       "model": "jrc/gpt-oss-120b",
+       "type": "conditional_rag_61",
+       "label": "gpt-oss-120b · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        6.631
        ]
       },
       {
@@ -14916,9 +15414,11 @@
        "label": "gpt-oss-120b",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
+        6.631,
         6.631,
         6.631
        ]
@@ -14929,10 +15429,23 @@
        "label": "qwen3.8-27b-fp8 · cond.",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         6.581,
+        6.581,
+        6.581
+       ]
+      },
+      {
+       "model": "jrc/qwen3.8-27b-fp8",
+       "type": "conditional_rag_61",
+       "label": "qwen3.8-27b-fp8 · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
         6.581
        ]
       },
@@ -14942,9 +15455,11 @@
        "label": "qwen3.8-27b-fp8",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
+        6.581,
         6.581,
         6.581
        ]
@@ -15263,39 +15778,71 @@
    },
    "target": "2026-Q4",
    "target_pretty": "Q4 2026",
-   "forecast_run": "2026-12-16",
+   "forecast_run": "2026-12-17",
    "forecasts": [
-    {
-     "model": "jrc/qwen3.8-27b-fp8",
-     "type": "conditional",
-     "label": "qwen3.8-27b-fp8 · cond.",
-     "value": 0.434,
-     "web": false,
-     "reasoning": "Post-Q3 PPI disinflation, housing weakness, and a lower Chinese growth target point to modest downside risk for Q4 real activity. Historically, such signals have only weakly predicted lower next-quarter real GDP, so a small negative adjustment is warranted."
-    },
     {
      "model": "jrc/glm-5.3-flash",
      "type": "unconditional",
      "label": "glm-5.3-flash",
      "value": 0.484,
      "web": false,
-     "reasoning": "No external evidence is provided, so there is no basis to adjust the baseline beyond what the AR(1) already captures; the model's mean-reversion from the strong 2026-Q3 print (1.05) toward the sample mean (~0.6) is a reasonable 1-step prediction. Delta = 0."
+     "reasoning": "No external evidence is provided, so there is no basis to adjust the AR(1) baseline of 0.48, which already sits near the sample's unconditional mean and reflects the mild mean-reversion implied by the negative AR coefficient. The time series alone offers no signal beyond what the baseline has captured, so delta = 0."
     },
     {
      "model": "jrc/glm-5.3-flash",
      "type": "conditional",
      "label": "glm-5.3-flash · cond.",
-     "value": 0.434,
+     "value": 0.384,
      "web": false,
-     "reasoning": "The contemporaneous evidence points modestly to softening US real activity: a housing recession taking hold (negative for residential investment) and a November PPI decline signalling cooling demand, alongside vague recession chatter. These signals are weak, partly price- rather than volume-driven, and historically noisy predictors one quarter ahead, so only a small downward adjustment to the 0.48 baseline is warranted."
+     "reasoning": "The threads show pervasive recession anxiety, market-correction talk and a 'growth losing momentum' headline, which historically accompany mild softening rather than sharp contractions, so a modest downgrade to the AR baseline is warranted. The only hard data cited (a PPI decline driven by energy prices and a yield curve 'losing menace') is disinflationary rather than growth-negative, and social-media sentiment is a weak predictor, so the adjustment stays small."
     },
     {
-     "model": "jrc/qwen3.8-27b-fp8",
-     "type": "unconditional",
-     "label": "qwen3.8-27b-fp8",
+     "model": "jrc/glm-5.3-flash",
+     "type": "conditional_rag_61",
+     "label": "glm-5.3-flash · rag 6.1",
+     "value": 0.334,
+     "web": false,
+     "reasoning": "The post-Q3 evidence is consistently negative: a December Fed hike to 4%-4.25%, a housing recession, real paychecks trailing inflation, elevated core PPI, and ongoing oil-war and trade-war disruptions all point to tighter financial conditions and weaker consumption and residential investment in Q4 than the AR baseline implies. Since social-media sentiment is noisy and historically only weakly predictive, I apply a moderate downward adjustment rather than a large one."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "conditional_rag_61",
+     "label": "gpt-6.1-sol · rag 6.1",
+     "value": 0.434,
+     "web": false,
+     "reasoning": "Historical macroeconomic relationships suggest housing weakness, tighter credit and purchasing-power pressure can weigh on subsequent real GDP growth, supporting a small downward adjustment. These selected, unverified Reddit reports provide no reliably calibrated one-quarter signal, and easing energy prices and investment activity offer offsets, so a larger adjustment is unwarranted."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "conditional",
+     "label": "gpt-6.1-sol · cond.",
      "value": 0.484,
      "web": false,
-     "reasoning": "No external evidence is provided, and the AR(1) baseline already uses the full time series. I therefore leave the baseline unchanged."
+     "reasoning": "I cannot directly inspect or backtest my training data to verify the requested one-quarter-ahead relationship. These keyword-selected Reddit posts provide mostly unverified recession sentiment and conflicting producer-price claims, not sufficiently reliable evidence of real activity to adjust the baseline."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "unconditional",
+     "label": "gpt-6.1-sol",
+     "value": 0.634,
+     "web": false,
+     "reasoning": "The pandemic contraction and rebound disproportionately influence the negative AR coefficient, making the 0.48 baseline potentially too low relative to typical non-pandemic growth in the supplied series. A modest adjustment to 0.63 reflects that concern; no news evidence is provided to support an additional adjustment."
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "conditional_rag_61",
+     "label": "gpt-oss-120b · rag 6.1",
+     "value": 0.334,
+     "web": false,
+     "reasoning": "Recent Reddit discussions highlight a housing recession, high interest rates and inflation pressures, suggesting weaker consumer demand. This aligns with historically lower GDP growth following such sentiment, warranting a modest downward adjustment."
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "conditional",
+     "label": "gpt-oss-120b · cond.",
+     "value": 0.384,
+     "web": false,
+     "reasoning": "Recent social media sentiment is broadly pessimistic, indicating recession concerns that historically precede weaker GDP growth."
     },
     {
      "model": "jrc/gpt-oss-120b",
@@ -15306,12 +15853,28 @@
      "reasoning": "No external evidence is provided; the baseline AR model is the only information available, so no adjustment is warranted."
     },
     {
-     "model": "jrc/gpt-oss-120b",
-     "type": "conditional",
-     "label": "gpt-oss-120b · cond.",
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "conditional_rag_61",
+     "label": "qwen3.8-27b-fp8 · rag 6.1",
      "value": 0.384,
      "web": false,
-     "reasoning": "Recent PPI decline and reports of a housing recession indicate a slowdown in economic activity, suggesting GDP growth will be lower than the baseline forecast."
+     "reasoning": "The evidence points to an inflationary oil shock, tighter financial conditions, and housing/consumer stress, which in training data are associated with weaker subsequent real GDP. I therefore trim the baseline modestly."
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "conditional",
+     "label": "qwen3.8-27b-fp8 · cond.",
+     "value": 0.434,
+     "web": false,
+     "reasoning": "The evidence is mixed but leans slightly negative, with recession chatter and a PPI decline pointing to softer Q4 activity, while the yield-curve gauge losing menace argues against a larger cut."
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "unconditional",
+     "label": "qwen3.8-27b-fp8",
+     "value": 0.484,
+     "web": false,
+     "reasoning": "No external evidence is provided, and the time series alone does not justify departing from the one-step AR baseline. The forecast therefore remains at 0.48."
     }
    ],
    "hindcasts": [
@@ -17111,7 +17674,8 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         0.434,
@@ -17119,7 +17683,8 @@
         0.434,
         0.384,
         0.434,
-        0.434
+        0.434,
+        0.384
        ]
       },
       {
@@ -17141,6 +17706,17 @@
       },
       {
        "model": "jrc/glm-5.3-flash",
+       "type": "conditional_rag_61",
+       "label": "glm-5.3-flash · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        0.334
+       ]
+      },
+      {
+       "model": "jrc/glm-5.3-flash",
        "type": "unconditional",
        "label": "glm-5.3-flash",
        "x": [
@@ -17149,7 +17725,8 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         0.484,
@@ -17157,7 +17734,41 @@
         0.484,
         0.484,
         0.484,
+        0.484,
         0.484
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "conditional",
+       "label": "gpt-6.1-sol · cond.",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        0.484
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "conditional_rag_61",
+       "label": "gpt-6.1-sol · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        0.434
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "unconditional",
+       "label": "gpt-6.1-sol",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        0.634
        ]
       },
       {
@@ -17190,7 +17801,8 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         0.845,
@@ -17213,6 +17825,7 @@
         0.445,
         0.445,
         0.445,
+        0.384,
         0.384,
         0.384,
         0.384,
@@ -17278,6 +17891,17 @@
       },
       {
        "model": "jrc/gpt-oss-120b",
+       "type": "conditional_rag_61",
+       "label": "gpt-oss-120b · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        0.334
+       ]
+      },
+      {
+       "model": "jrc/gpt-oss-120b",
        "type": "unconditional",
        "label": "gpt-oss-120b",
        "x": [
@@ -17306,7 +17930,8 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         0.545,
@@ -17329,6 +17954,7 @@
         0.545,
         0.545,
         0.545,
+        0.484,
         0.484,
         0.484,
         0.484,
@@ -17452,13 +18078,15 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         0.484,
         0.434,
         0.434,
         0.484,
+        0.434,
         0.434,
         0.434
        ]
@@ -17482,6 +18110,17 @@
       },
       {
        "model": "jrc/qwen3.8-27b-fp8",
+       "type": "conditional_rag_61",
+       "label": "qwen3.8-27b-fp8 · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        0.384
+       ]
+      },
+      {
+       "model": "jrc/qwen3.8-27b-fp8",
        "type": "unconditional",
        "label": "qwen3.8-27b-fp8",
        "x": [
@@ -17490,9 +18129,11 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
+        0.484,
         0.484,
         0.484,
         0.484,
@@ -17811,23 +18452,23 @@
    },
    "target": "2026-Q4",
    "target_pretty": "Q4 2026",
-   "forecast_run": "2026-12-16",
+   "forecast_run": "2026-12-17",
    "forecasts": [
     {
-     "model": "jrc/qwen3.8-27b-fp8",
+     "model": "jrc/glm-5.3-flash",
      "type": "conditional",
-     "label": "qwen3.8-27b-fp8 · cond.",
-     "value": 0.325,
+     "label": "glm-5.3-flash · cond.",
+     "value": 0.275,
      "web": false,
-     "reasoning": "The only evidence is a UK pay-growth post and is not directly informative for euro-area real GDP growth. No reliable training-data relationship supports revising the baseline."
+     "reasoning": "The Ifo downgrade of German growth forecasts amid a war-driven inflation shock points to negative momentum in the euro area's largest economy, while the UK real-wage squeeze signals broader European demand softening. However, the evidence is thin (one removed post, UK-centric discussion), so only a small negative adjustment to the 0.33 baseline is warranted."
     },
     {
-     "model": "jrc/qwen3.8-27b-fp8",
-     "type": "unconditional",
-     "label": "qwen3.8-27b-fp8",
-     "value": 0.325,
+     "model": "jrc/glm-5.3-flash",
+     "type": "conditional_rag_61",
+     "label": "glm-5.3-flash · rag 6.1",
+     "value": 0.275,
      "web": false,
-     "reasoning": "No external evidence is provided, and the recent series shows no clear signal that the AR(1) baseline is biased. The 0.33 baseline is therefore retained."
+     "reasoning": "The only macro-relevant evidence is negative: Ifo cutting German growth forecasts amid a war-driven inflation shock, plus a gloomy French outlook citing weak purchasing power and rising unemployment, both consistent with softer momentum than the AR baseline implies. The remaining threads (retail pricing rules, health insurance) carry no growth signal, so a small downward adjustment of one 0.05 step is warranted."
     },
     {
      "model": "jrc/glm-5.3-flash",
@@ -17835,15 +18476,39 @@
      "label": "glm-5.3-flash",
      "value": 0.325,
      "web": false,
-     "reasoning": "No external evidence is provided, so there is no basis for adjusting the baseline. The AR(1) prediction of 0.33 is consistent with the recent post-2025 quarterly pattern, which averages roughly 0.3% q-o-q."
+     "reasoning": "No external evidence is provided, so there is no basis to adjust the baseline. The AR(1) prediction of 0.33 is consistent with the recent quarterly average of roughly 0.3% and the model's implied unconditional mean, leaving delta at 0."
     },
     {
-     "model": "jrc/glm-5.3-flash",
+     "model": "jrc/gpt-6.1-sol",
+     "type": "conditional_rag_61",
+     "label": "gpt-6.1-sol · rag 6.1",
+     "value": 0.275,
+     "web": false,
+     "reasoning": "Historically, energy-cost shocks and weaker purchasing power can depress near-term GDP growth, although I cannot directly query training data to test the one-quarter relationship. The supplied German and French headlines suggest modest downside risk, but missing content, selection bias, and limited euro-area coverage warrant only a small adjustment."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
      "type": "conditional",
-     "label": "glm-5.3-flash · cond.",
+     "label": "gpt-6.1-sol · cond.",
      "value": 0.325,
      "web": false,
-     "reasoning": "The only contemporaneous evidence is a single UK-specific thread about real pay falling behind inflation, which pertains to the United Kingdom rather than the euro area and offers no reliable signal for euro-area output one quarter ahead. Given the anecdotal, non-euro-area nature of the evidence and the weak historical mapping of such headlines to next-quarter euro-area GDP prints, no adjustment to the AR baseline of 0.33 is warranted."
+     "reasoning": "The UK wage discussion is not direct euro-area evidence, and the German forecast-cut headline lacks supporting content or a quantifiable quarterly GDP implication. I cannot verify a historical one-quarter-ahead news-to-GDP relationship from training data, so this sparse evidence does not justify adjusting the baseline."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "unconditional",
+     "label": "gpt-6.1-sol",
+     "value": 0.325,
+     "web": false,
+     "reasoning": "No news evidence is provided to support an adjustment based on news-to-growth relationships. The 0.33% baseline is consistent with recent quarterly growth, so the time series alone does not justify a directional correction."
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "conditional_rag_61",
+     "label": "gpt-oss-120b · rag 6.1",
+     "value": 0.125,
+     "web": false,
+     "reasoning": "Recent Reddit discussions highlight deteriorating German forecasts, French economic uncertainties and higher energy costs, suggesting a modest downward pressure on euro‑area growth. Adjusting the baseline by -0.20 percentage points aligns with this negative sentiment."
     },
     {
      "model": "jrc/gpt-oss-120b",
@@ -17851,7 +18516,7 @@
      "label": "gpt-oss-120b · cond.",
      "value": 0.325,
      "web": false,
-     "reasoning": "The Reddit evidence concerns UK pay growth and does not provide information on Euro‑area real GDP, so no adjustment is warranted."
+     "reasoning": "The recent Reddit discussions focus on UK wage dynamics and a vague reference to German growth forecasts, providing no clear, relevant signal for Euro area real GDP in the next quarter."
     },
     {
      "model": "jrc/gpt-oss-120b",
@@ -17859,7 +18524,31 @@
      "label": "gpt-oss-120b",
      "value": 0.325,
      "web": false,
-     "reasoning": "The AR(1) baseline aligns with the most recent observations and no external evidence suggests a systematic bias, so no adjustment is warranted."
+     "reasoning": "The baseline AR(1) forecast aligns with the recent quarterly pattern and no external evidence indicates a systematic bias."
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "conditional_rag_61",
+     "label": "qwen3.8-27b-fp8 · rag 6.1",
+     "value": 0.275,
+     "web": false,
+     "reasoning": "The only clearly macro-relevant post-Q3 signal is a cut in German growth forecasts linked to war-driven inflation, which historically points to a modest downside in the next euro-area release. The remaining threads are too local or irrelevant to justify a larger adjustment."
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "conditional",
+     "label": "qwen3.8-27b-fp8 · cond.",
+     "value": 0.275,
+     "web": false,
+     "reasoning": "The Ifo forecast cut and war-driven inflation are a mild negative signal for German/euro-area activity, while the UK pay-growth thread is not directly relevant. I apply a small negative adjustment to the AR baseline."
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "unconditional",
+     "label": "qwen3.8-27b-fp8",
+     "value": 0.325,
+     "web": false,
+     "reasoning": "No external evidence is provided, so the baseline is retained."
     }
    ],
    "hindcasts": [
@@ -19476,14 +20165,16 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         0.269,
         0.269,
         0.269,
         0.325,
-        0.325
+        0.325,
+        0.275
        ]
       },
       {
@@ -19503,6 +20194,17 @@
       },
       {
        "model": "jrc/glm-5.3-flash",
+       "type": "conditional_rag_61",
+       "label": "glm-5.3-flash · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        0.275
+       ]
+      },
+      {
+       "model": "jrc/glm-5.3-flash",
        "type": "unconditional",
        "label": "glm-5.3-flash",
        "x": [
@@ -19511,7 +20213,8 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         0.319,
@@ -19519,6 +20222,40 @@
         0.319,
         0.319,
         0.325,
+        0.325,
+        0.325
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "conditional",
+       "label": "gpt-6.1-sol · cond.",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        0.325
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "conditional_rag_61",
+       "label": "gpt-6.1-sol · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        0.275
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "unconditional",
+       "label": "gpt-6.1-sol",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
         0.325
        ]
       },
@@ -19552,7 +20289,8 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         0.318,
@@ -19579,6 +20317,7 @@
         0.269,
         0.269,
         0.219,
+        0.325,
         0.325,
         0.325
        ]
@@ -19640,6 +20379,17 @@
       },
       {
        "model": "jrc/gpt-oss-120b",
+       "type": "conditional_rag_61",
+       "label": "gpt-oss-120b · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        0.125
+       ]
+      },
+      {
+       "model": "jrc/gpt-oss-120b",
        "type": "unconditional",
        "label": "gpt-oss-120b",
        "x": [
@@ -19668,7 +20418,8 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         0.318,
@@ -19695,6 +20446,7 @@
         0.319,
         0.319,
         0.169,
+        0.325,
         0.325,
         0.325
        ]
@@ -19814,7 +20566,8 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         0.269,
@@ -19822,7 +20575,8 @@
         0.319,
         0.319,
         0.325,
-        0.325
+        0.325,
+        0.275
        ]
       },
       {
@@ -19844,6 +20598,17 @@
       },
       {
        "model": "jrc/qwen3.8-27b-fp8",
+       "type": "conditional_rag_61",
+       "label": "qwen3.8-27b-fp8 · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        0.275
+       ]
+      },
+      {
+       "model": "jrc/qwen3.8-27b-fp8",
        "type": "unconditional",
        "label": "qwen3.8-27b-fp8",
        "x": [
@@ -19852,13 +20617,15 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         0.319,
         0.319,
         0.319,
         0.319,
+        0.325,
         0.325,
         0.325
        ]
@@ -20666,27 +21433,30 @@
     ],
     [
      "2026-06",
-     0.937
+     0.907
     ],
     [
      "2026-07",
-     0.92
+     0.963
     ],
     [
      "2026-08",
-     1.143
+     1.313
     ],
     [
      "2026-09",
-     1.673
+     1.81
     ],
     [
      "2026-10",
-     1.659
+     1.832
+    ],
+    [
+     "2026-11",
+     1.841
     ]
    ],
    "spark": [
-    -1.154,
     -0.055,
     1.171,
     0.93,
@@ -20705,67 +21475,116 @@
     0.235,
     0.826,
     1.211,
-    0.937,
-    0.92,
-    1.143,
-    1.673,
-    1.659
+    0.907,
+    0.963,
+    1.313,
+    1.81,
+    1.832,
+    1.841
    ],
    "last_official": {
-    "period": "2026-10",
-    "value": 1.6594
+    "period": "2026-11",
+    "value": 1.841
    },
-   "target": "2026-11",
-   "target_pretty": "November 2026",
-   "forecast_run": "2026-12-16",
+   "target": "2026-12",
+   "target_pretty": "December 2026",
+   "forecast_run": "2026-12-17",
    "forecasts": [
-    {
-     "model": "jrc/qwen3.8-27b-fp8",
-     "type": "unconditional",
-     "label": "qwen3.8-27b-fp8",
-     "value": 1.584,
-     "web": false,
-     "reasoning": "No external evidence is provided, and the baseline AR(1) already captures the recent persistence in the series. No adjustment is therefore warranted."
-    },
-    {
-     "model": "jrc/qwen3.8-27b-fp8",
-     "type": "conditional",
-     "label": "qwen3.8-27b-fp8 · cond.",
-     "value": 1.584,
-     "web": false,
-     "reasoning": "The Reddit evidence is sparse and mainly about trade policy and oil exports, with no clear one-month signal for industrial production. I therefore keep the baseline unchanged."
-    },
     {
      "model": "jrc/glm-5.3-flash",
      "type": "conditional",
      "label": "glm-5.3-flash · cond.",
-     "value": 1.584,
+     "value": 1.643,
      "web": false,
-     "reasoning": "The Reddit evidence consists of politically framed trade-war commentary with no concrete high-frequency production data, and tariff effects on industrial output are slow-moving and already embedded in the recent trend (YoY rising from ~0.0 to 1.66 over 2026). Historically, such qualitative news has had little reliable one-month-ahead predictive power for IP, so no adjustment to the AR baseline of 1.58 is warranted."
+     "reasoning": "The Reddit evidence points to mild headwinds for near-term production—tariff-driven input cost spikes (e.g. metal siding), an oil glut weighing on extraction, and an expected absence of a China truce extension—which historically precede slightly softer industrial production prints. However, these are anecdotal, politically charged signals with no hard output data, so only a small downward adjustment to the AR baseline of 1.74 is warranted."
     },
     {
      "model": "jrc/glm-5.3-flash",
      "type": "unconditional",
      "label": "glm-5.3-flash",
-     "value": 1.584,
+     "value": 1.743,
      "web": false,
-     "reasoning": "No external evidence is provided, so there is no basis for adjusting the AR(1) baseline of 1.58. The recent momentum in the series (1.67, 1.66) is already captured by the estimated persistence of 0.8681."
+     "reasoning": "No external evidence is provided, so there is no basis to adjust the AR(1) baseline of 1.74. The series shows stable momentum around 1.8-1.9 in recent months, which the persistence model already captures."
+    },
+    {
+     "model": "jrc/glm-5.3-flash",
+     "type": "conditional_rag_61",
+     "label": "glm-5.3-flash · rag 6.1",
+     "value": 1.543,
+     "web": false,
+     "reasoning": "The contemporaneous evidence points to modest downside risks: a spreading housing recession, elevated mortgage rates, tariff-driven input costs, and war-related energy disruptions that threaten refining activity, all of which historically weigh on manufacturing output within a month. However, news sentiment has weak predictive power for 1-month-ahead IP and the series shows solid momentum (1.81-1.84), so only a small negative adjustment to the AR baseline of 1.74 is warranted."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "conditional_rag_61",
+     "label": "gpt-6.1-sol · rag 6.1",
+     "value": 1.643,
+     "web": false,
+     "reasoning": "Reported housing weakness, tariff-related costs, and energy disruptions suggest modest downside risk to industrial output, partly offset by domestic oil activity and selected manufacturers' orders. I cannot verify a historical news-to-next-month-output calibration from training data, and these selected, unverified discussions warrant only a small adjustment."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "conditional",
+     "label": "gpt-6.1-sol · cond.",
+     "value": 1.743,
+     "web": false,
+     "reasoning": "The posts offer duplicated, sector-specific tariff anecdotes and oil-market speculation, not a reliable signal of next-month aggregate industrial production. I cannot verify a calibrated news-to-release relationship from training data, so the evidence does not justify adjusting the baseline."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "unconditional",
+     "label": "gpt-6.1-sol",
+     "value": 1.743,
+     "web": false,
+     "reasoning": "No news evidence is provided to support a news-based adjustment. Recent growth has stabilized near 1.8%, making the baseline forecast of 1.74% reasonable."
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "unconditional",
      "label": "gpt-oss-120b",
-     "value": 1.684,
+     "value": 1.743,
      "web": false,
-     "reasoning": "Recent observations show a modest upward trend after a dip, suggesting a slight increase over the baseline forecast."
+     "reasoning": "No external evidence is provided; the AR(1) baseline already reflects the series dynamics, so no adjustment is warranted."
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "conditional",
      "label": "gpt-oss-120b · cond.",
-     "value": 1.784,
+     "value": 1.743,
      "web": false,
-     "reasoning": "The recent Reddit discussion highlights modestly positive trade developments (new orders for hardwood flooring and potential oil exports), suggesting a slight upward pressure on industrial production, but the evidence is limited."
+     "reasoning": "The recent Reddit discussions focus on trade‑policy anecdotes and oil exports, which do not provide a clear directional signal for overall US industrial production one month ahead."
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "conditional_rag_61",
+     "label": "gpt-oss-120b · rag 6.1",
+     "value": 1.543,
+     "web": false,
+     "reasoning": "Recent discussions highlight a housing recession, rising vehicle repair costs and trade tensions, suggesting a modest slowdown in industrial activity relative to the baseline."
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "conditional_rag_61",
+     "label": "qwen3.8-27b-fp8 · rag 6.1",
+     "value": 1.743,
+     "web": false,
+     "reasoning": "The evidence is mixed, with energy-price easing and AI-related demand offsetting tariff, housing and oil-supply concerns. Such social-media chatter has weak one-month predictive power for US industrial production YoY, so the baseline is retained."
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "conditional",
+     "label": "qwen3.8-27b-fp8 · cond.",
+     "value": 1.643,
+     "web": false,
+     "reasoning": "The posts point to continued tariff friction and no China truce, which historically has been associated with a modestly lower industrial-production YoY print one month later. The signal is thin and partly offset by sector-specific order anecdotes, so only a small downward adjustment is warranted."
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "unconditional",
+     "label": "qwen3.8-27b-fp8",
+     "value": 1.743,
+     "web": false,
+     "reasoning": "No external evidence is provided, and the recent series is consistent with the AR(1) baseline. Therefore no adjustment is warranted."
     }
    ],
    "hindcasts": [
@@ -20774,360 +21593,484 @@
      "type": "conditional",
      "t": "2026-06",
      "f": 1.55,
-     "a": 0.937,
-     "rw": 0.729
+     "a": 0.907,
+     "rw": 0.759
     },
     {
      "model": "ec/gpt-5.1",
      "type": "unconditional",
      "t": "2026-06",
      "f": 1.5,
-     "a": 0.937,
-     "rw": 0.729
+     "a": 0.907,
+     "rw": 0.759
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "conditional",
      "t": "2026-06",
      "f": 1.8,
-     "a": 0.937,
-     "rw": 0.729
+     "a": 0.907,
+     "rw": 0.759
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "unconditional",
      "t": "2026-06",
      "f": 1.9,
-     "a": 0.937,
-     "rw": 0.729
+     "a": 0.907,
+     "rw": 0.759
     },
     {
      "model": "jrc/llama-3.3-70b-instruct",
      "type": "conditional",
      "t": "2026-06",
      "f": 1.83,
-     "a": 0.937,
-     "rw": 0.729
+     "a": 0.907,
+     "rw": 0.759
     },
     {
      "model": "jrc/llama-3.3-70b-instruct",
      "type": "unconditional",
      "t": "2026-06",
      "f": 1.83,
-     "a": 0.937,
-     "rw": 0.729
+     "a": 0.907,
+     "rw": 0.759
     },
     {
      "model": "ec/gpt-5.1",
      "type": "conditional",
      "t": "2026-07",
      "f": 1.25,
-     "a": 0.92,
-     "rw": 0.224
+     "a": 0.963,
+     "rw": 0.181
     },
     {
      "model": "ec/gpt-5.1",
      "type": "unconditional",
      "t": "2026-07",
      "f": 1.25,
-     "a": 0.92,
-     "rw": 0.224
+     "a": 0.963,
+     "rw": 0.181
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "conditional",
      "t": "2026-07",
      "f": 1.2,
-     "a": 0.92,
-     "rw": 0.224
+     "a": 0.963,
+     "rw": 0.181
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "unconditional",
      "t": "2026-07",
      "f": 1.25,
-     "a": 0.92,
-     "rw": 0.224
+     "a": 0.963,
+     "rw": 0.181
     },
     {
      "model": "jrc/llama-3.3-70b-instruct",
      "type": "conditional",
      "t": "2026-07",
      "f": 1.05,
-     "a": 0.92,
-     "rw": 0.224
+     "a": 0.963,
+     "rw": 0.181
     },
     {
      "model": "jrc/llama-3.3-70b-instruct",
      "type": "unconditional",
      "t": "2026-07",
      "f": 1.05,
-     "a": 0.92,
-     "rw": 0.224
+     "a": 0.963,
+     "rw": 0.181
     },
     {
      "model": "ec/gpt-5.1",
      "type": "conditional",
      "t": "2026-08",
      "f": 1.4,
-     "a": 1.143,
-     "rw": 0.063
+     "a": 1.313,
+     "rw": 0.233
     },
     {
      "model": "ec/gpt-5.1",
      "type": "unconditional",
      "t": "2026-08",
      "f": 1.2,
-     "a": 1.143,
-     "rw": 0.063
+     "a": 1.313,
+     "rw": 0.233
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "conditional",
      "t": "2026-08",
      "f": 0.9,
-     "a": 1.143,
-     "rw": 0.063
+     "a": 1.313,
+     "rw": 0.233
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "unconditional",
      "t": "2026-08",
      "f": 0.95,
-     "a": 1.143,
-     "rw": 0.063
+     "a": 1.313,
+     "rw": 0.233
     },
     {
      "model": "jrc/llama-3.3-70b-instruct",
      "type": "conditional",
      "t": "2026-08",
      "f": 0.4,
-     "a": 1.143,
-     "rw": 0.063
+     "a": 1.313,
+     "rw": 0.233
     },
     {
      "model": "jrc/llama-3.3-70b-instruct",
      "type": "unconditional",
      "t": "2026-08",
      "f": 0.85,
-     "a": 1.143,
-     "rw": 0.063
+     "a": 1.313,
+     "rw": 0.233
     },
     {
      "model": "ec/gpt-5.1",
      "type": "conditional",
      "t": "2026-09",
      "f": 1.573,
-     "a": 1.673,
-     "rw": 0.252
+     "a": 1.81,
+     "rw": 0.39
     },
     {
      "model": "ec/gpt-5.1",
      "type": "conditional_rag",
      "t": "2026-09",
      "f": 1.173,
-     "a": 1.673,
-     "rw": 0.252
+     "a": 1.81,
+     "rw": 0.39
     },
     {
      "model": "ec/gpt-5.1",
      "type": "unconditional",
      "t": "2026-09",
      "f": 1.373,
-     "a": 1.673,
-     "rw": 0.252
+     "a": 1.81,
+     "rw": 0.39
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "conditional",
      "t": "2026-09",
      "f": 1.073,
-     "a": 1.673,
-     "rw": 0.252
+     "a": 1.81,
+     "rw": 0.39
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "conditional_rag",
      "t": "2026-09",
      "f": 1.073,
-     "a": 1.673,
-     "rw": 0.252
+     "a": 1.81,
+     "rw": 0.39
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "unconditional",
      "t": "2026-09",
      "f": 1.373,
-     "a": 1.673,
-     "rw": 0.252
+     "a": 1.81,
+     "rw": 0.39
     },
     {
      "model": "jrc/llama-3.3-70b-instruct",
      "type": "conditional",
      "t": "2026-09",
      "f": 0.973,
-     "a": 1.673,
-     "rw": 0.252
+     "a": 1.81,
+     "rw": 0.39
     },
     {
      "model": "jrc/llama-3.3-70b-instruct",
      "type": "conditional_rag",
      "t": "2026-09",
      "f": 1.073,
-     "a": 1.673,
-     "rw": 0.252
+     "a": 1.81,
+     "rw": 0.39
     },
     {
      "model": "jrc/llama-3.3-70b-instruct",
      "type": "unconditional",
      "t": "2026-09",
      "f": 1.373,
-     "a": 1.673,
-     "rw": 0.252
+     "a": 1.81,
+     "rw": 0.39
     },
     {
      "model": "ec/gpt-5.1",
      "type": "conditional",
      "t": "2026-10",
      "f": 2.095,
-     "a": 1.659,
-     "rw": 0.586
+     "a": 1.832,
+     "rw": 0.414
     },
     {
      "model": "ec/gpt-5.1",
      "type": "conditional_rag",
      "t": "2026-10",
      "f": 1.895,
-     "a": 1.659,
-     "rw": 0.586
+     "a": 1.832,
+     "rw": 0.414
     },
     {
      "model": "ec/gpt-5.1",
      "type": "unconditional",
      "t": "2026-10",
      "f": 2.095,
-     "a": 1.659,
-     "rw": 0.586
+     "a": 1.832,
+     "rw": 0.414
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "conditional",
      "t": "2026-10",
      "f": 2.095,
-     "a": 1.659,
-     "rw": 0.586
+     "a": 1.832,
+     "rw": 0.414
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "conditional_rag",
      "t": "2026-10",
      "f": 1.595,
-     "a": 1.659,
-     "rw": 0.586
+     "a": 1.832,
+     "rw": 0.414
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "unconditional",
      "t": "2026-10",
      "f": 2.295,
-     "a": 1.659,
-     "rw": 0.586
+     "a": 1.832,
+     "rw": 0.414
     },
     {
      "model": "jrc/llama-3.3-70b-instruct",
      "type": "conditional",
      "t": "2026-10",
      "f": 2.095,
-     "a": 1.659,
-     "rw": 0.586
+     "a": 1.832,
+     "rw": 0.414
     },
     {
      "model": "jrc/llama-3.3-70b-instruct",
      "type": "conditional_rag",
      "t": "2026-10",
      "f": 1.895,
-     "a": 1.659,
-     "rw": 0.586
+     "a": 1.832,
+     "rw": 0.414
     },
     {
      "model": "jrc/llama-3.3-70b-instruct",
      "type": "unconditional",
      "t": "2026-10",
      "f": 2.095,
-     "a": 1.659,
-     "rw": 0.586
+     "a": 1.832,
+     "rw": 0.414
+    },
+    {
+     "model": "ec/gpt-5.1",
+     "type": "conditional",
+     "t": "2026-11",
+     "f": 1.684,
+     "a": 1.841,
+     "rw": 0.182
+    },
+    {
+     "model": "ec/gpt-5.1",
+     "type": "conditional_rag",
+     "t": "2026-11",
+     "f": 1.384,
+     "a": 1.841,
+     "rw": 0.182
+    },
+    {
+     "model": "ec/gpt-5.1",
+     "type": "unconditional",
+     "t": "2026-11",
+     "f": 1.584,
+     "a": 1.841,
+     "rw": 0.182
+    },
+    {
+     "model": "jrc/glm-5.3-flash",
+     "type": "conditional",
+     "t": "2026-11",
+     "f": 1.584,
+     "a": 1.841,
+     "rw": 0.182
+    },
+    {
+     "model": "jrc/glm-5.3-flash",
+     "type": "conditional_rag",
+     "t": "2026-11",
+     "f": 1.484,
+     "a": 1.841,
+     "rw": 0.182
+    },
+    {
+     "model": "jrc/glm-5.3-flash",
+     "type": "unconditional",
+     "t": "2026-11",
+     "f": 1.584,
+     "a": 1.841,
+     "rw": 0.182
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "conditional",
+     "t": "2026-11",
+     "f": 1.584,
+     "a": 1.841,
+     "rw": 0.182
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "conditional_rag",
+     "t": "2026-11",
+     "f": 1.384,
+     "a": 1.841,
+     "rw": 0.182
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "unconditional",
+     "t": "2026-11",
+     "f": 1.584,
+     "a": 1.841,
+     "rw": 0.182
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "conditional",
+     "t": "2026-11",
+     "f": 1.584,
+     "a": 1.841,
+     "rw": 0.182
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "conditional_rag",
+     "t": "2026-11",
+     "f": 1.484,
+     "a": 1.841,
+     "rw": 0.182
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "unconditional",
+     "t": "2026-11",
+     "f": 1.584,
+     "a": 1.841,
+     "rw": 0.182
     }
    ],
    "track": [
     {
      "model": "ec/gpt-5.1",
      "type": "conditional",
-     "n": 2,
+     "n": 3,
      "label": "gpt-5.1 · cond.",
-     "mae": 0.268,
-     "rw": 0.419,
+     "mae": 0.219,
+     "rw": 0.328,
      "points": [
       {
        "t": "2026-09",
-       "e": -0.1
+       "e": -0.237
       },
       {
        "t": "2026-10",
-       "e": 0.436
+       "e": 0.264
+      },
+      {
+       "t": "2026-11",
+       "e": -0.157
       }
      ]
     },
     {
-     "model": "jrc/gpt-oss-120b",
-     "type": "conditional_rag",
-     "n": 2,
-     "label": "gpt-oss-120b · rag",
-     "mae": 0.332,
-     "rw": 0.419,
+     "model": "jrc/glm-5.3-flash",
+     "type": "conditional",
+     "n": 1,
+     "label": "glm-5.3-flash · cond.",
+     "mae": 0.257,
+     "rw": 0.182,
      "points": [
       {
-       "t": "2026-09",
-       "e": -0.6
-      },
-      {
-       "t": "2026-10",
-       "e": -0.064
+       "t": "2026-11",
+       "e": -0.257
       }
      ]
     },
     {
-     "model": "ec/gpt-5.1",
-     "type": "conditional_rag",
-     "n": 2,
-     "label": "gpt-5.1 · rag",
-     "mae": 0.368,
-     "rw": 0.419,
+     "model": "jrc/glm-5.3-flash",
+     "type": "unconditional",
+     "n": 1,
+     "label": "glm-5.3-flash",
+     "mae": 0.257,
+     "rw": 0.182,
      "points": [
       {
-       "t": "2026-09",
-       "e": -0.5
-      },
+       "t": "2026-11",
+       "e": -0.257
+      }
+     ]
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "conditional",
+     "n": 1,
+     "label": "qwen3.8-27b-fp8 · cond.",
+     "mae": 0.257,
+     "rw": 0.182,
+     "points": [
       {
-       "t": "2026-10",
-       "e": 0.236
+       "t": "2026-11",
+       "e": -0.257
+      }
+     ]
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "unconditional",
+     "n": 1,
+     "label": "qwen3.8-27b-fp8",
+     "mae": 0.257,
+     "rw": 0.182,
+     "points": [
+      {
+       "t": "2026-11",
+       "e": -0.257
       }
      ]
     },
     {
      "model": "ec/gpt-5.1",
      "type": "unconditional",
-     "n": 2,
+     "n": 3,
      "label": "gpt-5.1",
-     "mae": 0.368,
-     "rw": 0.419,
+     "mae": 0.319,
+     "rw": 0.328,
      "points": [
       {
        "t": "2026-09",
-       "e": -0.3
+       "e": -0.437
       },
       {
        "t": "2026-10",
-       "e": 0.436
+       "e": 0.264
+      },
+      {
+       "t": "2026-11",
+       "e": -0.257
       }
      ]
     },
@@ -21136,16 +22079,88 @@
      "type": "unconditional",
      "n": 2,
      "label": "llama-3.3-70b-instruct",
-     "mae": 0.368,
-     "rw": 0.419,
+     "mae": 0.35,
+     "rw": 0.402,
      "points": [
       {
        "t": "2026-09",
-       "e": -0.3
+       "e": -0.437
       },
       {
        "t": "2026-10",
-       "e": 0.436
+       "e": 0.264
+      }
+     ]
+    },
+    {
+     "model": "jrc/glm-5.3-flash",
+     "type": "conditional_rag",
+     "n": 1,
+     "label": "glm-5.3-flash · rag",
+     "mae": 0.357,
+     "rw": 0.182,
+     "points": [
+      {
+       "t": "2026-11",
+       "e": -0.357
+      }
+     ]
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "conditional_rag",
+     "n": 1,
+     "label": "qwen3.8-27b-fp8 · rag",
+     "mae": 0.357,
+     "rw": 0.182,
+     "points": [
+      {
+       "t": "2026-11",
+       "e": -0.357
+      }
+     ]
+    },
+    {
+     "model": "ec/gpt-5.1",
+     "type": "conditional_rag",
+     "n": 3,
+     "label": "gpt-5.1 · rag",
+     "mae": 0.386,
+     "rw": 0.328,
+     "points": [
+      {
+       "t": "2026-09",
+       "e": -0.637
+      },
+      {
+       "t": "2026-10",
+       "e": 0.064
+      },
+      {
+       "t": "2026-11",
+       "e": -0.457
+      }
+     ]
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "unconditional",
+     "n": 3,
+     "label": "gpt-oss-120b",
+     "mae": 0.386,
+     "rw": 0.328,
+     "points": [
+      {
+       "t": "2026-09",
+       "e": -0.437
+      },
+      {
+       "t": "2026-10",
+       "e": 0.464
+      },
+      {
+       "t": "2026-11",
+       "e": -0.257
       }
      ]
     },
@@ -21154,52 +22169,60 @@
      "type": "conditional_rag",
      "n": 2,
      "label": "llama-3.3-70b-instruct · rag",
-     "mae": 0.418,
-     "rw": 0.419,
+     "mae": 0.4,
+     "rw": 0.402,
      "points": [
       {
        "t": "2026-09",
-       "e": -0.6
+       "e": -0.737
       },
       {
        "t": "2026-10",
-       "e": 0.236
-      }
-     ]
-    },
-    {
-     "model": "jrc/gpt-oss-120b",
-     "type": "unconditional",
-     "n": 2,
-     "label": "gpt-oss-120b",
-     "mae": 0.468,
-     "rw": 0.419,
-     "points": [
-      {
-       "t": "2026-09",
-       "e": -0.3
-      },
-      {
-       "t": "2026-10",
-       "e": 0.636
+       "e": 0.064
       }
      ]
     },
     {
      "model": "jrc/gpt-oss-120b",
      "type": "conditional",
-     "n": 2,
+     "n": 3,
      "label": "gpt-oss-120b · cond.",
-     "mae": 0.518,
-     "rw": 0.419,
+     "mae": 0.419,
+     "rw": 0.328,
      "points": [
       {
        "t": "2026-09",
-       "e": -0.6
+       "e": -0.737
       },
       {
        "t": "2026-10",
-       "e": 0.436
+       "e": 0.264
+      },
+      {
+       "t": "2026-11",
+       "e": -0.257
+      }
+     ]
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "conditional_rag",
+     "n": 3,
+     "label": "gpt-oss-120b · rag",
+     "mae": 0.477,
+     "rw": 0.328,
+     "points": [
+      {
+       "t": "2026-09",
+       "e": -0.737
+      },
+      {
+       "t": "2026-10",
+       "e": -0.236
+      },
+      {
+       "t": "2026-11",
+       "e": -0.457
       }
      ]
     },
@@ -21208,16 +22231,16 @@
      "type": "conditional",
      "n": 2,
      "label": "llama-3.3-70b-instruct · cond.",
-     "mae": 0.568,
-     "rw": 0.419,
+     "mae": 0.55,
+     "rw": 0.402,
      "points": [
       {
        "t": "2026-09",
-       "e": -0.7
+       "e": -0.837
       },
       {
        "t": "2026-10",
-       "e": 0.436
+       "e": 0.264
       }
      ]
     }
@@ -21392,7 +22415,7 @@
        ]
       }
      ],
-     "realized": 0.9371925594690245
+     "realized": 0.9072031893645693
     },
     "2026-07": {
      "lines": [
@@ -21787,7 +22810,7 @@
        ]
       }
      ],
-     "realized": 0.9198571042076775
+     "realized": 0.9628087830752641
     },
     "2026-08": {
      "lines": [
@@ -22080,7 +23103,7 @@
        ]
       }
      ],
-     "realized": 1.1425864669403207
+     "realized": 1.312636629756403
     },
     "2026-09": {
      "lines": [
@@ -22564,7 +23587,7 @@
        ]
       }
      ],
-     "realized": 1.67265244931889
+     "realized": 1.810092752400494
     },
     "2026-10": {
      "lines": [
@@ -22998,7 +24021,7 @@
        ]
       }
      ],
-     "realized": 1.6593883857727532
+     "realized": 1.831501831501825
     },
     "2026-11": {
      "lines": [
@@ -23284,6 +24307,143 @@
         1.584,
         1.584,
         1.584
+       ]
+      }
+     ],
+     "realized": 1.8409794396915036
+    },
+    "2026-12": {
+     "lines": [
+      {
+       "model": "jrc/glm-5.3-flash",
+       "type": "conditional",
+       "label": "glm-5.3-flash · cond.",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        1.643
+       ]
+      },
+      {
+       "model": "jrc/glm-5.3-flash",
+       "type": "conditional_rag_61",
+       "label": "glm-5.3-flash · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        1.543
+       ]
+      },
+      {
+       "model": "jrc/glm-5.3-flash",
+       "type": "unconditional",
+       "label": "glm-5.3-flash",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        1.743
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "conditional",
+       "label": "gpt-6.1-sol · cond.",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        1.743
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "conditional_rag_61",
+       "label": "gpt-6.1-sol · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        1.643
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "unconditional",
+       "label": "gpt-6.1-sol",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        1.743
+       ]
+      },
+      {
+       "model": "jrc/gpt-oss-120b",
+       "type": "conditional",
+       "label": "gpt-oss-120b · cond.",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        1.743
+       ]
+      },
+      {
+       "model": "jrc/gpt-oss-120b",
+       "type": "conditional_rag_61",
+       "label": "gpt-oss-120b · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        1.543
+       ]
+      },
+      {
+       "model": "jrc/gpt-oss-120b",
+       "type": "unconditional",
+       "label": "gpt-oss-120b",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        1.743
+       ]
+      },
+      {
+       "model": "jrc/qwen3.8-27b-fp8",
+       "type": "conditional",
+       "label": "qwen3.8-27b-fp8 · cond.",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        1.643
+       ]
+      },
+      {
+       "model": "jrc/qwen3.8-27b-fp8",
+       "type": "conditional_rag_61",
+       "label": "qwen3.8-27b-fp8 · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        1.743
+       ]
+      },
+      {
+       "model": "jrc/qwen3.8-27b-fp8",
+       "type": "unconditional",
+       "label": "qwen3.8-27b-fp8",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        1.743
        ]
       }
      ],
@@ -24140,47 +25300,15 @@
    },
    "target": "2026-11",
    "target_pretty": "November 2026",
-   "forecast_run": "2026-12-16",
+   "forecast_run": "2026-12-17",
    "forecasts": [
-    {
-     "model": "jrc/qwen3.8-27b-fp8",
-     "type": "conditional",
-     "label": "qwen3.8-27b-fp8 · cond.",
-     "value": -0.055,
-     "web": false,
-     "reasoning": "The single US oil-export thread is too remote and weakly linked to euro-area industrial production to justify a revision. No relevant contemporaneous signal is present, so the baseline is retained."
-    },
-    {
-     "model": "jrc/qwen3.8-27b-fp8",
-     "type": "unconditional",
-     "label": "qwen3.8-27b-fp8",
-     "value": -0.055,
-     "web": false,
-     "reasoning": "No external evidence is provided, and the recent series shows a modest recovery from the 2026 trough, so the AR(1) baseline is adequate."
-    },
     {
      "model": "jrc/glm-5.3-flash",
      "type": "unconditional",
      "label": "glm-5.3-flash",
      "value": -0.055,
      "web": false,
-     "reasoning": "No external evidence is provided, so there is no basis to adjust the AR(1) baseline of -0.06. The recent stabilisation of the series around -0.3 to -0.9 is already captured by the estimated persistence."
-    },
-    {
-     "model": "jrc/gpt-oss-120b",
-     "type": "unconditional",
-     "label": "gpt-oss-120b",
-     "value": -0.255,
-     "web": false,
-     "reasoning": "Recent months show consistently negative values, indicating the baseline may be overly optimistic."
-    },
-    {
-     "model": "jrc/gpt-oss-120b",
-     "type": "conditional",
-     "label": "gpt-oss-120b · cond.",
-     "value": -0.055,
-     "web": false,
-     "reasoning": "The Reddit post concerns US oil export policy and does not provide information related to Euro‑area industrial production, so it does not affect the baseline forecast."
+     "reasoning": "No external evidence is provided, so there is no basis to adjust the AR(1) baseline of -0.06. The series has been stable in a narrow range around -0.3 to -0.9 in recent months, consistent with the baseline prediction."
     },
     {
      "model": "jrc/glm-5.3-flash",
@@ -24188,7 +25316,87 @@
      "label": "glm-5.3-flash · cond.",
      "value": -0.055,
      "web": false,
-     "reasoning": "The evidence consists of a single Reddit thread with no comments about US oil exports to China, which has no established or reliable relationship with euro-area industrial production one month ahead. With no relevant contemporaneous signal, the AR baseline of -0.06 stands and the delta is zero."
+     "reasoning": "The two threads discuss global oil trade and Gulf export infrastructure, offering no direct or timely signal about euro area manufacturing activity, and oil-market chatter of this kind has historically shown negligible one-month-ahead predictive power for euro area industrial production. The AR baseline of -0.06 therefore stands without adjustment."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "unconditional",
+     "label": "gpt-6.1-sol",
+     "value": -0.055,
+     "web": false,
+     "reasoning": "No news evidence is provided to support a news-to-release adjustment. The recent time-series fluctuations do not establish a reliable departure from the one-step AR forecast, so I retain the baseline."
+    },
+    {
+     "model": "jrc/glm-5.3-flash",
+     "type": "conditional_rag_61",
+     "label": "glm-5.3-flash · rag 6.1",
+     "value": -0.255,
+     "web": false,
+     "reasoning": "The evidence points to significant energy-infrastructure and shipping disruptions plus a pessimistic French macro outlook, both of which historically weigh on euro-area industrial output in the following month, though rising Saudi supply partially offsets the energy-price channel. A modest negative adjustment to the near-zero baseline is therefore warranted, kept small given the noisy and indirect nature of social-media signals."
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "conditional_rag_61",
+     "label": "qwen3.8-27b-fp8 · rag 6.1",
+     "value": -0.255,
+     "web": false,
+     "reasoning": "Historically, energy-supply disruptions and weak French economic sentiment have small negative effects on euro-area industrial production with a one-month lag, but the oil-supply data are mixed and the evidence is indirect."
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "unconditional",
+     "label": "qwen3.8-27b-fp8",
+     "value": -0.055,
+     "web": false,
+     "reasoning": "No external evidence is provided, and the recent series is consistent with the AR baseline. Therefore no adjustment is warranted."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "conditional",
+     "label": "gpt-6.1-sol · cond.",
+     "value": -0.055,
+     "web": false,
+     "reasoning": "I cannot verify the requested historical news-to-release relationship from training data. These two oil-market posts provide no quantified, euro-area-specific signal for November industrial production, and the 2028 pipeline outlook does not justify a one-month baseline adjustment."
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "unconditional",
+     "label": "gpt-oss-120b",
+     "value": 0.045,
+     "web": false,
+     "reasoning": "The series has risen from -0.91 in Sep to -0.31 in Oct, indicating a modest upward momentum not captured by the baseline."
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "conditional",
+     "label": "gpt-oss-120b · cond.",
+     "value": -0.055,
+     "web": false,
+     "reasoning": "The recent Reddit posts discuss oil exports and pipelines, which have no clear link to Euro area industrial production, so no adjustment is warranted."
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "conditional_rag_61",
+     "label": "gpt-oss-120b · rag 6.1",
+     "value": -0.055,
+     "web": false,
+     "reasoning": "The Reddit discussions focus on oil supply fluctuations and unrelated political/economic commentary, offering no clear signal for Euro‑area industrial production one month ahead, thus no adjustment is justified."
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "conditional",
+     "label": "qwen3.8-27b-fp8 · cond.",
+     "value": -0.055,
+     "web": false,
+     "reasoning": "The oil-supply items are too indirect and weakly linked to euro-area industrial production to move the one-month forecast. I therefore keep the AR baseline unchanged."
+    },
+    {
+     "model": "jrc/gpt-6.1-sol",
+     "type": "conditional_rag_61",
+     "label": "gpt-6.1-sol · rag 6.1",
+     "value": -0.055,
+     "web": false,
+     "reasoning": "The selected Reddit discussions provide no quantified, euro-area-wide signal for November industrial output, and several concern December developments or longer-term risks. Energy disruptions could weigh on production, but their timing and magnitude are too unclear to justify adjusting the baseline."
     }
    ],
    "hindcasts": [
@@ -26279,11 +27487,24 @@
        "label": "glm-5.3-flash · cond.",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         -0.055,
+        -0.055,
         -0.055
+       ]
+      },
+      {
+       "model": "jrc/glm-5.3-flash",
+       "type": "conditional_rag_61",
+       "label": "glm-5.3-flash · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        -0.255
        ]
       },
       {
@@ -26292,10 +27513,45 @@
        "label": "glm-5.3-flash",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         -0.055,
+        -0.055,
+        -0.055
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "conditional",
+       "label": "gpt-6.1-sol · cond.",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        -0.055
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "conditional_rag_61",
+       "label": "gpt-6.1-sol · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        -0.055
+       ]
+      },
+      {
+       "model": "jrc/gpt-6.1-sol",
+       "type": "unconditional",
+       "label": "gpt-6.1-sol",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
         -0.055
        ]
       },
@@ -26305,10 +27561,23 @@
        "label": "gpt-oss-120b · cond.",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         -0.055,
+        -0.055,
+        -0.055
+       ]
+      },
+      {
+       "model": "jrc/gpt-oss-120b",
+       "type": "conditional_rag_61",
+       "label": "gpt-oss-120b · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
         -0.055
        ]
       },
@@ -26318,11 +27587,13 @@
        "label": "gpt-oss-120b",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         -0.055,
-        -0.255
+        -0.255,
+        0.045
        ]
       },
       {
@@ -26331,11 +27602,24 @@
        "label": "qwen3.8-27b-fp8 · cond.",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
         -0.055,
+        -0.055,
         -0.055
+       ]
+      },
+      {
+       "model": "jrc/qwen3.8-27b-fp8",
+       "type": "conditional_rag_61",
+       "label": "qwen3.8-27b-fp8 · rag 6.1",
+       "x": [
+        "2026-12-17"
+       ],
+       "y": [
+        -0.255
        ]
       },
       {
@@ -26344,9 +27628,11 @@
        "label": "qwen3.8-27b-fp8",
        "x": [
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
        ],
        "y": [
+        -0.055,
         -0.055,
         -0.055
        ]
@@ -26362,225 +27648,209 @@
    "model": "jrc/glm-5.3-flash",
    "type": "conditional",
    "label": "glm-5.3-flash · cond.",
-   "skill": 0.705,
-   "n": 5,
-   "vars": 5,
+   "skill": 0.792,
+   "n": 6,
+   "vars": 6,
    "wins": 3,
    "clipped": 1,
    "loo_lo": 1,
-   "loo_hi": 5,
-   "mae": 0.163,
-   "bias": 0.008,
-   "rw": 0.269,
+   "loo_hi": 9,
+   "mae": 0.178,
+   "bias": -0.036,
+   "rw": 0.254,
    "rank": 1
   },
   {
    "model": "ec/gpt-5.1",
    "type": "conditional",
    "label": "gpt-5.1 · cond.",
-   "skill": 0.79,
-   "n": 19,
+   "skill": 0.795,
+   "n": 20,
    "vars": 8,
-   "wins": 11,
-   "clipped": 0,
-   "loo_lo": 2,
-   "loo_hi": 2,
-   "mae": 0.224,
-   "bias": -0.006,
-   "rw": 0.293,
-   "rank": 2
-  },
-  {
-   "model": "jrc/glm-5.3-flash",
-   "type": "conditional_rag",
-   "label": "glm-5.3-flash · rag",
-   "skill": 0.89,
-   "n": 5,
-   "vars": 5,
-   "wins": 3,
+   "wins": 12,
    "clipped": 0,
    "loo_lo": 1,
-   "loo_hi": 14,
-   "mae": 0.26,
-   "bias": 0.018,
-   "rw": 0.269,
-   "rank": 3
+   "loo_hi": 2,
+   "mae": 0.219,
+   "bias": -0.029,
+   "rw": 0.286,
+   "rank": 2
   },
   {
    "model": "jrc/gpt-oss-120b",
    "type": "conditional",
    "label": "gpt-oss-120b · cond.",
-   "skill": 0.898,
-   "n": 19,
+   "skill": 0.901,
+   "n": 20,
    "vars": 8,
    "wins": 13,
    "clipped": 0,
    "loo_lo": 3,
-   "loo_hi": 11,
-   "mae": 0.259,
-   "bias": -0.056,
-   "rw": 0.293,
-   "rank": 4
-  },
-  {
-   "model": "jrc/qwen3.8-27b-fp8",
-   "type": "conditional",
-   "label": "qwen3.8-27b-fp8 · cond.",
-   "skill": 0.911,
-   "n": 5,
-   "vars": 5,
-   "wins": 2,
-   "clipped": 0,
-   "loo_lo": 2,
-   "loo_hi": 14,
-   "mae": 0.21,
-   "bias": 0.068,
-   "rw": 0.269,
-   "rank": 5
+   "loo_hi": 6,
+   "mae": 0.257,
+   "bias": -0.082,
+   "rw": 0.286,
+   "rank": 3
   },
   {
    "model": "ec/gpt-5.1",
    "type": "conditional_rag",
    "label": "gpt-5.1 · rag",
-   "skill": 0.923,
-   "n": 19,
+   "skill": 0.957,
+   "n": 20,
    "vars": 8,
    "wins": 10,
    "clipped": 0,
    "loo_lo": 3,
-   "loo_hi": 13,
-   "mae": 0.261,
-   "bias": 0.01,
-   "rw": 0.293,
-   "rank": 6
-  },
-  {
-   "model": "ec/gpt-5.1",
-   "type": "unconditional",
-   "label": "gpt-5.1",
-   "skill": 0.946,
-   "n": 19,
-   "vars": 8,
-   "wins": 7,
-   "clipped": 0,
-   "loo_lo": 3,
-   "loo_hi": 13,
-   "mae": 0.285,
-   "bias": -0.025,
-   "rw": 0.293,
-   "rank": 7
-  },
-  {
-   "model": "jrc/glm-5.3-flash",
-   "type": "unconditional",
-   "label": "glm-5.3-flash",
-   "skill": 0.951,
-   "n": 5,
-   "vars": 5,
-   "wins": 3,
-   "clipped": 0,
-   "loo_lo": 3,
-   "loo_hi": 15,
-   "mae": 0.21,
-   "bias": 0.068,
-   "rw": 0.269,
-   "rank": 8
-  },
-  {
-   "model": "jrc/qwen3.8-27b-fp8",
-   "type": "unconditional",
-   "label": "qwen3.8-27b-fp8",
-   "skill": 0.951,
-   "n": 5,
-   "vars": 5,
-   "wins": 3,
-   "clipped": 0,
-   "loo_lo": 3,
-   "loo_hi": 15,
-   "mae": 0.21,
-   "bias": 0.068,
-   "rw": 0.269,
-   "rank": 9
+   "loo_hi": 12,
+   "mae": 0.269,
+   "bias": -0.029,
+   "rw": 0.286,
+   "rank": 4
   },
   {
    "model": "jrc/llama-3.3-70b-instruct",
    "type": "conditional",
    "label": "llama-3.3-70b-instruct · cond.",
-   "skill": 0.955,
+   "skill": 0.957,
    "n": 18,
    "vars": 8,
    "wins": 9,
    "clipped": 0,
    "loo_lo": 3,
-   "loo_hi": 13,
-   "mae": 0.274,
-   "bias": -0.021,
-   "rw": 0.276,
-   "rank": 10
+   "loo_hi": 12,
+   "mae": 0.272,
+   "bias": -0.038,
+   "rw": 0.274,
+   "rank": 5
+  },
+  {
+   "model": "ec/gpt-5.1",
+   "type": "unconditional",
+   "label": "gpt-5.1",
+   "skill": 0.958,
+   "n": 20,
+   "vars": 8,
+   "wins": 7,
+   "clipped": 0,
+   "loo_lo": 3,
+   "loo_hi": 12,
+   "mae": 0.282,
+   "bias": -0.052,
+   "rw": 0.286,
+   "rank": 6
   },
   {
    "model": "jrc/gpt-oss-120b",
    "type": "unconditional",
    "label": "gpt-oss-120b",
-   "skill": 0.963,
-   "n": 19,
+   "skill": 0.969,
+   "n": 20,
    "vars": 8,
    "wins": 7,
    "clipped": 0,
-   "loo_lo": 7,
-   "loo_hi": 13,
-   "mae": 0.298,
-   "bias": -0.027,
-   "rw": 0.293,
-   "rank": 11
+   "loo_lo": 4,
+   "loo_hi": 12,
+   "mae": 0.294,
+   "bias": -0.054,
+   "rw": 0.286,
+   "rank": 7
   },
   {
    "model": "jrc/llama-3.3-70b-instruct",
    "type": "unconditional",
    "label": "llama-3.3-70b-instruct",
-   "skill": 0.975,
+   "skill": 0.974,
    "n": 18,
    "vars": 8,
    "wins": 6,
    "clipped": 0,
-   "loo_lo": 7,
+   "loo_lo": 4,
    "loo_hi": 13,
-   "mae": 0.282,
-   "bias": -0.007,
-   "rw": 0.276,
+   "mae": 0.28,
+   "bias": -0.024,
+   "rw": 0.274,
+   "rank": 8
+  },
+  {
+   "model": "jrc/qwen3.8-27b-fp8",
+   "type": "conditional",
+   "label": "qwen3.8-27b-fp8 · cond.",
+   "skill": 0.981,
+   "n": 6,
+   "vars": 6,
+   "wins": 2,
+   "clipped": 0,
+   "loo_lo": 3,
+   "loo_hi": 14,
+   "mae": 0.218,
+   "bias": 0.014,
+   "rw": 0.254,
+   "rank": 9
+  },
+  {
+   "model": "jrc/glm-5.3-flash",
+   "type": "conditional_rag",
+   "label": "glm-5.3-flash · rag",
+   "skill": 1.016,
+   "n": 6,
+   "vars": 6,
+   "wins": 3,
+   "clipped": 0,
+   "loo_lo": 3,
+   "loo_hi": 15,
+   "mae": 0.276,
+   "bias": -0.044,
+   "rw": 0.254,
+   "rank": 10
+  },
+  {
+   "model": "jrc/glm-5.3-flash",
+   "type": "unconditional",
+   "label": "glm-5.3-flash",
+   "skill": 1.016,
+   "n": 6,
+   "vars": 6,
+   "wins": 3,
+   "clipped": 0,
+   "loo_lo": 3,
+   "loo_hi": 15,
+   "mae": 0.218,
+   "bias": 0.014,
+   "rw": 0.254,
+   "rank": 11
+  },
+  {
+   "model": "jrc/qwen3.8-27b-fp8",
+   "type": "unconditional",
+   "label": "qwen3.8-27b-fp8",
+   "skill": 1.016,
+   "n": 6,
+   "vars": 6,
+   "wins": 3,
+   "clipped": 0,
+   "loo_lo": 3,
+   "loo_hi": 15,
+   "mae": 0.218,
+   "bias": 0.014,
+   "rw": 0.254,
    "rank": 12
   },
   {
    "model": "jrc/gpt-oss-120b",
    "type": "conditional_rag",
    "label": "gpt-oss-120b · rag",
-   "skill": 0.978,
-   "n": 19,
+   "skill": 1.055,
+   "n": 20,
    "vars": 8,
    "wins": 11,
    "clipped": 0,
-   "loo_lo": 3,
-   "loo_hi": 14,
-   "mae": 0.275,
-   "bias": -0.056,
-   "rw": 0.293,
+   "loo_lo": 10,
+   "loo_hi": 13,
+   "mae": 0.299,
+   "bias": -0.092,
+   "rw": 0.286,
    "rank": 13
-  },
-  {
-   "model": "jrc/qwen3.8-27b-fp8",
-   "type": "conditional_rag",
-   "label": "qwen3.8-27b-fp8 · rag",
-   "skill": 1.106,
-   "n": 5,
-   "vars": 5,
-   "wins": 2,
-   "clipped": 0,
-   "loo_lo": 6,
-   "loo_hi": 15,
-   "mae": 0.26,
-   "bias": 0.038,
-   "rw": 0.269,
-   "rank": 14
   },
   {
    "model": "jrc/llama-3.3-70b-instruct",
@@ -26591,11 +27861,27 @@
    "vars": 8,
    "wins": 7,
    "clipped": 0,
+   "loo_lo": 10,
+   "loo_hi": 15,
+   "mae": 0.301,
+   "bias": -0.036,
+   "rw": 0.274,
+   "rank": 14
+  },
+  {
+   "model": "jrc/qwen3.8-27b-fp8",
+   "type": "conditional_rag",
+   "label": "qwen3.8-27b-fp8 · rag",
+   "skill": 1.217,
+   "n": 6,
+   "vars": 6,
+   "wins": 2,
+   "clipped": 0,
    "loo_lo": 14,
    "loo_hi": 15,
-   "mae": 0.303,
-   "bias": -0.018,
-   "rw": 0.276,
+   "mae": 0.276,
+   "bias": -0.028,
+   "rw": 0.254,
    "rank": 15
   }
  ],
@@ -26605,76 +27891,98 @@
     "model": "jrc/qwen3.8-27b-fp8",
     "type": "agent",
     "label": "qwen3.8-27b-fp8 · agent",
-    "rel": 1.694,
-    "rmse": 0.368,
-    "ar_rmse": 0.217,
-    "n": 5,
-    "vars": 5,
-    "wins": 1
+    "rel": 1.524,
+    "rmse": 0.342,
+    "ar_rmse": 0.225,
+    "n": 6,
+    "vars": 6,
+    "wins": 2
    },
    {
     "model": "jrc/glm-5.3-flash",
     "type": "conditional_rag",
     "label": "glm-5.3-flash · rag",
-    "rel": 1.459,
-    "rmse": 0.317,
-    "ar_rmse": 0.217,
-    "n": 5,
-    "vars": 5,
+    "rel": 1.444,
+    "rmse": 0.324,
+    "ar_rmse": 0.225,
+    "n": 6,
+    "vars": 6,
     "wins": 2
    },
    {
     "model": "jrc/qwen3.8-27b-fp8",
     "type": "conditional_rag",
     "label": "qwen3.8-27b-fp8 · rag",
-    "rel": 1.306,
-    "rmse": 0.284,
-    "ar_rmse": 0.217,
-    "n": 5,
-    "vars": 5,
+    "rel": 1.325,
+    "rmse": 0.297,
+    "ar_rmse": 0.225,
+    "n": 6,
+    "vars": 6,
     "wins": 1
    },
    {
     "model": "jrc/gpt-oss-120b",
     "type": "agent",
     "label": "gpt-oss-120b · agent",
-    "rel": 1.234,
-    "rmse": 0.429,
-    "ar_rmse": 0.347,
-    "n": 19,
+    "rel": 1.202,
+    "rmse": 0.411,
+    "ar_rmse": 0.342,
+    "n": 20,
     "vars": 8,
-    "wins": 5
-   },
-   {
-    "model": "jrc/llama-3.3-70b-instruct",
-    "type": "agent",
-    "label": "llama-3.3-70b-instruct · agent",
-    "rel": 1.087,
-    "rmse": 0.383,
-    "ar_rmse": 0.353,
-    "n": 18,
-    "vars": 8,
-    "wins": 3
+    "wins": 6
    },
    {
     "model": "jrc/llama-3.3-70b-instruct",
     "type": "conditional_rag",
     "label": "llama-3.3-70b-instruct · rag",
-    "rel": 1.083,
-    "rmse": 0.382,
-    "ar_rmse": 0.353,
+    "rel": 1.115,
+    "rmse": 0.392,
+    "ar_rmse": 0.351,
     "n": 18,
     "vars": 8,
     "wins": 6
    },
    {
+    "model": "jrc/llama-3.3-70b-instruct",
+    "type": "agent",
+    "label": "llama-3.3-70b-instruct · agent",
+    "rel": 1.088,
+    "rmse": 0.382,
+    "ar_rmse": 0.351,
+    "n": 18,
+    "vars": 8,
+    "wins": 3
+   },
+   {
+    "model": "jrc/gpt-oss-120b",
+    "type": "conditional_rag",
+    "label": "gpt-oss-120b · rag",
+    "rel": 1.079,
+    "rmse": 0.369,
+    "ar_rmse": 0.342,
+    "n": 20,
+    "vars": 8,
+    "wins": 9
+   },
+   {
     "model": "jrc/gpt-oss-120b",
     "type": "unconditional",
     "label": "gpt-oss-120b",
-    "rel": 1.054,
-    "rmse": 0.366,
-    "ar_rmse": 0.347,
-    "n": 19,
+    "rel": 1.039,
+    "rmse": 0.356,
+    "ar_rmse": 0.342,
+    "n": 20,
+    "vars": 8,
+    "wins": 2
+   },
+   {
+    "model": "ec/gpt-5.1",
+    "type": "agent",
+    "label": "gpt-5.1 · agent",
+    "rel": 1.033,
+    "rmse": 0.354,
+    "ar_rmse": 0.342,
+    "n": 20,
     "vars": 8,
     "wins": 2
    },
@@ -26682,44 +27990,44 @@
     "model": "jrc/qwen3.8-27b-fp8",
     "type": "conditional",
     "label": "qwen3.8-27b-fp8 · cond.",
-    "rel": 1.039,
-    "rmse": 0.226,
-    "ar_rmse": 0.217,
-    "n": 5,
-    "vars": 5,
+    "rel": 1.031,
+    "rmse": 0.231,
+    "ar_rmse": 0.225,
+    "n": 6,
+    "vars": 6,
     "wins": 1
-   },
-   {
-    "model": "ec/gpt-5.1",
-    "type": "agent",
-    "label": "gpt-5.1 · agent",
-    "rel": 1.022,
-    "rmse": 0.355,
-    "ar_rmse": 0.347,
-    "n": 19,
-    "vars": 8,
-    "wins": 2
    },
    {
     "model": "ec/gpt-5.1",
     "type": "unconditional",
     "label": "gpt-5.1",
     "rel": 1.011,
-    "rmse": 0.351,
-    "ar_rmse": 0.347,
-    "n": 19,
+    "rmse": 0.346,
+    "ar_rmse": 0.342,
+    "n": 20,
     "vars": 8,
     "wins": 0
+   },
+   {
+    "model": "ec/gpt-5.1",
+    "type": "conditional_rag",
+    "label": "gpt-5.1 · rag",
+    "rel": 1.005,
+    "rmse": 0.344,
+    "ar_rmse": 0.342,
+    "n": 20,
+    "vars": 8,
+    "wins": 7
    },
    {
     "model": "jrc/glm-5.3-flash",
     "type": "unconditional",
     "label": "glm-5.3-flash",
     "rel": 1.0,
-    "rmse": 0.217,
-    "ar_rmse": 0.217,
-    "n": 5,
-    "vars": 5,
+    "rmse": 0.225,
+    "ar_rmse": 0.225,
+    "n": 6,
+    "vars": 6,
     "wins": 0
    },
    {
@@ -26727,8 +28035,8 @@
     "type": "unconditional",
     "label": "llama-3.3-70b-instruct",
     "rel": 1.0,
-    "rmse": 0.353,
-    "ar_rmse": 0.353,
+    "rmse": 0.351,
+    "ar_rmse": 0.351,
     "n": 18,
     "vars": 8,
     "wins": 0
@@ -26738,88 +28046,66 @@
     "type": "unconditional",
     "label": "qwen3.8-27b-fp8",
     "rel": 1.0,
-    "rmse": 0.217,
-    "ar_rmse": 0.217,
-    "n": 5,
-    "vars": 5,
+    "rmse": 0.225,
+    "ar_rmse": 0.225,
+    "n": 6,
+    "vars": 6,
     "wins": 0
-   },
-   {
-    "model": "jrc/gpt-oss-120b",
-    "type": "conditional_rag",
-    "label": "gpt-oss-120b · rag",
-    "rel": 0.997,
-    "rmse": 0.346,
-    "ar_rmse": 0.347,
-    "n": 19,
-    "vars": 8,
-    "wins": 9
    },
    {
     "model": "jrc/llama-3.3-70b-instruct",
     "type": "conditional",
     "label": "llama-3.3-70b-instruct · cond.",
-    "rel": 0.95,
-    "rmse": 0.335,
-    "ar_rmse": 0.353,
+    "rel": 0.975,
+    "rmse": 0.342,
+    "ar_rmse": 0.351,
     "n": 18,
     "vars": 8,
     "wins": 6
    },
    {
-    "model": "ec/gpt-5.1",
-    "type": "conditional_rag",
-    "label": "gpt-5.1 · rag",
-    "rel": 0.946,
-    "rmse": 0.329,
-    "ar_rmse": 0.347,
-    "n": 19,
-    "vars": 8,
-    "wins": 7
-   },
-   {
     "model": "jrc/gpt-oss-120b",
     "type": "conditional",
     "label": "gpt-oss-120b · cond.",
-    "rel": 0.913,
-    "rmse": 0.317,
-    "ar_rmse": 0.347,
-    "n": 19,
+    "rel": 0.934,
+    "rmse": 0.32,
+    "ar_rmse": 0.342,
+    "n": 20,
     "vars": 8,
     "wins": 8
    },
    {
     "model": "jrc/glm-5.3-flash",
-    "type": "agent",
-    "label": "glm-5.3-flash · agent",
-    "rel": 0.895,
-    "rmse": 0.194,
-    "ar_rmse": 0.217,
-    "n": 5,
-    "vars": 5,
-    "wins": 3
+    "type": "conditional",
+    "label": "glm-5.3-flash · cond.",
+    "rel": 0.87,
+    "rmse": 0.195,
+    "ar_rmse": 0.225,
+    "n": 6,
+    "vars": 6,
+    "wins": 2
    },
    {
     "model": "jrc/glm-5.3-flash",
-    "type": "conditional",
-    "label": "glm-5.3-flash · cond.",
-    "rel": 0.829,
-    "rmse": 0.18,
-    "ar_rmse": 0.217,
-    "n": 5,
-    "vars": 5,
-    "wins": 2
+    "type": "agent",
+    "label": "glm-5.3-flash · agent",
+    "rel": 0.841,
+    "rmse": 0.189,
+    "ar_rmse": 0.225,
+    "n": 6,
+    "vars": 6,
+    "wins": 4
    },
    {
     "model": "ec/gpt-5.1",
     "type": "conditional",
     "label": "gpt-5.1 · cond.",
-    "rel": 0.809,
-    "rmse": 0.281,
-    "ar_rmse": 0.347,
-    "n": 19,
+    "rel": 0.788,
+    "rmse": 0.27,
+    "ar_rmse": 0.342,
+    "n": 20,
     "vars": 8,
-    "wins": 7
+    "wins": 8
    }
   ],
   "by_var": {
@@ -27984,21 +29270,87 @@
      "model": "jrc/llama-3.3-70b-instruct",
      "type": "conditional",
      "label": "llama-3.3-70b-instruct · cond.",
-     "rel": 1.559,
-     "rmse": 0.583,
-     "ar_rmse": 0.374,
+     "rel": 1.719,
+     "rmse": 0.621,
+     "ar_rmse": 0.361,
      "n": 2,
      "vars": 1,
      "wins": 0
     },
     {
      "model": "jrc/gpt-oss-120b",
+     "type": "conditional_rag",
+     "label": "gpt-oss-120b · rag",
+     "rel": 1.573,
+     "rmse": 0.519,
+     "ar_rmse": 0.33,
+     "n": 3,
+     "vars": 1,
+     "wins": 1
+    },
+    {
+     "model": "jrc/llama-3.3-70b-instruct",
+     "type": "conditional_rag",
+     "label": "llama-3.3-70b-instruct · rag",
+     "rel": 1.449,
+     "rmse": 0.523,
+     "ar_rmse": 0.361,
+     "n": 2,
+     "vars": 1,
+     "wins": 1
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
      "type": "conditional",
      "label": "gpt-oss-120b · cond.",
-     "rel": 1.402,
-     "rmse": 0.524,
-     "ar_rmse": 0.374,
-     "n": 2,
+     "rel": 1.442,
+     "rmse": 0.476,
+     "ar_rmse": 0.33,
+     "n": 3,
+     "vars": 1,
+     "wins": 0
+    },
+    {
+     "model": "jrc/glm-5.3-flash",
+     "type": "conditional_rag",
+     "label": "glm-5.3-flash · rag",
+     "rel": 1.389,
+     "rmse": 0.357,
+     "ar_rmse": 0.257,
+     "n": 1,
+     "vars": 1,
+     "wins": 0
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "conditional_rag",
+     "label": "qwen3.8-27b-fp8 · rag",
+     "rel": 1.389,
+     "rmse": 0.357,
+     "ar_rmse": 0.257,
+     "n": 1,
+     "vars": 1,
+     "wins": 0
+    },
+    {
+     "model": "ec/gpt-5.1",
+     "type": "conditional_rag",
+     "label": "gpt-5.1 · rag",
+     "rel": 1.376,
+     "rmse": 0.454,
+     "ar_rmse": 0.33,
+     "n": 3,
+     "vars": 1,
+     "wins": 1
+    },
+    {
+     "model": "ec/gpt-5.1",
+     "type": "agent",
+     "label": "gpt-5.1 · agent",
+     "rel": 1.287,
+     "rmse": 0.425,
+     "ar_rmse": 0.33,
+     "n": 3,
      "vars": 1,
      "wins": 0
     },
@@ -28006,76 +29358,43 @@
      "model": "jrc/gpt-oss-120b",
      "type": "unconditional",
      "label": "gpt-oss-120b",
-     "rel": 1.329,
-     "rmse": 0.497,
-     "ar_rmse": 0.374,
-     "n": 2,
+     "rel": 1.202,
+     "rmse": 0.397,
+     "ar_rmse": 0.33,
+     "n": 3,
      "vars": 1,
      "wins": 0
-    },
-    {
-     "model": "ec/gpt-5.1",
-     "type": "agent",
-     "label": "gpt-5.1 · agent",
-     "rel": 1.254,
-     "rmse": 0.469,
-     "ar_rmse": 0.374,
-     "n": 2,
-     "vars": 1,
-     "wins": 0
-    },
-    {
-     "model": "jrc/llama-3.3-70b-instruct",
-     "type": "conditional_rag",
-     "label": "llama-3.3-70b-instruct · rag",
-     "rel": 1.218,
-     "rmse": 0.456,
-     "ar_rmse": 0.374,
-     "n": 2,
-     "vars": 1,
-     "wins": 1
-    },
-    {
-     "model": "jrc/gpt-oss-120b",
-     "type": "conditional_rag",
-     "label": "gpt-oss-120b · rag",
-     "rel": 1.14,
-     "rmse": 0.427,
-     "ar_rmse": 0.374,
-     "n": 2,
-     "vars": 1,
-     "wins": 1
-    },
-    {
-     "model": "ec/gpt-5.1",
-     "type": "conditional_rag",
-     "label": "gpt-5.1 · rag",
-     "rel": 1.045,
-     "rmse": 0.391,
-     "ar_rmse": 0.374,
-     "n": 2,
-     "vars": 1,
-     "wins": 1
-    },
-    {
-     "model": "jrc/gpt-oss-120b",
-     "type": "agent",
-     "label": "gpt-oss-120b · agent",
-     "rel": 1.013,
-     "rmse": 0.379,
-     "ar_rmse": 0.374,
-     "n": 2,
-     "vars": 1,
-     "wins": 1
     },
     {
      "model": "ec/gpt-5.1",
      "type": "unconditional",
      "label": "gpt-5.1",
      "rel": 1.0,
-     "rmse": 0.374,
-     "ar_rmse": 0.374,
-     "n": 2,
+     "rmse": 0.33,
+     "ar_rmse": 0.33,
+     "n": 3,
+     "vars": 1,
+     "wins": 0
+    },
+    {
+     "model": "jrc/glm-5.3-flash",
+     "type": "conditional",
+     "label": "glm-5.3-flash · cond.",
+     "rel": 1.0,
+     "rmse": 0.257,
+     "ar_rmse": 0.257,
+     "n": 1,
+     "vars": 1,
+     "wins": 0
+    },
+    {
+     "model": "jrc/glm-5.3-flash",
+     "type": "unconditional",
+     "label": "glm-5.3-flash",
+     "rel": 1.0,
+     "rmse": 0.257,
+     "ar_rmse": 0.257,
+     "n": 1,
      "vars": 1,
      "wins": 0
     },
@@ -28084,8 +29403,8 @@
      "type": "agent",
      "label": "llama-3.3-70b-instruct · agent",
      "rel": 1.0,
-     "rmse": 0.374,
-     "ar_rmse": 0.374,
+     "rmse": 0.361,
+     "ar_rmse": 0.361,
      "n": 2,
      "vars": 1,
      "wins": 0
@@ -28095,20 +29414,75 @@
      "type": "unconditional",
      "label": "llama-3.3-70b-instruct",
      "rel": 1.0,
-     "rmse": 0.374,
-     "ar_rmse": 0.374,
+     "rmse": 0.361,
+     "ar_rmse": 0.361,
      "n": 2,
      "vars": 1,
      "wins": 0
     },
     {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "conditional",
+     "label": "qwen3.8-27b-fp8 · cond.",
+     "rel": 1.0,
+     "rmse": 0.257,
+     "ar_rmse": 0.257,
+     "n": 1,
+     "vars": 1,
+     "wins": 0
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "unconditional",
+     "label": "qwen3.8-27b-fp8",
+     "rel": 1.0,
+     "rmse": 0.257,
+     "ar_rmse": 0.257,
+     "n": 1,
+     "vars": 1,
+     "wins": 0
+    },
+    {
+     "model": "jrc/gpt-oss-120b",
+     "type": "agent",
+     "label": "gpt-oss-120b · agent",
+     "rel": 0.733,
+     "rmse": 0.242,
+     "ar_rmse": 0.33,
+     "n": 3,
+     "vars": 1,
+     "wins": 2
+    },
+    {
      "model": "ec/gpt-5.1",
      "type": "conditional",
      "label": "gpt-5.1 · cond.",
-     "rel": 0.845,
-     "rmse": 0.316,
-     "ar_rmse": 0.374,
-     "n": 2,
+     "rel": 0.679,
+     "rmse": 0.224,
+     "ar_rmse": 0.33,
+     "n": 3,
+     "vars": 1,
+     "wins": 2
+    },
+    {
+     "model": "jrc/glm-5.3-flash",
+     "type": "agent",
+     "label": "glm-5.3-flash · agent",
+     "rel": 0.611,
+     "rmse": 0.157,
+     "ar_rmse": 0.257,
+     "n": 1,
+     "vars": 1,
+     "wins": 1
+    },
+    {
+     "model": "jrc/qwen3.8-27b-fp8",
+     "type": "agent",
+     "label": "qwen3.8-27b-fp8 · agent",
+     "rel": 0.611,
+     "rmse": 0.157,
+     "ar_rmse": 0.257,
+     "n": 1,
      "vars": 1,
      "wins": 1
     }
@@ -28336,9 +29710,9 @@
     }
    ]
   },
-  "n_targets": 19
+  "n_targets": 20
  },
- "scored_targets": 19,
+ "scored_targets": 20,
  "score_from": "2026-09-21",
  "pending_targets": 8,
  "evidence": {
@@ -29232,105 +30606,172 @@
    "targets": [
     {
      "t": "2026-09",
-     "a": 1.673,
-     "rw": -0.252,
+     "a": 1.81,
+     "rw": -0.39,
      "marks": [
       {
        "model": "ec/gpt-5.1",
        "type": "conditional",
-       "err": -0.1
+       "err": -0.237
       },
       {
        "model": "ec/gpt-5.1",
        "type": "conditional_rag",
-       "err": -0.5
+       "err": -0.637
       },
       {
        "model": "ec/gpt-5.1",
        "type": "unconditional",
-       "err": -0.3
+       "err": -0.437
       },
       {
        "model": "jrc/gpt-oss-120b",
        "type": "conditional",
-       "err": -0.6
+       "err": -0.737
       },
       {
        "model": "jrc/gpt-oss-120b",
        "type": "conditional_rag",
-       "err": -0.6
+       "err": -0.737
       },
       {
        "model": "jrc/gpt-oss-120b",
        "type": "unconditional",
-       "err": -0.3
+       "err": -0.437
       },
       {
        "model": "jrc/llama-3.3-70b-instruct",
        "type": "conditional",
-       "err": -0.7
+       "err": -0.837
       },
       {
        "model": "jrc/llama-3.3-70b-instruct",
        "type": "conditional_rag",
-       "err": -0.6
+       "err": -0.737
       },
       {
        "model": "jrc/llama-3.3-70b-instruct",
        "type": "unconditional",
-       "err": -0.3
+       "err": -0.437
       }
      ]
     },
     {
      "t": "2026-10",
-     "a": 1.659,
-     "rw": 0.586,
+     "a": 1.832,
+     "rw": 0.414,
      "marks": [
       {
        "model": "ec/gpt-5.1",
        "type": "conditional",
-       "err": 0.436
+       "err": 0.264
       },
       {
        "model": "ec/gpt-5.1",
        "type": "conditional_rag",
-       "err": 0.236
+       "err": 0.064
       },
       {
        "model": "ec/gpt-5.1",
        "type": "unconditional",
-       "err": 0.436
+       "err": 0.264
       },
       {
        "model": "jrc/gpt-oss-120b",
        "type": "conditional",
-       "err": 0.436
+       "err": 0.264
       },
       {
        "model": "jrc/gpt-oss-120b",
        "type": "conditional_rag",
-       "err": -0.064
+       "err": -0.236
       },
       {
        "model": "jrc/gpt-oss-120b",
        "type": "unconditional",
-       "err": 0.636
+       "err": 0.464
       },
       {
        "model": "jrc/llama-3.3-70b-instruct",
        "type": "conditional",
-       "err": 0.436
+       "err": 0.264
       },
       {
        "model": "jrc/llama-3.3-70b-instruct",
        "type": "conditional_rag",
-       "err": 0.236
+       "err": 0.064
       },
       {
        "model": "jrc/llama-3.3-70b-instruct",
        "type": "unconditional",
-       "err": 0.436
+       "err": 0.264
+      }
+     ]
+    },
+    {
+     "t": "2026-11",
+     "a": 1.841,
+     "rw": -0.182,
+     "marks": [
+      {
+       "model": "ec/gpt-5.1",
+       "type": "conditional",
+       "err": -0.157
+      },
+      {
+       "model": "ec/gpt-5.1",
+       "type": "conditional_rag",
+       "err": -0.457
+      },
+      {
+       "model": "ec/gpt-5.1",
+       "type": "unconditional",
+       "err": -0.257
+      },
+      {
+       "model": "jrc/glm-5.3-flash",
+       "type": "conditional",
+       "err": -0.257
+      },
+      {
+       "model": "jrc/glm-5.3-flash",
+       "type": "conditional_rag",
+       "err": -0.357
+      },
+      {
+       "model": "jrc/glm-5.3-flash",
+       "type": "unconditional",
+       "err": -0.257
+      },
+      {
+       "model": "jrc/gpt-oss-120b",
+       "type": "conditional",
+       "err": -0.257
+      },
+      {
+       "model": "jrc/gpt-oss-120b",
+       "type": "conditional_rag",
+       "err": -0.457
+      },
+      {
+       "model": "jrc/gpt-oss-120b",
+       "type": "unconditional",
+       "err": -0.257
+      },
+      {
+       "model": "jrc/qwen3.8-27b-fp8",
+       "type": "conditional",
+       "err": -0.257
+      },
+      {
+       "model": "jrc/qwen3.8-27b-fp8",
+       "type": "conditional_rag",
+       "err": -0.357
+      },
+      {
+       "model": "jrc/qwen3.8-27b-fp8",
+       "type": "unconditional",
+       "err": -0.257
       }
      ]
     }
@@ -29515,11 +30956,11 @@
   }
  },
  "reddit": null,
- "n_forecasts": 6138,
+ "n_forecasts": 6234,
  "n_stale": 0,
  "nowcast": {
   "dir": "data/nowcast",
-  "built_at": "2026-12-16 09:48 UTC",
+  "built_at": "2026-12-17 09:21 UTC",
   "files": [
    {
     "area": "EU",
@@ -29544,7 +30985,7 @@
     "missing": {
      "STOXX": "ModuleNotFoundError: No module named 'yfinance'"
     },
-    "bytes": 43912
+    "bytes": 43908
    },
    {
     "area": "EA",
@@ -29569,7 +31010,7 @@
     "missing": {
      "STOXX": "ModuleNotFoundError: No module named 'yfinance'"
     },
-    "bytes": 43709
+    "bytes": 43708
    },
    {
     "area": "DE",
@@ -29594,7 +31035,7 @@
     "missing": {
      "STOXX": "ModuleNotFoundError: No module named 'yfinance'"
     },
-    "bytes": 45285
+    "bytes": 45281
    },
    {
     "area": "IT",
@@ -29619,7 +31060,7 @@
     "missing": {
      "STOXX": "ModuleNotFoundError: No module named 'yfinance'"
     },
-    "bytes": 44416
+    "bytes": 44415
    },
    {
     "area": "FR",
@@ -29644,7 +31085,7 @@
     "missing": {
      "STOXX": "ModuleNotFoundError: No module named 'yfinance'"
     },
-    "bytes": 46675
+    "bytes": 46676
    },
    {
     "area": "ES",
@@ -29659,7 +31100,7 @@
      "EURIBOR 3M": "2026-11-30",
      "EcSent": "2026-11-30",
      "IPall": "2026-10-31",
-     "CONSindex": "2026-09-30",
+     "CONSindex": "2026-10-31",
      "retail": "2026-10-31",
      "unemployment": "2026-10-31",
      "HICP": "2026-11-30",
@@ -29669,7 +31110,7 @@
     "missing": {
      "STOXX": "ModuleNotFoundError: No module named 'yfinance'"
     },
-    "bytes": 45324
+    "bytes": 45321
    },
    {
     "area": "US",
@@ -29683,9 +31124,9 @@
      "GDPlevel": "2026-09-30",
      "TBILL3M": "2026-11-30",
      "ConsSent": "2026-10-31",
-     "IPall": "2026-10-31",
+     "IPall": "2026-11-30",
      "CONSspend": "2026-10-31",
-     "retail": "2026-10-31",
+     "retail": "2026-11-30",
      "unemployment": "2026-11-30",
      "CPI": "2026-11-30",
      "BrentUSD": "2026-11-30",
@@ -29694,17 +31135,17 @@
     "missing": {
      "SP500": "ModuleNotFoundError: No module named 'yfinance'"
     },
-    "bytes": 55284
+    "bytes": 55301
    }
   ],
   "zip": {
    "file": "nowcast_datasets.zip",
-   "bytes": 312781
+   "bytes": 312801
   }
  },
  "fomc": {
-  "run_date": "2026-12-16",
-  "run_ts": "20261216_08_00_03",
+  "run_date": "2026-12-17",
+  "run_ts": "20261217_08_00_03",
   "prompt_version": "2026-09-16a",
   "meeting_date": "2027-01-27",
   "conv_days": 7,
@@ -29719,9 +31160,9 @@
    "lower": 4.0,
    "upper": 4.25,
    "mid": 4.125,
-   "as_of": "2026-12-15",
+   "as_of": "2026-12-16",
    "effective": 4.14,
-   "effective_date": "2026-12-14",
+   "effective_date": "2026-12-15",
    "source": "FRED DFEDTARL/DFEDTARU",
    "age_days": 1
   },
@@ -30100,9 +31541,9 @@
   "conv": {
    "days": 7,
    "threads": 20,
-   "comments": 68,
+   "comments": 85,
    "chars": 24000,
-   "sha1": "4f8e2af6db33",
+   "sha1": "03f2e344d1ea",
    "subreddits": "askeconomics,askreddit,economics,economy,inflation,investing,oil,povertyfinance,stocks,wallstreetbets"
   },
   "forecasts": [
@@ -30110,15 +31551,15 @@
     "provider": "jrc",
     "model": "gpt-oss-120b",
     "forecast_type": "unconditional",
-    "decision_bps": 25,
-    "decision_bps_snap": 25,
-    "implied_lower": 4.25,
-    "implied_upper": 4.5,
-    "implied_mid": 4.375,
+    "decision_bps": 0,
+    "decision_bps_snap": 0,
+    "implied_lower": 4.0,
+    "implied_upper": 4.25,
+    "implied_mid": 4.125,
     "series_only_bps": null,
     "social_adjustment_bps": null,
-    "confidence": 0.55,
-    "reasoning": "The policy rate sits at the lower edge of the 4.00‑4.25 range (mid‑point 4.125%) while inflation is still above the 2 % target at 3.68 % and unemployment is near 4 %, indicating a relatively tight labour market. After a prolonged easing cycle that brought rates down to 3.5‑3.75, the Committee has already tightened twice in the last three months (+0.25 pp each on 2026‑09‑17 and 2026‑12‑10). Given the still‑elevated inflation and solid real GDP growth (1.05 % q/q in Q3 2026) the Committee is likely to continue the incremental tightening path, adding another 25 basis‑point step. This would raise the upper bound from 4.25 % to 4.50 %.",
+    "confidence": 0.62,
+    "reasoning": "The policy rate sits at a 4.125 % midpoint, only about 0.5 percentage points above the latest CPI inflation reading of 3.68 % and roughly in line with the current unemployment rate of 4.0 %, which is close to the estimated natural rate. After a prolonged easing cycle that brought the target range down from 5.25‑5.50 % to 4.00‑4.25 % by the end of 2026, the Fed has only just begun to reverse course with two consecutive 25‑bp hikes in September and December 2026. Given that inflation is still above the 2 % goal but appears to be moderating, and growth indicators (real GDP q/q 1.05 % and industrial production +1.84 % YoY) are modest but positive, the Committee is likely to adopt a cautious stance and pause to assess the impact of the recent hikes. Consequently, a no‑change decision (0 bps) with the upper bound remaining at 4.25 % is the most probable outcome.",
     "conv_threads": 0,
     "conv_comments": 0,
     "model_id": "jrc/gpt-oss-120b"
@@ -30127,17 +31568,17 @@
     "provider": "jrc",
     "model": "gpt-oss-120b",
     "forecast_type": "conditional",
-    "decision_bps": -25,
-    "decision_bps_snap": -25,
-    "implied_lower": 3.75,
-    "implied_upper": 4.0,
-    "implied_mid": 3.875,
-    "series_only_bps": 0,
-    "social_adjustment_bps": -25,
-    "confidence": 0.55,
-    "reasoning": "The official series show a policy rate of 4.00‑4.25% with inflation at 3.68% and unemployment at 4.0%, suggesting a pause would be reasonable after two recent 25‑bp hikes; hence the series‑only forecast is a 0‑bp change. However, recent Reddit discussions highlight cooling oil prices, a drop in producer‑price inflation and a sentiment that “rates are dropping at the fastest pace in decades,” with several users expecting the Fed to cut soon. This market‑perceived easing pressure pushes the forecast toward a modest 25‑bp cut, moving the upper bound from 4.25% to 4.00%. The confidence reflects the mixed signals between the data trend and the social‑media narrative.",
+    "decision_bps": 25,
+    "decision_bps_snap": 25,
+    "implied_lower": 4.25,
+    "implied_upper": 4.5,
+    "implied_mid": 4.375,
+    "series_only_bps": 25,
+    "social_adjustment_bps": 0,
+    "confidence": 0.6,
+    "reasoning": "The official series show a recent reversal from a prolonged easing cycle to two consecutive 25‑basis‑point hikes in September and December 2026, bringing the target range to 4.00‑4.25% (mid‑point 4.125%). Inflation remains above the Fed's 2% goal at 3.68% YoY, while unemployment is low at 4.0% and real GDP is still expanding (Q3 2026 growth 1.05% q/q). This combination typically supports a modest further tightening. Social‑media chatter reinforces this view: posts highlight sticky core PPI (annual 5.7% with core up 0.4%), warnings that the Fed will \"tighten till something breaks\", and expectations of continued rate hikes, despite some mentions of rising recession odds. The net sentiment therefore favours maintaining the upward bias, leading to a forecast of another 25‑basis‑point increase, raising the upper bound to 4.50%.",
     "conv_threads": 20,
-    "conv_comments": 68,
+    "conv_comments": 85,
     "model_id": "jrc/gpt-oss-120b"
    },
    {
@@ -30151,8 +31592,8 @@
     "implied_mid": 4.125,
     "series_only_bps": null,
     "social_adjustment_bps": null,
-    "confidence": 0.6,
-    "reasoning": "The 2027-01-27 meeting is best forecast as a hold, leaving the target range at 4.00%-4.25% and the upper bound at 4.25%. The FOMC has already hiked 25bp in September 2026 and again in December 2026, moving the range from 3.50%-3.75% to 4.00%-4.25%, and the latest available CPI reading of 3.68% in November 2026, while still above the 2% objective, is down from the May 2026 peak of 4.25% and from October 2026's 3.91%, suggesting that the recent tightening is having some effect. Unemployment at 4.00% in November 2026, Q3 2026 real GDP growth of 1.05% quarter-on-quarter, roughly 4.2% annualised, and industrial production growth of 1.66% year-on-year point to a still-solid but not clearly overheating economy, which argues against a cut but does not by itself require another immediate hike. Comparable episodes after a December policy move—January 2023 after the December 2022 hike, January 2025 after the December 2024 cut, and January 2026 after the December 2025 cut—were holds, and the FOMC typically pauses after a 25bp move to assess the incoming December inflation print. A further 25bp hike would be possible if the December 2026 CPI reaccelerates, but the available trend favours a pause; a cut is inconsistent with inflation still near 3.7% and a 4.0% unemployment rate.",
+    "confidence": 0.65,
+    "reasoning": "The FOMC is forecast to hold the target range at 4.00% to 4.25%, implying a 0 basis point decision and an upper bound of 4.25%. The current midpoint of 4.125% is above the 2% inflation target but only modestly restrictive relative to CPI inflation of 3.68% in November 2026, which is down from 3.91% in October and 4.25% in May, while unemployment is 4.0%, real GDP growth is 1.05% quarter-on-quarter in 2026-Q3, and industrial production is up 1.84% year-on-year, so the labour market and activity are not weak enough to justify easing. The recent path shows a tightening response to the 2026 inflation reacceleration: +25bp in September 2026 and +25bp in December 2026, after a pause in October and November. Comparable episodes show the Committee often pauses after a December move: after +50bp on 2022-12-15 it held in January 2023; after -25bp on 2024-12-19 and 2025-12-11 it held in January 2025 and January 2026. In 2023, the final +25bp came in July when CPI was 3.18%, followed by a long hold; with CPI still 3.68%, further tightening may be needed later, but the most likely 27 January 2027 decision is a 0bp hold to assess the effect of the two 2026 hikes.",
     "conv_threads": 0,
     "conv_comments": 0,
     "model_id": "jrc/qwen3.8-27b-fp8"
@@ -30168,10 +31609,10 @@
     "implied_mid": 4.375,
     "series_only_bps": 0,
     "social_adjustment_bps": 25,
-    "confidence": 0.45,
-    "reasoning": "From the official series alone I would have forecast a 0 bps hold: CPI has slowed from 3.91 in October to 3.68 in November, unemployment is 4.0, real GDP grew 1.05 per cent quarter-on-quarter in 2026-Q3 and industrial production is up 1.66 per cent year-on-year, and the FOMC has already hiked in September and December 2026, so the modal response after a 25 bps move is to pause and assess. The social material moves the forecast to a 25 bps hike because the November PPI release shows final demand prices down 0.1 per cent only on an 8.6 per cent fall in gasoline, while core ex food and energy rose 0.4 per cent month-on-year to 4.9 per cent year-on-year, well above the 0.2 per cent expected, and multiple comments describe the Fed as “tightening till something breaks” and “hinting another interest rate bump next year”. That combination of still-elevated headline CPI, strong activity, and a hot core PPI surprise suggests the FOMC will continue the 2026 tightening cycle rather than pause, taking the upper bound from 4.25 to 4.50.",
+    "confidence": 0.52,
+    "reasoning": "From the official series alone I would have forecast a 0bp hold, because the target range had just been raised 25bp on 2026-12-10 to 4.00-4.25, CPI had fallen from 4.25 in May 2026 to 3.68 in November, unemployment was stable at 4.0, and although Q3 GDP of 1.05% and industrial production of 1.84% showed solid activity, the FOMC has often paused after a 25bp move when inflation is decelerating and the record shows December changes followed by January holds. The social material moves me to a 25bp hike because the November PPI release, posted on 15 December, showed headline down 0.1% but core up 0.4% against a 0.2% forecast and a 4.9% annual rate, with comments emphasising sticky goods prices, AI and tariff costs, and the view that the Fed will tighten until something breaks; this is reinforced by references to a hawkish Fed chair, a strong dollar, and expectations of further rate increases, while falling Brent near $84 and recession chatter are not strong enough to offset the core-price surprise. I therefore forecast the 27 January 2027 decision as +25bp, taking the upper bound from 4.25% to 4.50%.",
     "conv_threads": 20,
-    "conv_comments": 68,
+    "conv_comments": 85,
     "model_id": "jrc/qwen3.8-27b-fp8"
    },
    {
@@ -30185,8 +31626,8 @@
     "implied_mid": 4.375,
     "series_only_bps": null,
     "social_adjustment_bps": null,
-    "confidence": 0.52,
-    "reasoning": "The Committee has re-entered a tightening cycle: after holding 3.50-3.75% for eight months, it hiked +25bp on 2026-09-17 and again on 2026-12-10, taking the range to 4.00-4.25% (midpoint 4.125%, effective rate 4.14%). The driver is the 2026 inflation re-acceleration: CPI fell from 4.25% in May to 3.36-3.40% mid-year but rebounded to 3.74% in September and 3.91% in October, easing only slightly to 3.68% in November - still roughly 170bp above target. With the midpoint at 4.125%, the ex-post real policy rate is only about +0.4%, which is accommodative given the rest of the data: unemployment has drifted down from 4.4% (2025-09) to 4.0% (2026-11), at or below most neutral-rate estimates; real GDP grew 1.05% q/q in 2026-Q3 (roughly 4% annualised, the strongest quarter since 2024); and industrial production growth has firmed to 1.66% YoY. This combination of above-target inflation, a firm labour market and solid activity mirrors the 2022-23 episode, in which once a hiking cycle began the Committee moved +25bp at nearly every meeting (2023-02 through 2023-07) rather than alternating hike-hold; the only pause in the current cycle (the late-October 2026 meeting) came when CPI had just dipped to 3.40%, whereas the December hike followed renewed upside prints. The November CPI figure (3.68%, down from 3.91%) and the fact that the Committee just moved in December leave room for a hold, which is the main risk to this call, but with inflation momentum still positive and the real rate barely positive, the modal outcome is a continuation of +25bp, taking the range to 4.25-4.50%. A cut is highly unlikely given inflation is rising relative to target and unemployment is not deteriorating.",
+    "confidence": 0.55,
+    "reasoning": "The committee enters the January 2027 meeting in a renewed tightening cycle that it began only three meetings ago: +25bp on 2026-09-17 and +25bp on 2026-12-10, lifting the range from 3.50-3.75% to the current 4.00-4.25%. The macro backdrop argues for continuation rather than a pause. Headline CPI was 3.68% in November 2026 and has re-accelerated through the second half of the year (3.40% in August, 3.74% in September, 3.91% in October before the modest dip to 3.68%), leaving the ex-post real policy rate at only about +0.45% (midpoint 4.125% minus 3.68%) — barely restrictive relative to a 2% goal. The labour market gives no easing justification: unemployment has fallen steadily from 4.5% in November 2025 to 4.0% in November 2026, at or below conventional NAIRU estimates, and activity data are firm — Q3 2026 GDP grew 1.05% quarter-on-quarter (roughly 4.2% annualised, the strongest quarter since 2021 excluding rebounds) and industrial production accelerated to 1.84% year-on-year. The December hike was taken with October CPI at 3.91% and unemployment at 4.1%, signalling the committee's priority is inflation. The closest comparable episode, the 2022-23 cycle, saw the FOMC raise in 25bp steps at nearly every meeting once tightening began with inflation above target and unemployment around 4%; by that template a consecutive hike in January is the modal outcome. The main counterargument is the 2026 cadence itself — hike, one-meeting pause, hike — which would imply a hold in January and a further move in March, and the single-month November CPI dip offers a fig leaf for patience; I therefore attach roughly 35-40% to no change. A cut is remote (under 5%) given above-target inflation and a sub-4.25% unemployment rate, and +50bp is inconsistent with the committee's incremental style this cycle (about 5%). My point forecast is a +25bp hike to a 4.25-4.50% range, with confidence of 0.55 reflecting genuine two-sided risk between tightening and a hold.",
     "conv_threads": 0,
     "conv_comments": 0,
     "model_id": "jrc/glm-5.3-flash"
@@ -30203,10 +31644,44 @@
     "series_only_bps": 25,
     "social_adjustment_bps": 0,
     "confidence": 0.55,
-    "reasoning": "The target range stands at 4.00-4.25% after two consecutive 25bp hikes (2026-09-17 and 2026-12-10) that reversed the 2025 easing cycle (three 25bp cuts to 3.50-3.75%), and the macro backdrop argues the tightening is not finished: CPI inflation of 3.68% in November is far above target and re-accelerated through H2 2026 (3.74% in September, 3.91% in October) after the May peak of 4.25%, while unemployment fell to 4.0%, GDP grew 1.05% q/q in Q3 and industrial production improved to 1.66% y/y - so the price mandate is being violated with no activity weakness to restrain the Committee. In the comparable tightening phase on record (2022-23) the Fed moved in consecutive 25bp steps once inflation proved sticky, and the current September-December pairing suggests a measured but persistent hiking path. The contemporaneous conversations reinforce this: November core PPI printed +0.4% m/m (4.9% y/y, headline 5.7%) with commenters flagging '0.4% core two months in a row' and AI-data-centre demand as the underlying driver, one participant states the Fed 'literally just rose interest rates, and [is] hinting another interest rate bump next year', and the prevailing sentiment is that the Fed will 'tighten till something breaks'. The disinflationary signals in the same threads - Brent near $84 and falling on an expected supply surplus, gasoline -8.6% m/m, the silver crash from roughly $121 to $43, and Chinese deflation - would normally argue for a pause, and they are the reason my confidence is only moderate; however, the Committee's willingness to hike on 2026-12-10 even as oil slid shows it is looking through energy volatility at underlying core pressure, so the conversations confirm rather than overturn the series-only call of +25bp, leaving the upper bound at 4.50%. The main alternative is a hold at 4.25%, since the 2026 cadence (hike, skip, hike) could repeat if December CPI, helped by collapsing energy prices, prints below roughly 3.4% before the meeting.",
+    "reasoning": "The target range stands at 4.00-4.25% after two 25bp hikes (2026-09-17 and 2026-12-10), a resumption of tightening that tracks the re-acceleration of CPI from 2.39% in January 2026 to a 4.25% peak in May and a renewed climb from 3.36% in July to 3.91% in October, easing only modestly to 3.68% in November - still roughly 170bp above the 2% objective. The labour market offers no cover for a pause: unemployment has fallen from 4.50% in late 2025 to 4.00% in November 2026, real GDP grew 1.05% q/q in Q3 2026 (well above the 0.55-0.62% pace of the first half), and industrial production has accelerated to 1.84% y/y from roughly zero at the start of the year. In the closest comparable episode in this sample - the 2023 sequence of +25bp moves at consecutive meetings (February, March, May, July 2023) while CPI ran near 3-6% - the Committee kept tightening in 25bp steps until inflation clearly rolled over, and a single softer print (November's 3.68% versus October's 3.91%) did not historically interrupt a sequence. The contemporaneous conversation reinforces the hike case: the November PPI release (headline -0.1% m/m but core +0.4% m/m against a 0.2% consensus, 4.9% y/y core) is read as 'not good at all... core is still way larger than wanted', with commenters attributing pressure to AI-capex and tariff pass-through and expecting the Fed to 'tighten till something breaks'; wallstreetbets threads note 'the feds were talking about rate increases for a while and warned us it was coming' and describe the chair as 'the hawkish guy possible', while DXY at a 21-month high is consistent with markets pricing further tightening. Falling Brent (around $84, near four-month lows on expected supply surplus) is the main offset for headline CPI but does not address core pipeline pressure, and the sparse recession chatter carries little weight against the firm activity data. The conversations therefore did not change the direction implied by the official series alone - both point to a continuation hike - but they modestly raised my conviction by confirming hot pipeline inflation and hawkish communication; I keep the move at +25bp rather than +50bp because the current episode has moved only in 25bp increments and ±50bp in this sample occurs only at turning points, leaving the upper bound at 4.50%.",
     "conv_threads": 20,
-    "conv_comments": 68,
+    "conv_comments": 85,
     "model_id": "jrc/glm-5.3-flash"
+   },
+   {
+    "provider": "jrc",
+    "model": "gpt-6.1-sol",
+    "forecast_type": "unconditional",
+    "decision_bps": 0,
+    "decision_bps_snap": 0,
+    "implied_lower": 4.0,
+    "implied_upper": 4.25,
+    "implied_mid": 4.125,
+    "series_only_bps": null,
+    "social_adjustment_bps": null,
+    "confidence": 0.57,
+    "reasoning": "I forecast a hold at 4.00–4.25%, with another 25-basis-point hike the principal alternative. The current midpoint of 4.125% exceeds November CPI inflation of 3.68% by only 0.445 percentage points, a simple backward-looking real-rate proxy that suggests limited restraint but is not a measure of the expected real policy rate. Inflation has risen 1.29 percentage points from January's 2.39%, although November's reading declined 0.23 percentage points from October's 3.91%. Meanwhile, unemployment fell from 4.40% in February to 4.00% in November, third-quarter GDP grew 1.05% quarter-on-quarter versus 0.55% in the second quarter, and industrial-production growth strengthened from 0.03% year-on-year in January to 1.84% in November. These developments support maintaining a tightening bias rather than cutting. However, the policy path shows gradual tightening: September's 25-basis-point hike was followed by unchanged October and November ranges before December's additional 25-basis-point increase. That cadence and the latest inflation decline favor assessing the December move before hiking again. In comparison, the December 2022 increase was followed by another hike in February 2023, but January 2023 inflation was much higher at 6.41% and unemployment lower at 3.50%; the present combination provides less compelling evidence for consecutive-meeting tightening. The forecast is therefore a cautious hold, with moderate confidence because resilient activity and persistent inflation could still prompt another hike.",
+    "conv_threads": 0,
+    "conv_comments": 0,
+    "model_id": "jrc/gpt-6.1-sol"
+   },
+   {
+    "provider": "jrc",
+    "model": "gpt-6.1-sol",
+    "forecast_type": "conditional",
+    "decision_bps": 0,
+    "decision_bps_snap": 0,
+    "implied_lower": 4.0,
+    "implied_upper": 4.25,
+    "implied_mid": 4.125,
+    "series_only_bps": 0,
+    "social_adjustment_bps": 0,
+    "confidence": 0.55,
+    "reasoning": "I forecast a hold at 4.00–4.25%. The midpoint of 4.125% exceeds November CPI inflation of 3.68% by only 0.445 percentage points, a backward-looking comparison that suggests limited restraint but does not establish the ex-ante real rate. Inflation remains elevated relative to its 2.39% January reading, although it declined 0.23 percentage points in November and is below May's 4.25%. Unemployment has fallen from 4.40% in February to 4.00%, Q3 GDP grew 1.05% quarter-on-quarter, and industrial-production growth increased from 0.03% in January to 1.84% in November: these argue against a cut and leave another hike plausible. Nevertheless, September and December's 25-basis-point increases followed a prolonged 3.50–3.75% plateau, suggesting measured tightening rather than an established every-meeting hiking sequence. Comparable episodes are mixed: the December 2022 increase was followed by another increase in February 2023, whereas the December 2024 and December 2025 cuts were followed by January holds. With inflation recently easing and a hike just delivered, the series alone narrowly favor waiting. The conversations shift the balance toward tightening: the repeated November PPI report describes a 0.4% monthly core increase, and one post reports 4.9% annual core inflation, suggesting persistent underlying pressures despite falling energy prices. However, these are unverified social-media reports, and their repetition is not independent corroboration. Oil-price declines and supply-surplus discussion point in the opposite direction, while claims that the Fed will tighten until something breaks are sentiment rather than policy guidance; recession chatter supplies no concrete employment evidence. Accordingly, the conversations increase my assessed risk of a 25-basis-point hike and reduce confidence in a hold, but do not change the modal decision from the series-only forecast.",
+    "conv_threads": 20,
+    "conv_comments": 85,
+    "model_id": "jrc/gpt-6.1-sol"
    }
   ],
   "stale": false,
